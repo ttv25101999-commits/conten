@@ -1,12 +1,12 @@
 # QUY ĐỊNH ĐỒNG BỘ DỮ LIỆU CHO AI CAPTION TIKTOK SHOP
 
 Ngày thiết lập: 18/11/2026.
-Thư mục chính thức: `/Kien_Thuc_San_Pham_Va_Doi_Thu/00_Dong_Bo_AI_Caption/`
+Thư mục chính thức trong kho GitHub: `brief/`
 
 ## 1. Phân công
 
-- **AI nghiên cứu:** chịu trách nhiệm mỗi sản phẩm một brief riêng trong `01_Brief_San_Pham/`.
-- **AI biên kịch:** sau khi hoàn thiện từng kịch bản/video, tạo một brief video riêng trong `02_Brief_Video/`.
+- **AI nghiên cứu:** chịu trách nhiệm mỗi sản phẩm một brief riêng trong `brief/san-pham/`.
+- **AI biên kịch:** sau khi hoàn thiện từng kịch bản/video, tạo một brief video riêng trong `brief/video/`.
 - **AI Caption:** chỉ đọc đúng brief sản phẩm và brief video liên quan, kiểm tra thông tin có căn cứ và tự viết caption theo SOP riêng.
 
 ## 2. Brief sản phẩm — AI nghiên cứu
@@ -29,8 +29,8 @@ Mỗi tài liệu chỉ có một bản chính thức tại vị trí được p
 
 ## 5. Tài liệu cũ
 
-Thư mục `/Kien_Thuc_San_Pham_Va_Doi_Thu/AI_Caption_Hashtag_TikTok_Shop/` vẫn chứa tài liệu hướng dẫn caption và bản brief sản phẩm tổng hợp có từ trước. Chưa di chuyển/ghi đè chúng. Từ đây, các **brief sản phẩm riêng theo sản phẩm** và **brief video riêng theo video** được tạo mới tại `00_Dong_Bo_AI_Caption/` theo phân công ở trên; không tự tạo bản sao thành tài liệu chính thức ở cả hai nơi.
+Bản tổng hợp cũ nằm trong `lich-su/`. Tra `DANH_MUC.md` để tìm nguồn lịch sử. Khi giao việc dùng đúng hai brief hiện hành tại `brief/san-pham/` và `brief/video/`.
 
 ## Khi có thay đổi từ 19/11/2026
 
-Chỉ mục điều phối dự án nằm tại `/conten/CHI_MUC_BO_NHO_CHUNG_2026-11-18.md`, mục 8. AI nghiên cứu cập nhật dữ kiện trong brief sản phẩm. AI biên kịch cập nhật diễn biến hoặc CTA trong cùng mã video. AI Caption đọc lại đúng cặp brief trước khi sửa bản đăng. Mở bằng câu khẳng định, dùng CTA trực tiếp và viết toàn bộ caption dưới dạng câu trần thuật hoặc cầu khiến.
+Chỉ mục điều phối dự án nằm tại `quy-trinh/chi-muc.md`, mục 8. AI nghiên cứu cập nhật dữ kiện trong brief sản phẩm. AI biên kịch cập nhật diễn biến hoặc CTA trong cùng mã video. AI Caption đọc lại đúng cặp brief trước khi sửa bản đăng. Mở bằng câu khẳng định, dùng CTA trực tiếp và viết toàn bộ caption dưới dạng câu trần thuật hoặc cầu khiến.
