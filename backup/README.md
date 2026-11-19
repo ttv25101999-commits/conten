@@ -11,3 +11,7 @@ Phạm vi bản chụp Git là các tệp đã commit. Lịch sử chat, bộ nh
 ## Tải trọn bộ để khôi phục ngoại tuyến
 
 [Tải conten-backup-4a9ea8b.zip](https://chatgpt.com/library?file_id=libfile_c6cfb616f9808191988ea879510e53a2&account_id=personal) bằng tài khoản có quyền đọc tệp. Gói gồm 95 tệp của kho trong `conten/` và 21 ảnh/video gốc trong `media/`. Giải nén một lần, giữ cả hai thư mục. Đối chiếu đường dẫn gốc trong `conten/nguon.json` với `media/` để mở tư liệu ngoại tuyến. Mã SHA-256 của tệp ZIP là `7b1c25caabe8ec59f3e1d43f9eaed390419997af7348a32a6199ad300854679d`.
+
+## Khôi phục toàn bộ từ GitHub
+
+Tải kho bằng **Code → Download ZIP** rồi giải nén. Mở [thư mục goi-day-du](2026-11-19-4a9ea8b/goi-day-du/), giữ nguyên 9 phần và tệp `khoi_phuc.py` cùng một chỗ. Trên Windows, chạy `py khoi_phuc.py`; trên macOS hoặc Linux, chạy `python3 khoi_phuc.py`. Chương trình ghép 9 phần, kiểm SHA-256 và CRC, rồi tạo `conten-full.zip`. Giải nén để lấy 95 tệp dự án và 21 ảnh/video gốc. Nếu chỉ cần hồ sơ và lệnh AI, dùng [conten.zip](2026-11-19-4a9ea8b/conten.zip).
