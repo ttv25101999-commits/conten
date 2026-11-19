@@ -9,11 +9,11 @@ Trạng thái: Hồ sơ dự án trên GitHub. Giai đoạn hiện tại là xâ
 
 | Vai trò | Mở trước | Bàn giao |
 |---|---|---|
-| Điều phối | [Chỉ mục chung, mục 9](quy-trinh/chi-muc.md) | Ghi sản phẩm, phiên bản bao bì, mã brief, trạng thái và các khâu chịu tác động. |
-| Nghiên cứu | [Tư liệu theo sản phẩm](tu-lieu/) và [báo cáo thị trường](nghien-cuu/bao-cao/) | Cập nhật [brief sản phẩm](brief/san-pham/). Gợi ý góc kể trong phần chuyển giao của đúng sản phẩm. |
-| Biên kịch | Brief sản phẩm và thư mục 03_Chuyen_Giao_AI_Bien_Kich của sản phẩm trong tu-lieu | Cập nhật [brief video](brief/video/) theo cùng mã khi sửa bài. |
-| Caption | Đúng cặp [brief sản phẩm](brief/san-pham/) và [brief video](brief/video/) | Caption mở bằng câu khẳng định, CTA trực tiếp và 3–5 hashtag. |
-| Thiết kế ảnh | Brief sản phẩm, ảnh bao bì đúng phiên bản và mẫu nền đã chọn | Bộ ảnh theo quy chuẩn, đối chiếu riêng số gói, chữ và ưu đãi. |
+| AI Điều phối | [Chỉ mục chung, mục 9](quy-trinh/chi-muc.md) | Ghi sản phẩm, phiên bản bao bì, mã brief, trạng thái và các khâu chịu tác động. |
+| AI Nghiên cứu | [Tư liệu theo sản phẩm](tu-lieu/) và [báo cáo thị trường](nghien-cuu/bao-cao/) | Cập nhật [brief sản phẩm](brief/san-pham/). Gợi ý góc kể trong phần chuyển giao của đúng sản phẩm. |
+| AI Kịch bản | Brief sản phẩm và thư mục 03_Chuyen_Giao_AI_Bien_Kich của sản phẩm trong tu-lieu | Cập nhật [brief video](brief/video/) theo cùng mã khi sửa bài. |
+| AI Caption | Đúng cặp [brief sản phẩm](brief/san-pham/) và [brief video](brief/video/) | Caption mở bằng câu khẳng định, CTA trực tiếp và 3–5 hashtag. |
+| AI Hình ảnh | Brief sản phẩm, ảnh bao bì đúng phiên bản và mẫu nền đã chọn | Bộ ảnh theo quy chuẩn, đối chiếu riêng số gói, chữ và ưu đãi. |
 
 ## Cách sử dụng dữ liệu
 
