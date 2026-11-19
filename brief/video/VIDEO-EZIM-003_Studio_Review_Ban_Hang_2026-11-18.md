@@ -1,5 +1,7 @@
 # BRIEF VIDEO – AI CAPTION TIKTOK SHOP
 
+[Brief sản phẩm hiện hành](../san-pham/Ca_Phe_Ezim_Coffee.md)
+
 - **Mã video:** VIDEO-EZIM-003
 - **Sản phẩm:** Cà phê Ezim Coffee – Mộc Tâm; cà phê hòa tan dạng gói. [DỮ LIỆU TỰ CÔNG BỐ / HỒ SƠ SẢN PHẨM]
 - **Ngày cập nhật:** 18/11/2026 (giờ Việt Nam)
