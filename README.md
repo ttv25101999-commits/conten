@@ -3,7 +3,7 @@ công việc hình ảnh
 
 ## Hồ sơ dự án conten
 
-Codex là đầu mối Điều phối của Mộc Tâm. Người dùng giao việc cho Codex. Codex thực hiện hoặc phân công các khâu chuyên môn cần thiết, ghi nhận bàn giao ở GitHub và trả kết quả đã đối chiếu. Hiện dự án đang chuẩn bị vận hành. Việc chạy thử và sản xuất bắt đầu theo nhiệm vụ được giao.
+Codex là đầu mối Điều phối của Mộc Tâm. Người dùng giao việc cho Codex. Codex thực hiện hoặc phân công các khâu chuyên môn cần thiết, ghi nhận bàn giao ở GitHub và trả kết quả đã đối chiếu. Bản thử Red FIT Coffee được thực hiện theo nhiệm vụ người dùng giao. Xem [bàn giao Red FIT](san-xuat/red-fit-coffee/Ban_Giao_ISSUE-1.md) và [phiếu #1](https://github.com/ttv25101999-commits/conten/issues/1).
 
 ## Bắt đầu theo vai trò
 
@@ -18,7 +18,7 @@ Codex là đầu mối Điều phối của Mộc Tâm. Người dùng giao vi�
 
 ## Cách sử dụng dữ liệu
 
-Dùng hồ sơ trong `brief/san-pham/` cho dữ kiện thành phẩm. Thư mục có bốn brief riêng cho Ezim Coffee, rau má đậu xanh, yến mạch hạt chia và trà thảo mộc ba kích. Hồ sơ cà phê gừng đen và hai báo cáo thị trường phục vụ nghiên cứu. Các nhóm chỉ xuất hiện trong báo cáo cần đối chiếu nhãn trước khi lập brief. Năm brief video ghi trạng thái riêng, không suy ra đã quay từ sự tồn tại của brief.
+Dùng hồ sơ trong `brief/san-pham/` cho dữ kiện thành phẩm. Thư mục có brief cho Ezim Coffee, rau má đậu xanh, yến mạch hạt chia, trà thảo mộc ba kích và Red FIT Coffee. Hồ sơ cà phê gừng đen và hai báo cáo thị trường phục vụ nghiên cứu. Các nhóm chỉ xuất hiện trong báo cáo cần đối chiếu nhãn trước khi lập brief. Mỗi brief video ghi trạng thái riêng của kịch bản và bản dựng.
 
 Các chỉ dẫn chuyên môn nằm trong [quy-trinh](quy-trinh/). Mục 9 của chỉ mục chung được ưu tiên khi tài liệu cũ khác quy định. Hai bản tổng hợp cũ được giữ trong [lich-su](lich-su/) để tra cứu. Các phân tích, mẫu, ghi chú bàn giao và chiến lược theo sản phẩm nằm trong [tu-lieu](tu-lieu/). Tài liệu nhập giữ nội dung gốc nên có thể ghi đường dẫn của hệ thống trước đây. Tra [bảng đường dẫn](DANH_MUC.md) để tìm đúng vị trí mới. Tệp trùng tên ở hai vai trò có thể có nội dung khác nhau.
 

@@ -15,12 +15,14 @@
 - **Kho video/kịch bản tham chiếu:** `tu-lieu/Kho_Kich_Ban_Tham_Chieu/Kho_Kich_Ban_Tham_Chieu_INDEX.txt`.
 - **Chỉ mục nguồn cho chat biên kịch:** `quy-trinh/README_Dong_Bo_Cho_Chat_Viet_Kich_Ban_2026-11-17.md`.
 
-## 2. Sản phẩm đang có brief – kiểm tra ngày 18/11/2026
+## 2. Sản phẩm đang có brief – kiểm tra ngày 19/11/2026
 
 1. **Cà phê Ezim Coffee:** `brief/san-pham/Ca_Phe_Ezim_Coffee.md`. Bản tự công bố 25/MỘC TÂM/2026 ghi trong một gói 10g có cà phê hòa tan, cacao, **gừng**, mâm xôi, nấm đông trùng và các nguyên liệu khác. Chưa đồng nhất được mọi hình hộp/video với phiên bản đăng ký; không tự gán **gừng đen, nấm linh chi, nhân sâm**; chưa xác minh hướng dẫn lượng nước/nhiệt độ, hàm lượng caffeine thành phẩm, công dụng giảm cân/cải thiện vóc dáng. Thông điệp được thể hiện: cà phê hòa tan dạng gói stick tiện chuẩn bị/mang theo.
 2. **Bột Yến Mạch Hạt Chia:** `brief/san-pham/Bot_Yen_Mach_Hat_Chia.md`. Theo dữ liệu nhãn/người dùng: 12 gói × 15g/hộp, nguyên liệu ngũ cốc/hạt, lưu ý dị ứng óc chó và hạt điều. Không chuyển công dụng nghiên cứu yến mạch đơn lẻ thành hiệu quả thành phẩm.
 3. **Bột Rau Má Đậu Xanh:** `brief/san-pham/Bot_Rau_Ma_Dau_Xanh.md`. Theo người dùng: 10 gói × 15g/hộp, pha một gói với 200–250ml nước; không biến diễn ngôn dân gian “thanh nhiệt” thành tuyên bố điều trị hoặc sinh lý xác nhận.
 4. **Trà thảo mộc ba kích:** `brief/san-pham/Tra_Thao_Moc_Ba_Kich.md`. Theo người dùng: ba kích, sâm cau, ngọc cẩu, nấm đông trùng và một số thảo mộc khác; hướng dẫn hãm 200–250ml nước 95–100°C, ủ 7–10 phút. Số túi/hộp chưa xác minh; không tự công bố công dụng sinh lý hoặc y khoa.
+
+5. **Cà phê Red FIT Coffee:** [brief sản phẩm](../brief/san-pham/Ca_Phe_Red_FIT_Coffee.md). Phiên bản dùng trong bản thử là hộp tối màu 120 g, 12 gói × 10 g, theo ảnh hộp thật và nhãn trang 9. SKU đang gắn trên sàn chờ đối chiếu.
 
 **Nguyên tắc:** Xem brief gốc cho thông tin chính xác, mức xác minh, nguồn và cảnh báo; đây chỉ là tóm tắt định tuyến, không thay thế tài liệu sản phẩm.
 
@@ -31,6 +33,8 @@
 - `VIDEO-EZIM-002_Thu_Nghiem_Pha_Tai_Nha_2026-11-18.md` – Ezim Coffee, pha tại nhà.
 - `VIDEO-EZIM-003_Studio_Review_Ban_Hang_2026-11-18.md` – Ezim Coffee, studio review trực tiếp.
 - `VIDEO-EZIM-004_Chuyen_The_Video_Mau_2026-11-18.md` – Ezim Coffee, bản sửa gần nhất nhấn mạnh **sự quan tâm đến vóc dáng như tâm lý khách hàng**, phản biện lời hứa “eo thon”; **không khẳng định Ezim cải thiện vóc dáng**.
+
+- [VIDEO-REDFIT-001](../brief/video/VIDEO-REDFIT-001_Da_De_Sau_2026-11-19.md) – Red FIT Coffee, bản thử “Đá để sau” theo [phiếu #1](https://github.com/ttv25101999-commits/conten/issues/1).
 
 **Mọi mục trên hiện là kịch bản/brief, chưa có xác minh video thành phẩm.** Các ví dụ thoại chưa triển khai thành kịch bản hoàn chỉnh không tự tạo mã hoặc brief video mới.
 
