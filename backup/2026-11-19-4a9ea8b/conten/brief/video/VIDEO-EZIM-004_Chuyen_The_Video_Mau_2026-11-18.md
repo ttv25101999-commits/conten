@@ -1,0 +1,13 @@
+# BRIEF VIDEO CHO AI CAPTION – VIDEO-EZIM-004
+
+- **Ngày cập nhật:** 18/11/2026 (giờ Việt Nam)
+- **Trạng thái:** Kịch bản đã viết lại để nhấn mạnh mối quan tâm vóc dáng của phụ nữ; **chưa có video hoàn thiện hoặc phiên âm video thực tế để xác minh**. Thay cho bản brief kịch bản 04 trước đây, không phải một video mới.
+- **Sản phẩm:** Cà phê Ezim Coffee – Mộc Tâm; dạng cà phê hòa tan phối trộn, gói stick. Dữ liệu sản phẩm thuộc brief do AI nghiên cứu quản lý tại [Brief sản phẩm hiện hành](../san-pham/Ca_Phe_Ezim_Coffee.md).
+- **Hook chính:** “Chị em mình quan tâm vóc dáng, chắc từng nghe câu uống cà phê là eo thon ngay rồi! Nghe hấp dẫn thật, nhưng mình không chọn một sản phẩm chỉ vì lời hứa như thế đâu.” Đây là lời phản biện **một quảng cáo chưa có bằng chứng**, tuyệt đối không phải tuyên bố Ezim Coffee làm thon eo.
+- **Tóm tắt nội dung video (3 câu):** Nữ MC mở đầu bằng sự hoài nghi trước các lời hứa về vóc dáng, nhấn mạnh việc tìm hiểu thông tin sản phẩm. MC giới thiệu Ezim Coffee dạng gói stick, đưa gói thật cận camera, mở gói và trình diễn pha cà phê theo chỉ dẫn bao bì. Cuối video có ly cà phê thành phẩm, kêu gọi chị em xem thông tin sản phẩm ở giỏ hàng và không tin vào lời hứa thay đổi vóc dáng từ một thức uống.
+- **Nỗi đau/nhu cầu chính:** [GIẢ THUYẾT CHIẾN LƯỢC] Phụ nữ quan tâm vóc dáng nhưng khó phân biệt lời quảng cáo hiệu quả thần tốc với thông tin thật; đồng thời muốn sản phẩm cà phê dạng gói gọn, tiện chuẩn bị.
+- **Điểm nổi bật thực sự được thể hiện trong kịch bản:** Sản phẩm hòa tan chia gói stick; gói nhỏ dễ mang theo; thao tác mở gói, pha theo hướng dẫn bao bì và ly thành phẩm. Không có công dụng cải thiện vóc dáng đã được xác minh.
+- **CTA:** “Thích kiểu cà phê gói tiện pha, chị em xem giỏ hàng nhé.”
+- **Từ khóa/câu cần khớp:** `Cà phê Ezim Coffee`, `Ezim Coffee`, `cà phê hòa tan`, `cà phê gói stick`, `chị em`, `chọn lựa có hiểu biết`, `pha theo hướng dẫn bao bì`.
+- **Lưu ý tuân thủ và độ chính xác:** Không biến từ “vóc dáng” trong hook phản biện thành caption khẳng định Ezim Coffee giúp giảm cân, thon eo, đốt mỡ hoặc cải thiện vóc dáng. Không tự thêm lượng nước, thành phần `gừng đen`, `nấm linh chi`, `nhân sâm`, quy cách 15×10g, giá, khuyến mại khi chưa đối chiếu đúng phiên bản. Không suy từ nghiên cứu nguyên liệu sang tác dụng thành phẩm. Nếu caption dùng cho TikTok Shop, cần đánh giá riêng rủi ro quy định đối với cả ngôn ngữ ngụ ý sản phẩm liên quan quản lý cân nặng.
+- **Nguồn:** Kịch bản VIDEO-EZIM-004 bản sửa trong chat biên kịch ngày 18/11/2026; `/Kien_Thuc_San_Pham_Va_Doi_Thu/00_Dong_Bo_AI_Caption/01_Brief_San_Pham/Ca_Phe_Ezim_Coffee.md` và hồ sơ sản phẩm tự công bố số 25/MỘC TÂM/2026 theo tóm tắt nghiên cứu.
