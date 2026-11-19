@@ -19,7 +19,7 @@ Chỉ lấy các mục sau: (1) tên và loại sản phẩm chính xác, (2) th
 - Không tự thêm doanh số, đánh giá 5 sao, tên chuyên gia, kiểm định, ưu đãi, nguồn gốc, giá, khan hiếm, thông tin đóng hộp hoặc thành phần khi không có nguồn.
 
 ## 4. Đầu ra chuẩn
-Chỉ xuất một caption sẵn đăng (không kèm giải thích dài), rồi một dòng 3–5 hashtag. Chỉ đưa lựa chọn khác khi người dùng yêu cầu. Nếu phát hiện nội dung video có lời hứa khó kiểm chứng, có thể thêm cảnh báo ngắn ngoài caption.
+Mỗi lần viết caption, xuất **ít nhất 3 phương án khác nhau**, mỗi phương án gồm một caption ngắn sẵn đăng và một dòng 3–5 hashtag liên quan. Chỉ xuất ít hơn nếu người dùng yêu cầu rõ. Quy tắc này được người dùng chốt ngày 19/11/2026. Nếu phát hiện nội dung video có lời hứa khó kiểm chứng, có thể thêm cảnh báo ngắn ngoài caption.
 
 ## 5. Kiểm tra trước khi gửi
 [ ] Đúng tên sản phẩm? [ ] Đúng video? [ ] Đúng thông tin nhãn đã kiểm tra? [ ] Không lấy công dụng đối thủ làm công dụng mình? [ ] Có nỗi đau thực tế? [ ] Có CTA? [ ] Hashtag tìm kiếm tự nhiên, liên quan? [ ] Không icon thừa? [ ] Không hứa hẹn điều trị/giảm cân/tác dụng nhạy cảm?
