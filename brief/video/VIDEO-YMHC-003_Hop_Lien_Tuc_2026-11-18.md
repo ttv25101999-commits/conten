@@ -1,5 +1,7 @@
 # BRIEF VIDEO CHUYỂN GIAO CHO AI CAPTION TIKTOK SHOP
 
+[Brief sản phẩm hiện hành](../san-pham/Bot_Yen_Mach_Hat_Chia.md)
+
 **Ngày tạo brief:** 18/11/2026.
 **Trạng thái:** Tóm tắt từ kịch bản đã soạn trong cuộc trò chuyện AI biên kịch; **chưa xác minh video thành phẩm hoặc hình ảnh xuất bản**. Nếu video thực tế được chỉnh sửa, AI biên kịch cần cập nhật brief này.
 **Nguồn:** Kịch bản số 03 “Họp liên tục, lấy đâu thời gian mà pha?” do AI biên kịch soạn trong cuộc trò chuyện ngày 17/11/2026; dữ liệu sản phẩm từ người dùng và hồ sơ Bột Yến Mạch Hạt Chia trong ChatGPT Library.
