@@ -53,6 +53,12 @@ Dùng tên ở cột đầu của bảng dưới đây khi giao và nhận việ
 - Khi có bản quay thành phẩm, kiểm riêng ba điểm: đúng gói/phiên bản, lời khớp hình, CTA caption khớp đoạn kết. Bàn giao phần đã kiểm và đánh dấu phần còn thiếu.
 - Cải tiến xuất phát từ phản hồi hoặc dữ liệu thật. Ghi lợi ích, rủi ro và nguồn dưới **[NHÁP_ĐỀ_XUẤT]**. Khi đề nghị thử 1–2 hướng mới, ghi **[ĐỀ XUẤT THỬ NGHIỆM]**. Chỉ cập nhật luật sau khi người dùng chốt, ghi rõ thay đổi trong chỉ mục và lịch sử Git.
 
+### Bàn giao bắt buộc trên GitHub
+
+- Người dùng giao việc trực tiếp cho từng AI chuyên môn. AI nhận việc lưu mọi đầu ra theo yêu cầu vào kho GitHub `conten` và gắn liên kết đến tệp, commit hoặc pull request trong phiếu giao việc tương ứng. Ghi mã việc, trạng thái và phần còn chờ.
+- Khi trả kết quả trong chat, AI gửi kèm liên kết bàn giao. Chỉ ghi **Đã bàn giao** sau khi kiểm tra đầu ra đã lưu và liên kết mở đúng nội dung. Nếu gặp lỗi ghi hoặc thiếu quyền, ghi **Chờ bàn giao GitHub** và nêu trở ngại cụ thể.
+- Codex dùng các đầu ra đã lưu và phiếu giao việc để rà lỗi, đề xuất cải tiến và tổng hợp lúc 16:00 hằng ngày theo giờ Việt Nam.
+
 ## Phiếu giao việc và brief ý tưởng
 
 AI Điều phối mở một GitHub Issue theo [mẫu phiếu giao việc](.github/ISSUE_TEMPLATE/giao-viec.md) cho mỗi nhiệm vụ đã xác định. Dùng số issue làm mã việc; mỗi khâu có một dòng riêng để theo dõi các nhánh chạy song song. Khi người dùng chỉ gửi tên sản phẩm đã có hồ sơ, chờ họ chọn việc trước khi mở phiếu.
