@@ -12,7 +12,7 @@ Trạng thái: Hồ sơ dự án trên GitHub. Đã thiết lập quy trình gia
 | AI Điều phối | [Chỉ mục chung, mục 9](quy-trinh/chi-muc.md) | Ghi sản phẩm, phiên bản bao bì, mã brief, trạng thái và các khâu chịu tác động. |
 | AI Nghiên cứu | [Tư liệu theo sản phẩm](tu-lieu/) và [báo cáo thị trường](nghien-cuu/bao-cao/) | Cập nhật [brief sản phẩm](brief/san-pham/). Gợi ý góc kể trong phần chuyển giao của đúng sản phẩm. |
 | AI Nội dung | Mục tiêu và brief sản phẩm | Tạo brief ý tưởng khi cần góc kể mới, gắn đường dẫn vào phiếu giao việc. |
-| AI Kịch bản | Brief sản phẩm và thư mục 03_Chuyen_Giao_AI_Bien_Kich của sản phẩm trong tu-lieu | Cập nhật [brief video](brief/video/) theo cùng mã khi sửa bài. |
+| AI Kịch bản | Brief sản phẩm, tư liệu chuyển giao và brief ý tưởng trên phiếu nếu có | Cập nhật [brief video](brief/video/) theo cùng mã khi sửa bài. |
 | AI Caption | Đúng cặp [brief sản phẩm](brief/san-pham/) và [brief video](brief/video/) | Caption mở bằng câu khẳng định, CTA trực tiếp và 3–5 hashtag. |
 | AI Hình ảnh | Brief sản phẩm, ảnh bao bì đúng phiên bản và mẫu nền đã chọn | Bộ ảnh theo quy chuẩn, đối chiếu riêng số gói, chữ và ưu đãi. |
 
@@ -27,4 +27,4 @@ Các chỉ dẫn chuyên môn nằm trong [quy-trinh](quy-trinh/). Mục 9 của
 GitHub là nơi cập nhật chính. Sửa đúng file theo vai trò, ghi rõ nguồn và ngày thay đổi. Khi hai nguồn lệch phiên bản, đánh dấu [CẦN XÁC MINH] trước khi bàn giao. Các cải tiến ở [NHÁP_ĐỀ_XUẤT] đến khi người dùng chốt. Lịch sử thay đổi tiếp theo nằm trong các commit.
 
 
-Xem [quy tắc bàn giao](AGENTS.md#phiếu-giao-việc-và-brief-ý-tưởng) và [mẫu phiếu GitHub](.github/ISSUE_TEMPLATE/giao-viec.md).
+Bắt đầu bằng [AGENTS.md](AGENTS.md) và [lệnh của từng AI](quy-trinh/LENH_CHO_CAC_AI.md). Xem [quy tắc bàn giao](AGENTS.md#phiếu-giao-việc-và-brief-ý-tưởng) và [mẫu phiếu GitHub](.github/ISSUE_TEMPLATE/giao-viec.md).
