@@ -1,5 +1,7 @@
 # BRIEF VIDEO CHO AI CAPTION TIKTOK SHOP
 
+[Brief sản phẩm hiện hành](../san-pham/Ca_Phe_Ezim_Coffee.md)
+
 **Ngày tạo:** 18/11/2026 (giờ Việt Nam)
 **Nguồn:** Kịch bản gốc do AI biên kịch xây dựng theo dữ liệu sản phẩm Ezim Coffee trong ChatGPT Library (hồ sơ chuyển giao 17–18/11/2026). **Trạng thái:** Mới hoàn thiện kịch bản; chưa có video thành phẩm để xác nhận cảnh quay/lời đọc.
 
