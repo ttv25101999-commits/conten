@@ -2,7 +2,7 @@
 
 - **Ngày cập nhật:** 18/11/2026 (giờ Việt Nam)
 - **Trạng thái:** Kịch bản đã viết lại để nhấn mạnh mối quan tâm vóc dáng của phụ nữ; **chưa có video hoàn thiện hoặc phiên âm video thực tế để xác minh**. Thay cho bản brief kịch bản 04 trước đây, không phải một video mới.
-- **Sản phẩm:** Cà phê Ezim Coffee – Mộc Tâm; dạng cà phê hòa tan phối trộn, gói stick. Dữ liệu sản phẩm thuộc brief do AI nghiên cứu quản lý tại `../01_Brief_San_Pham/Ca_Phe_Ezim_Coffee.md`.
+- **Sản phẩm:** Cà phê Ezim Coffee – Mộc Tâm; dạng cà phê hòa tan phối trộn, gói stick. Dữ liệu sản phẩm thuộc brief do AI nghiên cứu quản lý tại [Brief sản phẩm hiện hành](../san-pham/Ca_Phe_Ezim_Coffee.md).
 - **Hook chính:** “Chị em mình quan tâm vóc dáng, chắc từng nghe câu uống cà phê là eo thon ngay rồi! Nghe hấp dẫn thật, nhưng mình không chọn một sản phẩm chỉ vì lời hứa như thế đâu.” Đây là lời phản biện **một quảng cáo chưa có bằng chứng**, tuyệt đối không phải tuyên bố Ezim Coffee làm thon eo.
 - **Tóm tắt nội dung video (3 câu):** Nữ MC mở đầu bằng sự hoài nghi trước các lời hứa về vóc dáng, nhấn mạnh việc tìm hiểu thông tin sản phẩm. MC giới thiệu Ezim Coffee dạng gói stick, đưa gói thật cận camera, mở gói và trình diễn pha cà phê theo chỉ dẫn bao bì. Cuối video có ly cà phê thành phẩm, kêu gọi chị em xem thông tin sản phẩm ở giỏ hàng và không tin vào lời hứa thay đổi vóc dáng từ một thức uống.
 - **Nỗi đau/nhu cầu chính:** [GIẢ THUYẾT CHIẾN LƯỢC] Phụ nữ quan tâm vóc dáng nhưng khó phân biệt lời quảng cáo hiệu quả thần tốc với thông tin thật; đồng thời muốn sản phẩm cà phê dạng gói gọn, tiện chuẩn bị.
