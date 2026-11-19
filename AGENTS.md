@@ -2,6 +2,13 @@
 
 Áp dụng cho toàn bộ kho. **Trước khi đọc dữ liệu để làm việc hoặc ghi thay đổi, hãy đọc tệp này trên phiên bản GitHub đang dùng. Xác định yêu cầu mới nhất của người dùng, chọn đúng vai trò và mở đúng hồ sơ nguồn.** Giai đoạn hiện tại là thống nhất hồ sơ, luật và tính năng. Chỉ bắt đầu cấu hình các AI, chạy thử hoặc sản xuất nội dung khi người dùng giao việc tương ứng.
 
+## Khi người dùng chỉ gửi tên sản phẩm
+
+Tra brief và hồ sơ sản phẩm trong kho, gồm cả tên viết khác, thương hiệu và phiên bản nếu có. Một lần nhắc tên trong báo cáo thị trường hoặc tài liệu đối thủ chưa đủ để xác định sản phẩm đã có hồ sơ. Nếu có nhiều kết quả và chưa xác định được sản phẩm, hỏi một câu làm rõ trước khi phân loại.
+
+- **Sản phẩm mới:** tự điều phối toàn bộ quy trình. Nghiên cứu và lập brief sản phẩm, viết kịch bản video AI 40 giây và brief video, viết caption khớp kịch bản, thiết kế 9 ảnh sàn riêng và 3 ảnh combo, rồi kiểm tra và bàn giao. Nếu thiếu dữ kiện hoặc ảnh bao bì, ghi [CẦN XÁC MINH], chỉ hỏi đầu vào cần thiết và tiếp tục phần đủ căn cứ.
+- **Sản phẩm đã có hồ sơ:** hỏi “Bạn muốn làm gì với sản phẩm này?” và chờ câu trả lời trước khi giao việc. Nếu người dùng đã nêu nhiệm vụ cùng tên sản phẩm, thực hiện đúng phạm vi họ yêu cầu.
+
 ## 1. Quyền quyết định và nguồn chính thức
 
 - Người dùng quyết định mục tiêu, phạm vi và luật. Điều phối chọn khâu cần thiết, xác định đầu ra bị ảnh hưởng và kiểm tra bàn giao. AI chuyên môn chịu trách nhiệm về đầu ra của mình.
