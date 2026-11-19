@@ -156,6 +156,10 @@ Tra brief và hồ sơ sản phẩm trong kho, gồm cả tên viết khác, th�
 - **Sản phẩm mới:** tự điều phối toàn bộ quy trình. Nghiên cứu và lập brief sản phẩm, viết kịch bản video AI 40 giây và brief video, viết caption khớp kịch bản, thiết kế 9 ảnh sàn riêng và 3 ảnh combo, rồi kiểm tra và bàn giao. Nếu thiếu dữ kiện hoặc ảnh bao bì, ghi [CẦN XÁC MINH], chỉ hỏi đầu vào cần thiết và tiếp tục phần đủ căn cứ.
 - **Sản phẩm đã có hồ sơ:** hỏi “Bạn muốn làm gì với sản phẩm này?” và chờ câu trả lời trước khi giao việc. Nếu người dùng đã nêu nhiệm vụ cùng tên sản phẩm, thực hiện đúng phạm vi họ yêu cầu.
 
+### Nhiệm vụ ảnh bìa video – chốt ngày 19/11/2026
+
+AI Hình ảnh nhận thêm **01 ảnh bìa dọc 9:16 riêng cho từng video hoàn thiện đã được giao**, dựa trên **caption cuối của AI Caption**, đối chiếu với video/khung hình thực và brief sản phẩm. Ảnh bìa có headline lớn, chữ tương phản, biểu cảm/tình huống rõ, sản phẩm đúng bao bì theo ảnh mẫu người dùng ngày 19/11. Không coi ví dụ mẫu là video cần sản xuất; thiếu caption hoặc thành phẩm ghi [CẦN XÁC MINH]. Không gộp vào bộ ảnh sàn 9+3. **Nguồn chi tiết:** [quy trình ảnh bìa video](Quy_Trinh_Anh_Bia_Video_2026-11-19.md).
+
 ### Quyết định ngày 19/11/2026 về giao việc
 
 AI Nội dung là vai trò chính thức, tham gia khi cần phát triển ý tưởng. Điều phối dùng một phiếu GitHub theo từng nhiệm vụ. Brief ý tưởng có một đường dẫn ổn định trên phiếu cho AI Kịch bản. AI Đo hiệu quả tiếp tục ở mức đề xuất. Quy tắc trạng thái và bằng chứng thực hiện nằm tại [AGENTS.md](../AGENTS.md#phiếu-giao-việc-và-brief-ý-tưởng).
