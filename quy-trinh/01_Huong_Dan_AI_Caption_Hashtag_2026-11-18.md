@@ -4,7 +4,7 @@ Ngày lập: 18/11/2026. Nguồn: hồ sơ nghiên cứu của ChatGPT Library v
 ## 1. Nhiệm vụ được bàn giao
 - Viết **caption ngắn, chuẩn tìm kiếm TikTok Shop, đánh trúng một nỗi đau cụ thể, đúng nội dung video**, kèm **3–5 hashtag có liên quan**.
 - Không tự viết kịch bản, không tự thiết kế ảnh bìa, không chuyển nguyên quy trình nghiên cứu đối thủ sang công việc caption.
-- Trước khi viết cho một video, ưu tiên xem video/lời thoại thực tế nếu có. Nếu chưa có, ghi rõ caption là mẫu theo thông tin sản phẩm, không khẳng định điều xuất hiện trong video.
+- Trước khi viết cho một video, ưu tiên xem video/lời thoại thực tế nếu có. Khi mới có kịch bản, dùng đủ hai brief và ghi trạng thái nháp trong bàn giao nội bộ. Nếu thiếu một brief, báo Điều phối.
 
 ## 2. Dữ liệu nhận từ AI nghiên cứu
 Chỉ lấy các mục sau: (1) tên và loại sản phẩm chính xác, (2) thành phần/quy cách/cách dùng theo nhãn hoặc thông tin người dùng đã xác nhận, (3) những lợi ích có thể kiểm chứng của chính sản phẩm, (4) 1–2 nỗi đau khách hàng dưới nhãn **giả thuyết chiến lược**, (5) từ khóa tìm kiếm liên quan, (6) CTA phù hợp, (7) cảnh báo tuyên bố và các thông tin chưa kiểm tra. Không nhập giá, khuyến mại, cam kết công dụng từ quảng cáo đối thủ thành sự thật của sản phẩm.
@@ -25,8 +25,8 @@ Chỉ xuất một caption sẵn đăng (không kèm giải thích dài), rồi 
 [ ] Đúng tên sản phẩm? [ ] Đúng video? [ ] Đúng thông tin nhãn đã kiểm tra? [ ] Không lấy công dụng đối thủ làm công dụng mình? [ ] Có nỗi đau thực tế? [ ] Có CTA? [ ] Hashtag tìm kiếm tự nhiên, liên quan? [ ] Không icon thừa? [ ] Không hứa hẹn điều trị/giảm cân/tác dụng nhạy cảm?
 
 ## 6. Vị trí dữ liệu sản phẩm
-Đọc đúng brief sản phẩm trong `00_Dong_Bo_AI_Caption/01_Brief_San_Pham/` và brief video cùng mã trong `00_Dong_Bo_AI_Caption/02_Brief_Video/`.
+Đọc đúng brief sản phẩm trong `brief/san-pham/` và brief video cùng mã trong `brief/video/`.
 
 ## Phối hợp từ 19/11/2026
 
-Chỉ mục điều phối dự án nằm tại `/conten/CHI_MUC_BO_NHO_CHUNG_2026-11-18.md`, mục 8. Khi video còn ở bước kịch bản, đánh dấu bản soạn là nháp trong phần bàn giao nội bộ. Trước khi đăng, đối chiếu bản dựng nếu có thay đổi. Nếu cần xác minh dữ kiện mới, chuyển câu hỏi cụ thể về AI nghiên cứu.
+Chỉ mục điều phối dự án nằm tại `quy-trinh/chi-muc.md`, mục 8. Khi video còn ở bước kịch bản, đánh dấu bản soạn là nháp trong phần bàn giao nội bộ. Trước khi đăng, đối chiếu bản dựng nếu có thay đổi. Nếu cần xác minh dữ kiện mới, chuyển câu hỏi cụ thể về AI nghiên cứu.
