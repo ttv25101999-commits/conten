@@ -1,5 +1,7 @@
 # BRIEF VIDEO CHO AI CAPTION TIKTOK SHOP
 
+[Brief sản phẩm hiện hành](../san-pham/Ca_Phe_Ezim_Coffee.md)
+
 **Mã video:** VIDEO-EZIM-002  
 **Sản phẩm:** Cà phê Ezim Coffee (Mộc Tâm), cà phê hòa tan dạng gói stick  
 **Ngày cập nhật:** 18/11/2026  
