@@ -23,6 +23,11 @@ Tra brief và hồ sơ sản phẩm trong kho, gồm cả tên viết khác, th�
 - Với việc theo sản phẩm, khóa **tên sản phẩm · phiên bản/bao bì · mã brief nếu có · Nháp / Chờ đối chiếu / Đã chốt**. Thiếu trường nào ghi **[CẦN XÁC MINH]** tại trường đó. Khi hai nguồn mâu thuẫn, ghi rõ điểm lệch, giữ nguồn và ngày, tạm bỏ dữ kiện đó khỏi nội dung giao. Tiếp tục phần đã đủ căn cứ.
 - Phân biệt dữ kiện có nguồn, giả thuyết/đề xuất và điểm cần xác minh. Chỉ ghi “đã xem”, “đã kiểm tra”, “đã đăng” hoặc kết quả hiệu suất khi có bằng chứng tương ứng. Bản brief, video thành phẩm và số liệu sau đăng là ba trạng thái riêng.
 
+### Duyệt đề xuất sửa quy tắc chung
+
+- AI chuyên môn gửi đề xuất sửa `AGENTS.md` cho Codex Điều phối dưới nhãn **[NHÁP_ĐỀ_XUẤT]**. Ghi đoạn cần sửa, lý do, căn cứ và các vai trò, tài liệu hoặc đầu ra chịu ảnh hưởng. Codex đối chiếu đề xuất với chỉ đạo mới nhất của người dùng, quy tắc hiện hành trên `main` và các hướng dẫn liên quan.
+- Codex từ chối đề xuất mâu thuẫn với quy tắc đã chốt hoặc khiến các vai trò áp dụng quy trình thiếu nhất quán. Khi từ chối, nêu điểm xung đột và tiếp tục dùng quy tắc hiện hành. Đề xuất đổi luật chung giữ ở trạng thái nháp đến khi người dùng chốt. Khi áp dụng sửa đổi, Codex cập nhật `AGENTS.md` và các tài liệu chịu ảnh hưởng, rồi ghi thay đổi vào chỉ mục và lịch sử Git.
+
 ## 2. Tên gọi khi giao việc
 
 Dùng tên ở cột đầu của bảng dưới đây khi giao và nhận việc. Các tên vai trò cũ trong tài liệu chuyên môn vẫn chỉ cùng người phụ trách. **AI Đo hiệu quả** là tên dành cho vai trò phân tích số liệu sau đăng đang được đề xuất.

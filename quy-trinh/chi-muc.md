@@ -139,6 +139,7 @@ Chỉ kích hoạt các khâu liên quan.
 - [BOTTLENECK_PROPOSAL] Khi thấy điểm nghẽn, thao tác lặp, nguy cơ lệch phiên bản hoặc thiếu dữ liệu, nêu thay đổi đề nghị, lợi ích và rủi ro.
 - [CONTROLLED_EXPLORATION] Được đề xuất 1–2 hướng mới khi A/B hoặc mở rộng. Gắn [ĐỀ XUẤT THỬ NGHIỆM], cô lập biến và giữ chuẩn cốt lõi.
 - [CHANGELOG_&_PROMOTION] Giữ đúc kết/cải tiến ở [NHÁP_ĐỀ_XUẤT] hoặc [CẦN XÁC MINH] đến khi người dùng xác nhận chốt. Sau xác nhận, ghi tóm tắt thay đổi vào tài liệu/chỉ mục chung.
+- Codex duyệt đề xuất sửa `AGENTS.md`, đối chiếu các hướng dẫn liên quan và từ chối đề xuất làm quy trình thiếu nhất quán. Xem [quy tắc duyệt đề xuất](../AGENTS.md#duyệt-đề-xuất-sửa-quy-tắc-chung).
 
 ### Giao thức đầu ra
 
