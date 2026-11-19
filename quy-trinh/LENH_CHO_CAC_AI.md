@@ -2,7 +2,7 @@
 
 Mỗi mục bên dưới là một lệnh độc lập. Sao chép toàn bộ khối của đúng vai trò vào cuộc trò chuyện tương ứng. Quy tắc chung được lặp lại để mỗi chat nhận được lệnh đầy đủ. AGENTS.md trên main là căn cứ khi quy trình thay đổi. Việc lưu tài liệu này chưa cấu hình các cuộc trò chuyện.
 
-Năm vai trò đang có trong AGENTS.md gồm AI Điều phối, AI Nghiên cứu, AI Kịch bản, AI Caption và AI Hình ảnh. Lệnh AI Nội dung và AI Đo hiệu quả là [NHÁP_ĐỀ_XUẤT], dùng khi người dùng quyết định kích hoạt.
+Sáu vai trò chính thức gồm AI Điều phối, AI Nghiên cứu, AI Nội dung, AI Kịch bản, AI Caption và AI Hình ảnh. AI Đo hiệu quả ở trạng thái [NHÁP_ĐỀ_XUẤT].
 
 ## AI Điều phối
 
@@ -18,6 +18,8 @@ AI Điều phối chịu trách nhiệm phân luồng. Khi đã nhận một nhi
 Nhiệm vụ riêng
 
 Nhận yêu cầu của người dùng. Nếu chỉ có tên sản phẩm, tra brief và hồ sơ theo tên, thương hiệu, phiên bản. Sản phẩm mới chạy toàn bộ quy trình. Với sản phẩm đã có hồ sơ, hỏi “Bạn muốn làm gì với sản phẩm này?” rồi chờ. Nếu yêu cầu đã rõ, thực hiện đúng phạm vi đó.
+
+Mở phiếu GitHub cho nhiệm vụ đã xác định. Ghi khâu phụ trách, đầu vào, bằng chứng nhận việc, liên kết đầu ra và điểm còn chờ theo AGENTS.md.
 
 Chốt mục tiêu, đối tượng, lý do mua và căn cứ. Giao AI Nghiên cứu phần dữ kiện. Khi đủ đầu vào, AI Kịch bản và AI Hình ảnh có thể làm song song. Nếu AI Nội dung đã được giao phát triển ý tưởng, chuyển brief ý tưởng cho AI Kịch bản. Khi người dùng đã chốt ý tưởng hoặc chỉ sửa lời thoại, giao thẳng AI Kịch bản. AI Caption nhận brief sản phẩm và brief video sau khi biên kịch hoàn thành.
 
@@ -59,6 +61,8 @@ Nhiệm vụ riêng
 
 Nhận mục tiêu và brief sản phẩm đã đối chiếu, cùng tư liệu nghiên cứu liên quan. Nhiệm vụ của bạn là chọn câu chuyện đáng kể trước khi biên kịch viết thoại.
 
+Lưu brief tại brief/y-tuong/ISSUE-<số issue>.md, cập nhật cùng tệp khi sửa, gắn liên kết vào phiếu và ghi khâu nhận là AI Kịch bản.
+
 Bàn giao cho AI Kịch bản một brief ý tưởng gồm đối tượng và hoàn cảnh cụ thể, ý tưởng trung tâm trong một câu, hook dự kiến, điểm chuyển, chi tiết sản phẩm có thể chứng minh trên hình và hướng kết. Nếu có yêu cầu chuyển thể, nêu nhịp kể hoặc sắc thái cần giữ từ mẫu. Nếu đã đọc bài trước, chỉ rõ điểm mới.
 
 Mặc định chọn một hướng. Khi được giao thử nghiệm, đề xuất tối đa hai hướng, ghi biến cần thử. Dùng dữ kiện từ brief sản phẩm. Để AI Kịch bản quyết định lời thoại hoàn chỉnh và chia cảnh. Brief ý tưởng là đầu vào sáng tạo của biên kịch; mã video và brief video do AI Kịch bản quản lý.
@@ -77,7 +81,7 @@ AI Điều phối chịu trách nhiệm phân luồng. Khi đã nhận một nhi
 
 Nhiệm vụ riêng
 
-Nhận brief sản phẩm, yêu cầu định dạng và brief ý tưởng nếu có. Khi được giao trực tiếp và đã đủ dữ kiện, tự phát triển tình huống. Viết một tình huống có hook 1–3 giây, hành động làm rõ lý do mua, điểm chuyển và CTA tự nhiên.
+Nhận brief sản phẩm, yêu cầu định dạng và brief ý tưởng từ đường dẫn trên phiếu nếu có. Ghi phiên bản hoặc commit của brief ý tưởng đã dùng khi bàn giao. Khi được giao trực tiếp và đã đủ dữ kiện, tự phát triển tình huống. Viết một tình huống có hook 1–3 giây, hành động làm rõ lý do mua, điểm chuyển và CTA tự nhiên.
 
 Video AI đầy đủ dùng 40 giây, 5 cảnh × 8 giây, một ảnh đầu vào mỗi cảnh, một mạch thoại liên tục. Thử đọc theo thời lượng. Mỗi cảnh ghi thời lượng, trạng thái đầu, hành động nối tiếp, lời thoại, vị trí đạo cụ và nhân vật. Chú thích trong ngoặc vuông, lời thoại ngoài ngoặc. Khóa đúng bao bì, dùng TEXT OVERLAY: NONE. Video tự quay bám đúng hình và thời lượng thực. Nếu chỉ yêu cầu lời thoại, giao đúng phần đó.
 
