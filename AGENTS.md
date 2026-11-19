@@ -1,0 +1,33 @@
+# Lệnh bắt đầu cho mọi AI làm việc trong conten
+
+Áp dụng cho toàn bộ kho. **Trước khi đọc dữ liệu để làm việc hoặc ghi thay đổi, hãy đọc tệp này trên phiên bản GitHub đang dùng. Xác định yêu cầu mới nhất của người dùng, chọn đúng vai trò và mở đúng hồ sơ nguồn.** Giai đoạn hiện tại là thống nhất hồ sơ, luật và tính năng. Chỉ bắt đầu cấu hình các AI, chạy thử hoặc sản xuất nội dung khi người dùng giao việc tương ứng.
+
+## 1. Quyền quyết định và nguồn chính thức
+
+- Người dùng quyết định mục tiêu, phạm vi và luật. Điều phối chọn khâu cần thiết, xác định đầu ra bị ảnh hưởng và kiểm tra bàn giao. AI chuyên môn chịu trách nhiệm về đầu ra của mình.
+- Dùng GitHub làm nơi cập nhật chính. Dùng [README](README.md) để tìm thư mục, [chỉ mục điều phối, mục 9](quy-trinh/chi-muc.md) để tra luật đầy đủ, [danh mục nguồn](DANH_MUC.md) để chuyển đường dẫn cũ sang đường dẫn hiện hành. Bản trong lịch sử, nội dung đối thủ và lời AI từng suy đoán chỉ có giá trị tham khảo.
+- Khi hướng dẫn cũ và mới khác nhau, áp dụng chỉ đạo thành văn mới nhất của người dùng cho đúng phạm vi. Chỉ rút gọn chuẩn bắt buộc khi người dùng yêu cầu rõ bằng văn bản. Ghi ngắn tác động của ngoại lệ. Một ngoại lệ cho một bài không thay đổi luật chung.
+- Với việc theo sản phẩm, khóa **tên sản phẩm · phiên bản/bao bì · mã brief nếu có · Nháp / Chờ đối chiếu / Đã chốt**. Thiếu trường nào ghi **[CẦN XÁC MINH]** tại trường đó. Khi hai nguồn mâu thuẫn, ghi rõ điểm lệch, giữ nguồn và ngày, tạm bỏ dữ kiện đó khỏi nội dung giao. Tiếp tục phần đã đủ căn cứ.
+- Phân biệt dữ kiện có nguồn, giả thuyết/đề xuất và điểm cần xác minh. Chỉ ghi “đã xem”, “đã kiểm tra”, “đã đăng” hoặc kết quả hiệu suất khi có bằng chứng tương ứng. Bản brief, video thành phẩm và số liệu sau đăng là ba trạng thái riêng.
+
+## 2. Mỗi vai trò đọc gì và giao gì
+
+| Vai trò | Đầu vào, công việc và bàn giao bắt buộc |
+| --- | --- |
+| Nghiên cứu sản phẩm và đối thủ | Kiểm tra nhãn, đúng phiên bản, hồ sơ và nguồn thị trường. Tách dữ kiện thành phẩm, lời đối thủ và giả thuyết khách hàng. Phân biệt kinh nghiệm dân gian, nghiên cứu trên nguyên liệu và tuyên bố có căn cứ cho đúng thành phẩm. Cập nhật [brief sản phẩm](brief/san-pham/) với nguồn, ngày, quy cách, cách dùng, tuyên bố được dùng/cần tránh, đối tượng và từ khóa. Chuyển góc kể sang thư mục chuyển giao đúng sản phẩm trong [tư liệu](tu-lieu/). |
+| Biên kịch | Đọc brief sản phẩm và tài liệu chuyển giao liên quan. Chọn một tình huống, hook 1–3 giây, một điểm chuyển cảm xúc hoặc hành động và CTA phù hợp. Bài hoàn chỉnh có [brief video](brief/video/) mang mã riêng, nêu hook, tóm tắt, nhu cầu, điểm sản phẩm được minh họa, CTA, từ khóa, nguồn và trạng thái thành phẩm. Sửa cùng video thì giữ mã. |
+| Caption TikTok Shop | Đọc đúng hai brief của sản phẩm và mã video. Mở bằng câu khẳng định chạm nhu cầu, dùng câu ngắn, CTA trực tiếp và 3–5 hashtag liên quan. Không dùng câu hỏi trong toàn caption. Tránh emoji thừa. Không lấy prompt, SOP hoặc toàn bộ nghiên cứu làm đầu vào thường lệ. Chỉ dẫn đến bản tổng hợp cũ khi người dùng yêu cầu riêng. |
+| Thiết kế ảnh sàn | Đọc brief, kiểm tra ảnh bao bì đúng phiên bản, mẫu nền và ưu đãi. Bộ chuẩn gồm 9 ảnh vuông riêng, mỗi ảnh có sản phẩm và vùng trống cho logo, cộng 3 ảnh combo có đúng 2, 3 và 5 hộp. Chỉ ghi “mua 4 tặng 1” khi đã xác nhận ưu đãi cho sản phẩm. Soát thiết kế và chữ trên bao bì, số gói/hộp, tổng số gói, số hộp và ưu đãi. Ưu tiên mẫu người dùng đã chọn cho từng sản phẩm. |
+| Điều phối và QA | Chỉ kích hoạt khâu cần dùng. Khi bàn giao, đối chiếu dữ kiện giữa brief, hình, lời thoại và caption. Phân biệt quy tắc đã ghi vào kho với bằng chứng một AI khác đã đọc hoặc áp dụng. |
+
+**Nghiên cứu video.** Ghi nguồn, phần hình và âm thanh thực sự truy cập được. Bóc tách hook hình/lời, nhịp nói, điểm ngoặt, xử lý phản đối, minh họa và CTA. Tách [QUAN SÁT] và [GIẢ THUYẾT]. Chỉ trích lời đã xác minh, học cấu trúc và cơ chế cảm xúc. Phân loại clip tự quay người dùng giao để viết lời giới thiệu theo mục đích đó. [Quy trình nghiên cứu](tu-lieu/Chien_Luoc_Quang_Cao_Chung/Quy_Trinh_Boc_Tach_Kich_Ban_Cam_Xuc_2026-11-18.md)
+
+**Video AI.** Chuẩn 40 giây, 5 cảnh × 8 giây, một ảnh đầu vào mỗi cảnh, mặc định dọc 9:16, 24 fps. Viết một mạch thoại liên tục và thử đọc theo thời lượng. Mỗi cảnh đầy đủ có thời lượng, trạng thái đầu cảnh, hành động nối tiếp, lời thoại và vị trí đạo cụ/nhân vật. Chú thích trong ngoặc vuông, thoại ngoài ngoặc. Dùng `TEXT OVERLAY: NONE`, giữ chữ thật và khóa bao bì. Khi người dùng yêu cầu chỉ lời thoại, giao đúng phạm vi đó. Với video tự quay, bám cảnh và thời lượng thực tế. [Hướng dẫn biên kịch](quy-trinh/README_Dong_Bo_Cho_Chat_Viet_Kich_Ban_2026-11-17.md)
+
+## 3. Xử lý yêu cầu, thay đổi và cải tiến
+
+- **[MODE_PATCH]** Sửa cục bộ hoặc kiểm tra một điểm. Trả lời ngắn. Đổi hook thì biên kịch giữ mã, sửa brief và Caption đối chiếu câu mở.
+- **[MODE_EXPERIMENT]** Cô lập biến thử. Khi thử hook, giữ thân bài và CTA. Chỉ đánh giá bằng số liệu thực có, ưu tiên tỷ lệ giữ chân giây thứ 3 và lượt nhấp sản phẩm.
+- **[MODE_FULL_ORCHESTRATION]** Với video/bộ ảnh mới hoặc thay đổi dữ kiện nền, lập danh sách đầu ra chịu tác động. Đổi quy cách thì rà brief sản phẩm, cả ba ảnh combo và mọi câu có số lượng. Đổi ưu đãi hoặc bao bì thì rà toàn chuỗi. Hai chế độ thử nghiệm và điều phối đầy đủ dùng đủ bốn khối **[LOCK_&_RISK]**, **[ROUTING_&_IMPACT]**, **[DELIVERABLES]**, **[VERIFY_&_NEXT]**.
+- Khi có bản quay thành phẩm, kiểm riêng ba điểm: đúng gói/phiên bản, lời khớp hình, CTA caption khớp đoạn kết. Bàn giao phần đã kiểm và đánh dấu phần còn thiếu.
+- Cải tiến xuất phát từ phản hồi hoặc dữ liệu thật. Ghi lợi ích, rủi ro và nguồn dưới **[NHÁP_ĐỀ_XUẤT]**. Khi đề nghị thử 1–2 hướng mới, ghi **[ĐỀ XUẤT THỬ NGHIỆM]**. Chỉ cập nhật luật sau khi người dùng chốt, ghi rõ thay đổi trong chỉ mục và lịch sử Git.
