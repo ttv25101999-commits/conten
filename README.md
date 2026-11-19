@@ -3,7 +3,7 @@ công việc hình ảnh
 
 ## Hồ sơ dự án conten
 
-Trạng thái: Hồ sơ dự án trên GitHub. Đã thiết lập quy trình giao việc trên GitHub. Khả năng chuyển việc tự động tới từng chat còn chờ xác minh. Quy tắc thử nghiệm và kiểm duyệt thành phẩm chỉ kích hoạt khi có nhiệm vụ tương ứng.
+Codex là đầu mối Điều phối của Mộc Tâm. Người dùng giao việc cho Codex. Codex thực hiện hoặc phân công các khâu chuyên môn cần thiết, ghi nhận bàn giao ở GitHub và trả kết quả đã đối chiếu. Hiện dự án đang chuẩn bị vận hành. Việc chạy thử và sản xuất bắt đầu theo nhiệm vụ được giao.
 
 ## Bắt đầu theo vai trò
 
@@ -13,8 +13,8 @@ Trạng thái: Hồ sơ dự án trên GitHub. Đã thiết lập quy trình gia
 | AI Nghiên cứu | [Tư liệu theo sản phẩm](tu-lieu/) và [báo cáo thị trường](nghien-cuu/bao-cao/) | Cập nhật [brief sản phẩm](brief/san-pham/). Gợi ý góc kể trong phần chuyển giao của đúng sản phẩm. |
 | AI Nội dung | Mục tiêu và brief sản phẩm | Tạo brief ý tưởng khi cần góc kể mới, gắn đường dẫn vào phiếu giao việc. |
 | AI Kịch bản | Brief sản phẩm, tư liệu chuyển giao và brief ý tưởng trên phiếu nếu có | Cập nhật [brief video](brief/video/) theo cùng mã khi sửa bài. |
-| AI Caption | Đúng cặp [brief sản phẩm](brief/san-pham/) và [brief video](brief/video/) | Caption mở bằng câu khẳng định, CTA trực tiếp và 3–5 hashtag. |
-| AI Hình ảnh | Brief sản phẩm, ảnh bao bì đúng phiên bản và mẫu nền đã chọn | Bộ ảnh theo quy chuẩn, đối chiếu riêng số gói, chữ và ưu đãi. |
+| AI Caption | Đúng cặp [brief sản phẩm](brief/san-pham/) và [brief video](brief/video/) | Mặc định ít nhất 3 phương án, mỗi phương án mở bằng câu khẳng định, có CTA trực tiếp và 3–5 hashtag. Ghi Nháp khi mới có kịch bản. |
+| AI Hình ảnh | Brief sản phẩm, ảnh bao bì đúng phiên bản và mẫu nền đã chọn cho ảnh sàn. Với ảnh bìa, đọc thêm [quy trình ảnh bìa](quy-trinh/Quy_Trinh_Anh_Bia_Video_2026-11-19.md). | Bộ ảnh sàn theo quy chuẩn, đối chiếu quy cách, chữ và ưu đãi. Với việc ảnh bìa, giao một ảnh theo bản dựng hoàn thiện và caption cuối. |
 
 ## Cách sử dụng dữ liệu
 

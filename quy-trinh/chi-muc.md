@@ -77,21 +77,22 @@
 
 ## 8. Điều phối dự án conten từ ngày 19/11/2026
 
-Đầu mối là Codex trong cuộc trò chuyện điều phối. Người dùng giao mục tiêu, sản phẩm và tư liệu nếu có. Codex xác định đầu ra, chọn vai trò thực hiện, đối chiếu bản bàn giao và trả kết quả cùng các điểm còn thiếu. Trong từng cuộc trò chuyện độc lập, AI thực hiện mở hướng dẫn đúng vai trò khi nhận việc. Chỉ ghi đã thực hiện khi có sản phẩm đầu ra hoặc xác nhận thực tế.
+Codex là đầu mối nhận mục tiêu, sản phẩm và tư liệu từ người dùng. Codex chọn các vai trò cần thiết, thực hiện hoặc phân công từng khâu theo [AGENTS.md](../AGENTS.md#cách-codex-điều-hành), đối chiếu bản bàn giao và trả kết quả cùng các điểm còn thiếu. Mỗi khâu mở hướng dẫn và nguồn đúng vai trò. Ghi trạng thái theo sản phẩm đầu ra hoặc xác nhận thực tế.
 
 | Vai trò | Đọc khi bắt đầu | Kết quả chịu trách nhiệm |
 | --- | --- | --- |
 | Điều phối | Yêu cầu mới nhất, chỉ mục này, brief liên quan | Ghi sản phẩm/phiên bản, mục tiêu, kênh, người phụ trách, đầu ra và trạng thái. Đối chiếu câu chữ, hình ảnh và CTA trước khi giao. |
 | Nghiên cứu | Nhãn, hồ sơ sản phẩm, tư liệu thị trường có nguồn | Cập nhật brief sản phẩm tại brief/san-pham. Chuyển kỹ thuật kể chuyện và nguồn cho biên kịch qua 03_Chuyen_Giao_AI_Bien_Kich. |
-| Biên kịch | Brief sản phẩm, bản chuyển giao phù hợp, video thật nếu có | Kịch bản hoặc lời giới thiệu theo yêu cầu. Khi có bài hoàn chỉnh, cập nhật brief trong brief/video, ghi rõ đã xem thành phẩm hay mới có kịch bản. |
-| Caption | Hai brief của đúng sản phẩm và mã video | Một caption mở bằng câu khẳng định chạm nhu cầu, CTA trực tiếp và 3–5 hashtag. Đối chiếu lại khi bản dựng thay đổi. |
-| Thiết kế ảnh sàn | Brief sản phẩm, ảnh bao bì đúng phiên bản, mẫu nền và ưu đãi đã xác nhận | Bộ 9 ảnh vuông riêng và 3 ảnh combo theo quy ước của dự án ảnh. Đếm đúng 2, 3 và 5 hộp cho từng combo. Soát tên, chữ, khoảng trống logo và số lượng. Chỉ ghi ưu đãi mua 4 tặng 1 khi đã xác nhận cho đúng sản phẩm. |
+| Nội dung | Mục tiêu và brief sản phẩm đã đối chiếu | Brief ý tưởng trên phiếu khi cần phát triển góc kể. |
+| Kịch bản | Brief sản phẩm, bản chuyển giao phù hợp, video thật nếu có | Kịch bản hoặc lời giới thiệu theo yêu cầu. Cập nhật brief theo cùng mã. Khi đối chiếu bản dựng, ghi phiên bản, cảnh, lời và CTA đã kiểm tra trong brief trước khi giao Caption. |
+| Caption | Hai brief của đúng sản phẩm và mã video | Mặc định ít nhất 3 phương án, mỗi phương án mở bằng câu khẳng định chạm nhu cầu, có CTA trực tiếp và 3–5 hashtag. Ghi Nháp khi mới có kịch bản. Gắn vị trí bản đã chốt và phiên bản trên phiếu. |
+| Hình ảnh | Brief sản phẩm, ảnh bao bì đúng phiên bản, mẫu nền và ưu đãi đã xác nhận. Với ảnh bìa, thêm bản video hoàn thiện hoặc khung hình đã xác nhận từ bản đó, caption cuối và mẫu bìa người dùng chọn. | Bộ 9 ảnh sàn vuông và 3 ảnh combo đúng 2, 3 và 5 hộp khi được giao. Soát tên, chữ, khoảng trống logo, số lượng và ưu đãi. Với việc ảnh bìa, bàn giao một ảnh riêng theo [quy trình ảnh bìa](./Quy_Trinh_Anh_Bia_Video_2026-11-19.md). |
 
 **Khi sửa.** Giữ mã cũ cho một video đang chỉnh. Người sở hữu brief ghi ngày, trường thay đổi và nguồn. Điều phối xác định chính xác đầu ra bị ảnh hưởng. Ví dụ, nếu sửa số gói/hộp thì soát ảnh combo và các câu có số lượng. Khi chỉ đổi hook của video, biên kịch cập nhật brief video, Caption kiểm lại câu mở. Khi hai nguồn mâu thuẫn, ghi hai nguồn và tạm bỏ riêng chi tiết đó khỏi bản giao.
 
 **Mẫu ghi một việc.** Sản phẩm/phiên bản • mã video hoặc tên bộ ảnh • mục tiêu/kênh • nguồn và ngày • người phụ trách • trạng thái thực tế • đầu ra liên quan • điểm còn chờ. Các mốc có thể ghi là đã có brief, đã có kịch bản, đã xem thành phẩm, đã đăng, đã có số liệu. Chỉ ghi mốc nào có căn cứ.
 
-**Thử vận hành.** Dùng VIDEO-EZIM-004 để kiểm tra đường bàn giao có sẵn. Khi nhận clip, soát cảnh và CTA, cập nhật cùng mã rồi viết caption. Với nội dung tiếp theo có thể thử hai hook cho cùng một đoạn thân bài. Nếu đã đăng và có số liệu, ghi theo từng mã lượt xem, tỷ lệ giữ chân ở giây thứ 3 và lượt nhấp sản phẩm trên cùng khoảng thời gian. Ghi rõ chỉ số nào nền tảng thực sự cung cấp. Điều phối dùng kết quả để chọn thử nghiệm kế tiếp.
+**Thử vận hành khi người dùng giao.** Dùng VIDEO-EZIM-004 để kiểm tra đường bàn giao có sẵn. Khi nhận clip, soát cảnh và CTA, cập nhật cùng mã rồi viết caption. Với nội dung tiếp theo có thể thử hai hook cho cùng một đoạn thân bài. Nếu đã đăng và có số liệu, ghi theo từng mã lượt xem, tỷ lệ giữ chân ở giây thứ 3 và lượt nhấp sản phẩm trên cùng khoảng thời gian. Ghi rõ chỉ số nào nền tảng thực sự cung cấp. Điều phối dùng kết quả để chọn thử nghiệm kế tiếp.
 
 ## 9. Quy tắc điều phối và kiểm duyệt do người dùng ban hành ngày 19/11/2026
 
@@ -115,14 +116,15 @@ Chỉ kích hoạt các khâu liên quan.
 | --- | --- | --- |
 | [STAGE_RESEARCH] | Nhãn, hồ sơ, nguồn thị trường | Brief sản phẩm chính thức và góc kể chuyện cho biên kịch. Tách [Dữ kiện sản phẩm], [Lời đối thủ], [Giả thuyết khách hàng]. |
 | [STAGE_SCRIPT] | Brief sản phẩm, góc kể, định dạng và thời lượng | Kịch bản/lời giới thiệu và brief video có mã riêng. Video AI 40 giây, 5 cảnh, thoại liên tục. Video tự quay khớp hình và thời lượng thực tế. |
-| [STAGE_CAPTION] | Brief sản phẩm và brief đúng mã video | Caption ngắn mở bằng câu khẳng định chạm nhu cầu, CTA trực tiếp, 3–5 hashtag. Chỉ dẫn đến bản sản phẩm tổng hợp cũ khi người dùng yêu cầu riêng. |
-| [STAGE_VISUAL] | Brief sản phẩm, ảnh bao bì đúng phiên bản, mẫu nền đã chọn | Đặc tả/bộ ảnh sàn gồm 9 ảnh riêng và 3 ảnh combo. Kèm checklist ghi kết quả đối chiếu số gói/hộp, chữ trên bao bì và ưu đãi. |
+| [STAGE_CAPTION] | Brief sản phẩm và brief đúng mã video | Mặc định ít nhất 3 phương án, mỗi phương án mở bằng câu khẳng định chạm nhu cầu, có CTA trực tiếp và 3–5 hashtag. Chỉ dẫn đến bản sản phẩm tổng hợp cũ khi người dùng yêu cầu riêng. |
+| [STAGE_VISUAL] | Brief sản phẩm, ảnh bao bì đúng phiên bản và mẫu người dùng chọn. Ảnh bìa cần bản video hoàn thiện hoặc khung hình đã xác nhận từ bản đó, cùng caption cuối. | Đặc tả/bộ ảnh sàn gồm 9 ảnh riêng và 3 ảnh combo, kèm kết quả đối chiếu quy cách, chữ và ưu đãi. Với việc ảnh bìa, giao một ảnh riêng theo [quy trình ảnh bìa](./Quy_Trinh_Anh_Bia_Video_2026-11-19.md). |
 
 ### Ma trận tác động
 
 | Thay đổi | Đầu ra cần rà |
 | --- | --- |
-| Câu mở video | Giữ mã video, cập nhật kịch bản và brief. Đối chiếu câu mở caption. |
+| Câu mở video | Giữ mã video, cập nhật kịch bản và brief. Đối chiếu câu mở caption và ảnh bìa liên quan. |
+| Bản dựng hoặc caption cuối | Cập nhật phiên bản liên quan trên phiếu. Đối chiếu lại caption nếu nội dung bản dựng đổi và rà ảnh bìa theo cặp video/caption mới. |
 | Số gói/hộp hoặc quy cách | Nghiên cứu cập nhật brief sản phẩm. Điều phối, ảnh, biên kịch và Caption rà mọi nội dung ghi số lượng, đặc biệt cả 3 ảnh combo. |
 | Ưu đãi, bao bì hoặc phiên bản | Đối chiếu toàn chuỗi từ brief sản phẩm, kịch bản, caption đến chữ trên bao bì và mọi hình ảnh/ưu đãi liên quan. |
 | Thay đổi khác | Liệt kê rõ tập đầu ra bị ảnh hưởng trước khi chốt. |
@@ -159,7 +161,6 @@ Tra brief và hồ sơ sản phẩm trong kho, gồm cả tên viết khác, th�
 ### Nhiệm vụ ảnh bìa video – chốt ngày 19/11/2026
 
 AI Hình ảnh nhận thêm **01 ảnh bìa dọc 9:16 riêng cho từng video hoàn thiện đã được giao**, dựa trên **caption cuối của AI Caption**, đối chiếu với video/khung hình thực và brief sản phẩm. Ảnh bìa có headline lớn, chữ tương phản, biểu cảm/tình huống rõ, sản phẩm đúng bao bì theo ảnh mẫu người dùng ngày 19/11. Không coi ví dụ mẫu là video cần sản xuất; thiếu caption hoặc thành phẩm ghi [CẦN XÁC MINH]. Không gộp vào bộ ảnh sàn 9+3. **Nguồn chi tiết:** [quy trình ảnh bìa video](Quy_Trinh_Anh_Bia_Video_2026-11-19.md).
-
 ### Quyết định ngày 19/11/2026 về giao việc
 
-AI Nội dung là vai trò chính thức, tham gia khi cần phát triển ý tưởng. Điều phối dùng một phiếu GitHub theo từng nhiệm vụ. Brief ý tưởng có một đường dẫn ổn định trên phiếu cho AI Kịch bản. AI Đo hiệu quả tiếp tục ở mức đề xuất. Quy tắc trạng thái và bằng chứng thực hiện nằm tại [AGENTS.md](../AGENTS.md#phiếu-giao-việc-và-brief-ý-tưởng).
+Codex thực hiện vai trò Điều phối và chịu trách nhiệm bàn giao cuối. AI Nội dung là vai trò chính thức, tham gia khi cần phát triển ý tưởng. Điều phối dùng một phiếu GitHub theo từng nhiệm vụ. Brief ý tưởng có một đường dẫn ổn định trên phiếu cho AI Kịch bản. AI Đo hiệu quả tiếp tục ở mức đề xuất. Quy tắc trạng thái và bằng chứng thực hiện nằm tại [AGENTS.md](../AGENTS.md#phiếu-giao-việc-và-brief-ý-tưởng).

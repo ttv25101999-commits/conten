@@ -10,6 +10,10 @@ title: ''
 - Mã và liên kết brief sản phẩm:
 - Brief ý tưởng (nếu cần):
 - Mã và liên kết brief video (khi có):
+- Liên kết ảnh bao bì và nguồn xác nhận phiên bản (khi áp dụng):
+- Liên kết và phiên bản video hoặc khung hình đã đối chiếu (khi áp dụng):
+- Vị trí lưu caption cuối và phiên bản/ngày chốt (khi áp dụng):
+- Liên kết mẫu ảnh bìa người dùng chọn (khi áp dụng):
 - Dữ kiện cần xác minh:
 
 ## Phân công
@@ -22,4 +26,5 @@ Chỉ giữ các khâu cần dùng. Ghi trạng thái riêng cho từng khâu.
 ## Kiểm tra và bàn giao
 - Khâu nhận tiếp theo:
 - Kết quả điều phối đã đối chiếu:
+- Liên kết và trạng thái ảnh bìa (khi được giao):
 - Phần còn chờ và người phụ trách:
