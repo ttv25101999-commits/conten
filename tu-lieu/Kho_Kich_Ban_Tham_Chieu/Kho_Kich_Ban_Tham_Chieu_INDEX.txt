@@ -17,3 +17,9 @@ QUY TẮC CHUYỂN THỂ:
 - Kịch bản tạo mới mặc định đúng 5 cảnh × 8 giây, một bản thoại master tiếng Việt 40 giây chạy liên tục qua điểm cắt 8/16/24/32s.
 - Không tự thêm lời chứng thực, công dụng chữa bệnh, ưu đãi, giá hoặc bảo đảm chưa kiểm chứng.
 - Mỗi nguồn có tệp video gốc, ghi chú phân tích và bảng khung hình tham chiếu khi có.
+
+BỔ SUNG 20/11/2026 — 12 KỊCH BẢN TXT DO NGƯỜI DÙNG GỬI (BỘT SEN/GẠO LỨT)
+KB-006 đến KB-017 | 12 tệp nguyên văn (giữ cả lỗi nhận dạng) | Bảng phân tích hook, phong cách, nhịp kể, CTA và bản bàn giao AI Kịch bản | tu-lieu/Kho_Kich_Ban_Tham_Chieu/Bo_12_Kich_Ban_Mau_Bot_Sen_Gao_Lut_2026-11-20/00_Bang_Phan_Tich.md
+Thư mục nguồn từng mẫu: tu-lieu/Kho_Kich_Ban_Tham_Chieu/Bo_12_Kich_Ban_Mau_Bot_Sen_Gao_Lut_2026-11-20/01_Nguyen_Van/
+Bản chuyển giao ngắn: tu-lieu/Kho_Kich_Ban_Tham_Chieu/Bo_12_Kich_Ban_Mau_Bot_Sen_Gao_Lut_2026-11-20/02_Ban_Giao_AI_Kich_Ban.md
+Trạng thái: chờ đối chiếu văn bản với từng video/audio; không phải brief sản phẩm hay công dụng đã xác minh.
