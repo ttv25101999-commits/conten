@@ -12,4 +12,5 @@
 - **CTA:** “Ai muốn tìm hiểu thì mở giỏ hàng xem Bột Yến Mạch Hạt Chia Mộc Tâm nhé.” Chỉ dùng khi video gắn đúng giỏ sản phẩm.
 - **Từ khóa:** Bột Yến Mạch Hạt Chia Mộc Tâm; ngũ cốc pha uống; yến mạch hạt chia; 12 gói 15g; đồ uống buổi sáng; ngũ cốc dạng gói; cách pha.
 - **[CẦN XÁC MINH]:** Bao bì phiên bản hiện bán, nhãn pha hai bước, ảnh 5 cảnh, nhịp đọc 40 giây, bản dựng/video thành phẩm. Không có đánh giá thật hoặc số liệu thành phẩm; không suy diễn thay thế hoàn toàn bữa sáng.
+- **Bàn giao ảnh đầu vào theo Issue #9:** AI Kịch bản chỉ gửi yêu cầu hình; AI Hình ảnh chịu trách nhiệm tạo và kiểm ảnh không gian/sản phẩm theo [brief ảnh VIDEO-YMHC-005](../../san-xuat/anh-video/VIDEO-YMHC-005/BRIEF_HINH_ANH.md), **không người, không tay**, 5 ảnh 9:16. **Chưa có bằng chứng AI Hình ảnh nhận việc hoặc đã tạo ảnh**.
 - **Bàn giao:** AI Điều phối soát nội dung, AI Nghiên cứu đối chiếu nhãn khi có ảnh, AI tạo prompt sản xuất từ kịch bản; AI Caption đọc brief này cùng brief sản phẩm đã đối chiếu.
