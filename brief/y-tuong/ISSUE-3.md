@@ -1,4 +1,4 @@
-# Ba mẫu quảng cáo Bột Yến Mạch Hạt Chia Mộc Tâm
+# Sáu mẫu quảng cáo Bột Yến Mạch Hạt Chia Mộc Tâm
 
 - Mã việc. [#3](https://github.com/ttv25101999-commits/conten/issues/3).
 - Trạng thái. Nháp.
@@ -29,6 +29,30 @@ Quay cận tay khuấy với ít nước lọc, rồi mới rót thêm nước s
 **Gợi ý quay**
 
 Quay cận lúc rót ngũ cốc vào ly đá, với gói sản phẩm trong khung hình.
+
+## 4. Bỏ vài gói vào balô đi chơi
+
+> Đi chơi hai ngày, mình nhét vài gói này vào ngăn nhỏ của balô. Đến chỗ nghỉ, lúc muốn uống ngũ cốc thì lấy một gói Bột Yến Mạch Hạt Chia Mộc Tâm ra pha. Xem sản phẩm trong giỏ hàng để chuẩn bị cho chuyến đi tới.
+
+**Gợi ý quay**
+
+Quay cảnh cất gói vào balô, rồi chuyển sang ly ngũ cốc ở chỗ nghỉ.
+
+## 5. Lật hộp xem có gì bên trong
+
+> Ủa, có cả đậu đỏ hả? Lật mặt sau hộp Bột Yến Mạch Hạt Chia Mộc Tâm sẽ thấy cả gạo lứt đỏ và đậu đỏ trong bảng thành phần. Mình quay cận nhãn để bạn dễ xem trước khi chọn. Sản phẩm có óc chó và hạt điều. Bấm vào giỏ hàng để xem thêm.
+
+**Gợi ý quay**
+
+Quay rõ toàn bộ bảng thành phần trên hộp, rồi chỉ vào dòng có gạo lứt đỏ và đậu đỏ.
+
+## 6. Mỗi người mang một món mới
+
+> Lần này qua chơi, mỗi đứa chuẩn bị một món mới nha. Món của mình là Bột Yến Mạch Hạt Chia Mộc Tâm. Pha hai ly ngũ cốc ấm, đưa bạn một ly rồi tới lượt thử món bạn mang. Muốn rủ ai đó thử cùng, đặt một hộp trong giỏ hàng.
+
+**Gợi ý quay**
+
+Đặt món người bạn mang lên bàn, rồi đẩy một ly ngũ cốc về phía bạn.
 
 ## Ghi chú nội bộ
 
