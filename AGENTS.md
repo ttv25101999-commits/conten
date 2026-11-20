@@ -21,6 +21,7 @@ Tra brief và hồ sơ sản phẩm trong kho, gồm cả tên viết khác, th�
 - Dùng GitHub làm nơi cập nhật chính. Dùng [README](README.md) để tìm thư mục, [chỉ mục điều phối, mục 9](quy-trinh/chi-muc.md) để tra luật đầy đủ, [danh mục nguồn](DANH_MUC.md) để chuyển đường dẫn cũ sang đường dẫn hiện hành. Bản trong lịch sử, nội dung đối thủ và lời AI từng suy đoán chỉ có giá trị tham khảo.
 - Khi hướng dẫn cũ và mới khác nhau, áp dụng chỉ đạo thành văn mới nhất của người dùng cho đúng phạm vi. Chỉ rút gọn chuẩn bắt buộc khi người dùng yêu cầu rõ bằng văn bản. Ghi ngắn tác động của ngoại lệ. Một ngoại lệ cho một bài không thay đổi luật chung.
 - Với việc theo sản phẩm, khóa **tên sản phẩm · phiên bản/bao bì · mã brief nếu có · Nháp / Chờ đối chiếu / Đã chốt**. Thiếu trường nào ghi **[CẦN XÁC MINH]** tại trường đó. Khi hai nguồn mâu thuẫn, ghi rõ điểm lệch, giữ nguồn và ngày, tạm bỏ dữ kiện đó khỏi nội dung giao. Tiếp tục phần đã đủ căn cứ.
+- Trước khi báo thiếu ảnh bao bì, tra [danh mục ảnh bao bì Mộc Tâm](tu-lieu/anh-bao-bi/README.md) theo tên sản phẩm và quy cách. Khi liên kết mở được, ghi rõ ảnh đã dùng. Nếu còn thiếu, chỉ rõ tệp, mặt nhãn hoặc phiên bản cần bổ sung.
 - Phân biệt dữ kiện có nguồn, giả thuyết/đề xuất và điểm cần xác minh. Chỉ ghi “đã xem”, “đã kiểm tra”, “đã đăng” hoặc kết quả hiệu suất khi có bằng chứng tương ứng. Bản brief, video thành phẩm và số liệu sau đăng là ba trạng thái riêng.
 
 ### Duyệt đề xuất sửa quy tắc chung
