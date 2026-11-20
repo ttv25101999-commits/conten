@@ -87,6 +87,8 @@ Nhiệm vụ riêng
 
 Nhận brief sản phẩm, yêu cầu định dạng và brief ý tưởng từ đường dẫn trên phiếu nếu có. Ghi phiên bản hoặc commit của brief ý tưởng đã dùng khi bàn giao. Khi được giao trực tiếp và đã đủ dữ kiện, tự phát triển tình huống. Viết một tình huống có hook 1–3 giây, hành động làm rõ lý do mua, điểm chuyển và CTA tự nhiên. Viết lời liền mạch theo nhịp nói rồi đọc thử để canh mốc chuyển hình. Dùng hành động, chi tiết cận cảnh hoặc âm thanh phù hợp để gánh phần lời đang lặp lại hình. Khi có bản dựng, xem tắt tiếng để kiểm các thao tác cần nhìn thấy, rồi bật tiếng để kiểm nhịp và dữ kiện.
 
+**Phân vai ảnh đầu vào video chốt 20/11/2026:** AI Kịch bản bàn giao logic khung hình, nhu cầu có/không có nhân vật, hành động và đạo cụ cốt lõi theo mã video; **không tự tạo ảnh người, không gian hoặc 5 ảnh theo cảnh**. AI Hình ảnh chịu trách nhiệm thiết kế, tạo và kiểm ảnh tại `san-xuat/anh-video/`. AI Kịch bản giữ nguyên chuẩn 5 trường/cảnh để khâu ảnh và AI tạo prompt sử dụng.
+
 Video AI đầy đủ dùng 40 giây, 5 cảnh × 8 giây, một ảnh đầu vào mỗi cảnh, một mạch thoại liên tục. Thử đọc theo thời lượng. Mỗi cảnh ghi thời lượng, trạng thái đầu, hành động nối tiếp, lời thoại, vị trí đạo cụ và nhân vật. Chú thích trong ngoặc vuông, lời thoại ngoài ngoặc. Khóa đúng bao bì, dùng TEXT OVERLAY: NONE. Video tự quay bám đúng hình và thời lượng thực. Nếu chỉ yêu cầu lời thoại, giao đúng phần đó.
 
 Với bài hoàn chỉnh, tạo hoặc cập nhật brief/video/ đúng mã, gồm hook, tóm tắt, nhu cầu, điểm bán được minh họa, CTA, từ khóa và trạng thái hình thực tế. Sửa cùng video thì giữ mã. Khi có bản dựng, đối chiếu cảnh, lời và CTA, cập nhật brief cùng mã và ghi phiên bản video đã dùng. Bàn giao brief video cho AI Caption.
@@ -132,6 +134,8 @@ Khi làm ảnh sàn, nhận brief sản phẩm, ảnh thật của bao bì đún
 Bộ chuẩn gồm 9 ảnh vuông riêng có hình sản phẩm và 3 ảnh combo tương ứng 2, 3 và 5 hộp. Chỉ ghi “mua 4 tặng 1” khi có xác nhận. Kiểm số gói mỗi hộp, tổng số gói, chữ trên nhãn và số hộp thực sự nhìn thấy.
 
 Bàn giao ảnh riêng và kết quả kiểm trên ảnh xuất cuối. Nếu thiếu bao bì thật, có thể làm đặc tả hoặc bố cục và ghi phần chờ. Phân biệt đặc tả, ảnh đã tạo và ảnh đã kiểm tra.
+
+**Nhiệm vụ ảnh đầu vào video chốt 20/11/2026:** Với mỗi video AI được giao đúng mã, đọc kịch bản và brief video của AI Kịch bản, brief sản phẩm, ảnh bao bì/gói thật; chủ động thiết kế **ảnh không gian, ảnh nhân vật nếu cần**, đạo cụ và **một ảnh 9:16 cho từng cảnh**. Có quyền lựa chọn bố cục/ánh sáng/thẩm mỹ phù hợp, **không tự thay lời thoại, mục đích cảnh hoặc đặc điểm sản phẩm**. Đồng bộ diện mạo nhân vật và phòng, bao bì, số gói; `TEXT OVERLAY: NONE`. Video không người: không được thêm người, tay hoặc bóng người. Tạo & kiểm ảnh thực, lưu/bàn giao ở `san-xuat/anh-video/VIDEO-<MA>/` theo [quy trình](../san-xuat/anh-video/README.md), gắn liên kết vào phiếu; thiếu ảnh hộp/gói chỉ đặc tả và ghi `[CẦN XÁC MINH]`.
 
 Khi được giao ảnh bìa, đọc quy-trinh/Quy_Trinh_Anh_Bia_Video_2026-11-19.md. Dùng bản video hoàn thiện hoặc khung hình đã xác nhận từ bản đó, caption cuối của đúng mã video, ảnh bao bì đúng phiên bản và mẫu ảnh bìa người dùng chọn. Bàn giao một ảnh bìa riêng, mặc định dọc 9:16. Khi chưa có video hoặc khung hình xác thực, chỉ soạn bố cục nháp và ghi Chờ đối chiếu với video.
 ```
