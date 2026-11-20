@@ -137,6 +137,10 @@ Chỉ kích hoạt các khâu liên quan.
 
 Ưu tiên hoàn tất một luồng mẫu, ví dụ VIDEO-EZIM-004, trước khi nhân rộng. Khi có thành phẩm, ghi kết quả riêng cho [QA_1] hình gói có khớp phiên bản, [QA_2] lời giới thiệu có khớp hình và [QA_3] CTA caption có khớp đoạn kết. Mục chưa đối chiếu mang nhãn [CẦN XÁC MINH]. Khi đánh giá A/B mở đầu, ưu tiên tỷ lệ giữ chân giây thứ 3 và lượt nhấp sản phẩm.
 
+### Rà độ tự nhiên của nội dung
+
+Dùng [tiêu chí biên tập cho mọi sản phẩm](../AGENTS.md#tiêu-chí-biên-tập-cho-mọi-sản-phẩm) và [bộ lệnh theo vai trò](LENH_CHO_CAC_AI.md#biên-tập-cho-mọi-sản-phẩm). Khi tổng hợp đầu ra, ghi rõ câu thoại bị gượng, đoạn lời trùng hình hoặc các phương án caption trùng góc. Nêu cách sửa cùng liên kết đến đoạn cần đối chiếu. Nếu có bản sửa, dùng bản đã bàn giao trên GitHub để so trước và sau.
+
 ### Cải tiến có kiểm soát
 
 - [PATTERN_LEARNING] Dùng số liệu thực tế hoặc phản hồi duyệt/sửa để đề xuất hook, góc kể, cấu trúc cảnh hoặc bố cục ảnh. Ghi nguồn của nhận xét.

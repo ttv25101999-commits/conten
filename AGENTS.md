@@ -45,6 +45,12 @@ Dùng tên ở cột đầu của bảng dưới đây khi giao và nhận việ
 
 **Video AI.** Chuẩn 40 giây, 5 cảnh × 8 giây, một ảnh đầu vào mỗi cảnh, mặc định dọc 9:16, 24 fps. Viết một mạch thoại liên tục và thử đọc theo thời lượng. Mỗi cảnh đầy đủ có thời lượng, trạng thái đầu cảnh, hành động nối tiếp, lời thoại và vị trí đạo cụ/nhân vật. Chú thích trong ngoặc vuông, thoại ngoài ngoặc. Dùng `TEXT OVERLAY: NONE`, giữ chữ thật và khóa bao bì. Khi người dùng yêu cầu chỉ lời thoại, giao đúng phạm vi đó. Với video tự quay, bám cảnh và thời lượng thực tế. [Hướng dẫn biên kịch](quy-trinh/README_Dong_Bo_Cho_Chat_Viet_Kich_Ban_2026-11-17.md)
 
+## Tiêu chí biên tập cho mọi sản phẩm
+
+- Bám hoàn cảnh sử dụng cụ thể và chi tiết có căn cứ của từng sản phẩm. Dùng tình huống và hành động để dẫn vào điểm chính, chọn cách kể phù hợp với brief và kênh.
+- Viết lời thoại theo nhịp nói rồi đọc thử trước khi canh chuyển cảnh. Dùng hình và âm thanh cho phần người xem có thể tự nhận ra. Khi có bản dựng, kiểm thao tác trên hình và đối chiếu lại khi nghe lời.
+- Khi giao nhiều phương án caption, mỗi phương án cần có góc tiếp cận riêng và khớp video, brief và lời kêu gọi hành động. Giữ các chuẩn về dữ kiện, định dạng và số lượng đầu ra theo vai trò.
+
 ## 3. Xử lý yêu cầu, thay đổi và cải tiến
 
 - **[MODE_PATCH]** Sửa cục bộ hoặc kiểm tra một điểm. Trả lời ngắn. Đổi hook thì biên kịch giữ mã, sửa brief và Caption đối chiếu câu mở.

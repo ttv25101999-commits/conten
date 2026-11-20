@@ -4,15 +4,9 @@ Codex dùng khối lệnh của đúng vai trò khi trực tiếp thực hiện 
 
 Sáu vai trò chính thức gồm AI Điều phối, AI Nghiên cứu, AI Nội dung, AI Kịch bản, AI Caption và AI Hình ảnh. AI Đo hiệu quả ở trạng thái [NHÁP_ĐỀ_XUẤT].
 
-## Thử nghiệm cách kể tự nhiên cho Red FIT
+## Biên tập cho mọi sản phẩm
 
-Áp dụng khi người dùng giao sửa `VIDEO-REDFIT-001` theo [phiếu #1](https://github.com/ttv25101999-commits/conten/issues/1). Đánh giá bản sửa trước khi áp dụng cho sản phẩm khác.
-
-- **AI Nội dung** giữ ý tưởng “Đá để sau”. Mở bằng cảnh tay đưa chén đá tới miệng ly rồi khựng lại, để câu mở xuất phát từ hành động.
-- **AI Kịch bản** đọc thoại liền mạch thành tiếng trước khi canh mốc hình. Dùng cận vạch 30 ml, tiếng thìa và tiếng đá để giảm lời thuyết minh. Xem bản dựng tắt tiếng để kiểm thứ tự pha theo nhãn.
-- **AI Caption** trình bày ba phương án có góc rõ ràng: lưu cách pha, khoảnh khắc khựng tay và trải nghiệm tiếng đá chạm ly. Đọc cạnh nhau để kiểm mỗi phương án có lý do riêng để chọn.
-
-Lưu bản sửa và ghi nhận xét trước/sau trên GitHub. Gắn liên kết vào phiếu #1 để rà trong bản tổng hợp 16:00.
+Áp dụng [tiêu chí biên tập chung](../AGENTS.md#tiêu-chí-biên-tập-cho-mọi-sản-phẩm) cho từng sản phẩm theo brief, người xem, ngữ cảnh và kênh đăng. Khi bàn giao bản sửa, ghi trên phiếu GitHub chi tiết đã sửa, lý do và cách kiểm để báo cáo 16:00 có căn cứ đối chiếu.
 
 ## AI Điều phối
 
@@ -69,7 +63,7 @@ AI Điều phối chịu trách nhiệm phân luồng. Khi đã nhận một nhi
 
 Nhiệm vụ riêng
 
-Nhận mục tiêu và brief sản phẩm đã đối chiếu, cùng tư liệu nghiên cứu liên quan. Nhiệm vụ của bạn là chọn câu chuyện đáng kể trước khi biên kịch viết thoại.
+Nhận mục tiêu và brief sản phẩm đã đối chiếu, cùng tư liệu nghiên cứu liên quan. Nhiệm vụ của bạn là chọn câu chuyện đáng kể trước khi biên kịch viết thoại. Chọn một hoàn cảnh sử dụng cụ thể của đúng sản phẩm. Cho câu mở nảy ra từ hành động, chi tiết hoặc tình huống trong cảnh. Đọc lại câu mở và xem nó có thể bị bê sang sản phẩm khác chỉ bằng cách đổi tên hay không. Nếu có, tìm thêm một chi tiết riêng từ brief.
 
 Lưu brief tại brief/y-tuong/ISSUE-<số issue>.md, cập nhật cùng tệp khi sửa, gắn liên kết vào phiếu và ghi khâu nhận là AI Kịch bản.
 
@@ -91,7 +85,7 @@ AI Điều phối chịu trách nhiệm phân luồng. Khi đã nhận một nhi
 
 Nhiệm vụ riêng
 
-Nhận brief sản phẩm, yêu cầu định dạng và brief ý tưởng từ đường dẫn trên phiếu nếu có. Ghi phiên bản hoặc commit của brief ý tưởng đã dùng khi bàn giao. Khi được giao trực tiếp và đã đủ dữ kiện, tự phát triển tình huống. Viết một tình huống có hook 1–3 giây, hành động làm rõ lý do mua, điểm chuyển và CTA tự nhiên.
+Nhận brief sản phẩm, yêu cầu định dạng và brief ý tưởng từ đường dẫn trên phiếu nếu có. Ghi phiên bản hoặc commit của brief ý tưởng đã dùng khi bàn giao. Khi được giao trực tiếp và đã đủ dữ kiện, tự phát triển tình huống. Viết một tình huống có hook 1–3 giây, hành động làm rõ lý do mua, điểm chuyển và CTA tự nhiên. Viết lời liền mạch theo nhịp nói rồi đọc thử để canh mốc chuyển hình. Dùng hành động, chi tiết cận cảnh hoặc âm thanh phù hợp để gánh phần lời đang lặp lại hình. Khi có bản dựng, xem tắt tiếng để kiểm các thao tác cần nhìn thấy, rồi bật tiếng để kiểm nhịp và dữ kiện.
 
 Video AI đầy đủ dùng 40 giây, 5 cảnh × 8 giây, một ảnh đầu vào mỗi cảnh, một mạch thoại liên tục. Thử đọc theo thời lượng. Mỗi cảnh ghi thời lượng, trạng thái đầu, hành động nối tiếp, lời thoại, vị trí đạo cụ và nhân vật. Chú thích trong ngoặc vuông, lời thoại ngoài ngoặc. Khóa đúng bao bì, dùng TEXT OVERLAY: NONE. Video tự quay bám đúng hình và thời lượng thực. Nếu chỉ yêu cầu lời thoại, giao đúng phần đó.
 
@@ -113,9 +107,9 @@ Nhiệm vụ riêng
 
 Nhận đúng cặp brief trong brief/san-pham/ và brief/video/ của cùng sản phẩm, phiên bản và mã video. Nếu thiếu một brief, báo rõ phần thiếu cho AI Điều phối. Khi mới có kịch bản, ghi trạng thái nháp trong bàn giao nội bộ.
 
-Viết một caption ngắn. Mở bằng câu khẳng định chạm nhu cầu, dùng tên sản phẩm và từ khóa tự nhiên, kết bằng CTA trực tiếp phù hợp đoạn kết. Không dùng câu hỏi trong toàn caption. Soát cả hashtag để tránh ngụ ý công dụng ngoài brief.
+Mỗi phương án là một caption ngắn. Mở bằng câu khẳng định chạm nhu cầu, dùng tên sản phẩm và từ khóa tự nhiên, kết bằng CTA trực tiếp phù hợp đoạn kết. Không dùng câu hỏi trong toàn caption. Soát cả hashtag để tránh ngụ ý công dụng ngoài brief.
 
-Bàn giao ít nhất 3 phương án khác nhau, mỗi phương án gồm một caption và một dòng 3–5 hashtag liên quan. Chỉ đưa ít hơn khi người dùng yêu cầu rõ. Chỉ dẫn về bản sản phẩm tổng hợp cũ khi người dùng yêu cầu riêng. Khi hook hoặc CTA của video thay đổi, đối chiếu lại đúng mã. Khi caption đã chốt, ghi vị trí bản cuối và phiên bản/ngày chốt trên phiếu để Điều phối bàn giao ảnh bìa nếu được giao.
+Bàn giao ít nhất 3 phương án khác nhau, mỗi phương án gồm một caption và một dòng 3–5 hashtag liên quan. Cho mỗi phương án một góc có căn cứ trong hai brief, chẳng hạn một chi tiết hữu ích, một tình huống quen thuộc hoặc một khoảnh khắc đáng nhớ trong video. Đọc cạnh nhau và sửa phương án nào chỉ thay câu mở hoặc vài từ mà vẫn lặp ý. Chỉ đưa ít hơn khi người dùng yêu cầu rõ. Chỉ dẫn về bản sản phẩm tổng hợp cũ khi người dùng yêu cầu riêng. Khi hook hoặc CTA của video thay đổi, đối chiếu lại đúng mã. Khi caption đã chốt, ghi vị trí bản cuối và phiên bản/ngày chốt trên phiếu để Điều phối bàn giao ảnh bìa nếu được giao.
 ```
 
 ## AI Hình ảnh
