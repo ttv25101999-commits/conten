@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9ee"/><stop offset=".7" stop-color="#f2e1c6"/><stop offset="1" stop-color="#ddc6a4"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#fffefb"/><stop offset=".65" stop-color="#efdfc7"/><stop offset="1" stop-color="#dfcfb5"/></linearGradient>
+<linearGradient id="oak" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a8764b"/><stop offset=".55" stop-color="#e1bb83"/><stop offset="1" stop-color="#a2704d"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8faf63"/><stop offset="1" stop-color="#3c6334"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e5f7f7" stop-opacity=".65"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".2"/><stop offset="1" stop-color="#edf8fc" stop-opacity=".7"/></linearGradient>
+<filter id="ds" x="-25%" y="-25%" width="160%" height="165%"><feGaussianBlur in="SourceAlpha" stdDeviation="20"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1080" height="1920" fill="url(#wall)"/>
+<rect x="25" y="225" width="360" height="635" rx="16" fill="#ac7a49"/>
+<rect x="47" y="246" width="314" height="594" fill="#dceac6"/>
+<path d="M47 765 Q115 610 190 660 Q250 525 360 590 L360 840 L47 840 Z" fill="#a1c8a0"/>
+<path d="M47 799 Q95 680 165 710 Q260 575 361 694 L361 840 L47 840 Z" fill="#6e9d70"/>
+<path d="M198 246 V840 M47 535 H361" stroke="#b78659" stroke-width="26"/>
+<rect x="430" y="260" width="602" height="360" rx="24" fill="url(#oak)"/>
+<rect x="464" y="293" width="256" height="295" rx="10" fill="none" stroke="#9b6f46" stroke-width="9"/>
+<rect x="741" y="293" width="256" height="295" rx="10" fill="none" stroke="#9b6f46" stroke-width="9"/>
+<rect x="410" y="628" width="658" height="20" rx="8" fill="#e0b47d" opacity=".72"/>
+<path d="M0 880 H1080 V1020 H0 Z" fill="#d0bfa6" opacity=".8"/>
+<rect x="0" y="960" width="1080" height="960" fill="url(#stone)"/>
+<path d="M65 1080 Q450 1047 790 1120 T1100 1050 M-80 1510 Q260 1440 600 1515 T1130 1460" fill="none" stroke="#e8d5bc" stroke-width="15" opacity=".5"/>
+<path d="M0 1840 H1080 V1920 H0 Z" fill="url(#oak)"/>
+<rect x="0" y="0" width="1080" height="205" fill="#263b2b" opacity=".97"/>
+<text x="58" y="73" font-family="DejaVu Sans, sans-serif" font-size="33" font-weight="700" letter-spacing="2" fill="#e8d2a1">BỐ CỤC NHÁP • VIDEO-YMHC-005</text>
+<text x="58" y="137" font-family="DejaVu Sans, sans-serif" font-size="53" font-weight="800" fill="#ffffff">THÀNH PHẦN</text>
+<rect x="888" y="74" width="145" height="59" rx="28" fill="#e8d2a1"/>
+<text x="960" y="114" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="800" font-size="27" fill="#263b2b">16–24s</text>
+<rect x="96" y="250" width="890" height="1550" rx="24" fill="none" stroke="#53724c" stroke-dasharray="18 16" stroke-opacity=".26" stroke-width="5"/>
+<g transform="translate(0,0)"><g filter="url(#ds)"><rect x="695" y="965" width="317" height="487" rx="18" fill="#fffdf6" fill-opacity=".9" stroke="#50744b" stroke-dasharray="19 14" stroke-width="8"/>
+<rect x="713" y="982" width="281" height="20" fill="#9db779" opacity=".9"/>
+<rect x="713" y="1414" width="281" height="20" fill="#9db779" opacity=".9"/>
+<text x="853.5" y="1174.41" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="31.700000000000003" font-weight="800" fill="#3a6042">HỘP THẬT</text>
+<text x="853.5" y="1218.24" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="23.775" fill="#52664c">CHỜ ẢNH GỐC</text>
+<text x="853.5" y="1266.94" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20.288" fill="#986b39">12 gói × 15g</text>
+</g><g filter="url(#ds)"><ellipse cx="200" cy="1335" rx="103" ry="35" fill="#a7a091" opacity=".15"/><ellipse cx="200" cy="1305" rx="88" ry="39.6" fill="#9d7148"/><ellipse cx="200" cy="1297" rx="79.2" ry="29.040000000000003" fill="#d8b377"/><ellipse cx="200" cy="1293" rx="63.36" ry="18.48" fill="#d8b377" opacity=".48"/></g>
+<text x="200" y="1401" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#466045" text-anchor="middle">YẾN MẠCH</text><g filter="url(#ds)"><ellipse cx="405" cy="1273" rx="107" ry="35" fill="#a7a091" opacity=".15"/><ellipse cx="405" cy="1243" rx="92" ry="41.4" fill="#9d7148"/><ellipse cx="405" cy="1235" rx="82.8" ry="30.360000000000003" fill="#ab6546"/><ellipse cx="405" cy="1231" rx="66.24" ry="19.32" fill="#ab6546" opacity=".48"/></g>
+<text x="405" y="1339" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#466045" text-anchor="middle">GẠO LỨT ĐỎ</text><g filter="url(#ds)"><ellipse cx="610" cy="1400" rx="96" ry="35" fill="#a7a091" opacity=".15"/><ellipse cx="610" cy="1370" rx="81" ry="36.45" fill="#9d7148"/><ellipse cx="610" cy="1362" rx="72.9" ry="26.73" fill="#45474d"/><ellipse cx="610" cy="1358" rx="58.32" ry="17.009999999999998" fill="#45474d" opacity=".48"/></g>
+<text x="610" y="1466" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#466045" text-anchor="middle">HẠT CHIA</text><g filter="url(#ds)"><ellipse cx="220" cy="1670" rx="97" ry="35" fill="#a7a091" opacity=".15"/><ellipse cx="220" cy="1640" rx="82" ry="36.9" fill="#9d7148"/><ellipse cx="220" cy="1632" rx="73.8" ry="27.060000000000002" fill="#a64c3e"/><ellipse cx="220" cy="1628" rx="59.04" ry="17.22" fill="#a64c3e" opacity=".48"/></g>
+<text x="220" y="1736" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#466045" text-anchor="middle">TÁO ĐỎ</text><g filter="url(#ds)"><ellipse cx="445" cy="1692" rx="97" ry="35" fill="#a7a091" opacity=".15"/><ellipse cx="445" cy="1662" rx="82" ry="36.9" fill="#9d7148"/><ellipse cx="445" cy="1654" rx="73.8" ry="27.060000000000002" fill="#bd9868"/><ellipse cx="445" cy="1650" rx="59.04" ry="17.22" fill="#bd9868" opacity=".48"/></g>
+<text x="445" y="1758" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#466045" text-anchor="middle">ÓC CHÓ</text><g filter="url(#ds)"><ellipse cx="661" cy="1700" rx="95" ry="35" fill="#a7a091" opacity=".15"/><ellipse cx="661" cy="1670" rx="80" ry="36" fill="#9d7148"/><ellipse cx="661" cy="1662" rx="72" ry="26.400000000000002" fill="#e9c898"/><ellipse cx="661" cy="1658" rx="57.599999999999994" ry="16.8" fill="#e9c898" opacity=".48"/></g>
+<text x="661" y="1766" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#466045" text-anchor="middle">HẠT ĐIỀU</text></g>
+<rect x="0" y="1840" width="1080" height="80" fill="#263b2b"/>
+<text x="540" y="1891" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#f2eadb">SƠ ĐỒ VỊ TRÍ • KHÔNG PHẢI ẢNH ĐẦU VÀO VIDEO</text>
+</svg>
