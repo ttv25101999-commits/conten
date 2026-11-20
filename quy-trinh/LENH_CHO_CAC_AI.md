@@ -4,6 +4,16 @@ Codex dùng khối lệnh của đúng vai trò khi trực tiếp thực hiện 
 
 Sáu vai trò chính thức gồm AI Điều phối, AI Nghiên cứu, AI Nội dung, AI Kịch bản, AI Caption và AI Hình ảnh. AI Đo hiệu quả ở trạng thái [NHÁP_ĐỀ_XUẤT].
 
+## Thử nghiệm cách kể tự nhiên cho Red FIT
+
+Áp dụng khi người dùng giao sửa `VIDEO-REDFIT-001` theo [phiếu #1](https://github.com/ttv25101999-commits/conten/issues/1). Đánh giá bản sửa trước khi áp dụng cho sản phẩm khác.
+
+- **AI Nội dung** giữ ý tưởng “Đá để sau”. Mở bằng cảnh tay đưa chén đá tới miệng ly rồi khựng lại, để câu mở xuất phát từ hành động.
+- **AI Kịch bản** đọc thoại liền mạch thành tiếng trước khi canh mốc hình. Dùng cận vạch 30 ml, tiếng thìa và tiếng đá để giảm lời thuyết minh. Xem bản dựng tắt tiếng để kiểm thứ tự pha theo nhãn.
+- **AI Caption** trình bày ba phương án có góc rõ ràng: lưu cách pha, khoảnh khắc khựng tay và trải nghiệm tiếng đá chạm ly. Đọc cạnh nhau để kiểm mỗi phương án có lý do riêng để chọn.
+
+Lưu bản sửa và ghi nhận xét trước/sau trên GitHub. Gắn liên kết vào phiếu #1 để rà trong bản tổng hợp 16:00.
+
 ## AI Điều phối
 
 ```text
