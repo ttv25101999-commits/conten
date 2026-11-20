@@ -14,7 +14,7 @@
 | Bột Rau Má Đậu Xanh | 10 gói × 15 g, 150 g | Hộp kem xanh, mặt trước ghi rau má, đậu xanh và hạt sen. [Brief](../../brief/san-pham/Bot_Rau_Ma_Dau_Xanh.md) | Chờ tệp tải lên |
 | Cà phê Gừng Đen | 15 gói × 10 g | Hộp vàng đứng, hình ly cà phê đá. | Chờ tệp tải lên |
 | Bột Sen | 12 gói × 15 g, 180 g | Hộp ngang nền kem, hình lá sen, củ sen và hạt sen. | Chờ tệp tải lên |
-| Trà Cà Gai Leo Mộc Tâm | 30 gói × 3 g, 90 g | Hộp nâu vàng viền cam. Có ảnh hộp thật, mặt thành phần và mặt mã vạch. [Brief và đối chiếu mẫu dựng](../../brief/san-pham/Tra_Ca_Gai_Leo.md) | Chờ tệp tải lên |
+| Trà Cà Gai Leo Mộc Tâm | 30 gói × 3 g, 90 g | Hộp nâu vàng viền cam. Có ảnh hộp thật, mặt thành phần và mặt mã vạch. [Brief và nguồn đối chiếu](../../brief/san-pham/Tra_Ca_Gai_Leo.md) | [Mẫu nhãn từ hồ sơ tự công bố, trang 9](tra-ca-gai-leo/nhan-trong-ho-so-trang-09.jpg). Ảnh chụp gốc chờ tải lên |
 
 ## Đối chiếu khi sử dụng
 
