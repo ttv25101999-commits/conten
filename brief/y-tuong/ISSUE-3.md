@@ -4,7 +4,7 @@
 - Trạng thái. Nháp.
 - Sản phẩm và bao bì. Dạng gói nhỏ theo brief. [CẦN XÁC MINH] Đối chiếu bao bì đang bán trước khi lên hình.
 - Nguồn. [Brief sản phẩm](https://github.com/ttv25101999-commits/conten/blob/main/brief/san-pham/Bot_Yen_Mach_Hat_Chia.md) ngày 18/11/2026, blob `cc023165c80aabcbd6b0a22072a48afef42aeb1c`. [CẦN XÁC MINH] Brief nguồn chưa ghi mã riêng.
-- Định dạng. Sáu mẫu quảng cáo ngắn. Mẫu 4–6 ưu tiên cảnh quay sản phẩm và âm thanh tại chỗ.
+- Định dạng. Sáu mẫu quảng cáo ngắn. Mẫu 4–6 dùng giọng nói trực tiếp với người xem theo các tệp tham chiếu do người dùng gửi.
 
 ## 1. Sáng vội đi làm
 
@@ -30,29 +30,31 @@ Quay cận tay khuấy với ít nước lọc, rồi mới rót thêm nước s
 
 Quay cận lúc rót ngũ cốc vào ly đá, với gói sản phẩm trong khung hình.
 
-## 4. Đơn này gửi đi hộp nào?
+## 4. Mở hộp cho chị coi
 
-Mở ngay ở bàn đóng hàng, lúc người soạn đặt hộp Bột Yến Mạch Hạt Chia Mộc Tâm vào thùng. Kéo hộp mẫu cùng phiên bản vào khung, lấy một gói đặt lên lòng bàn tay để người xem thấy kích thước.
+> Chị muốn coi gói bên trong á? Đây, em mở hộp cho chị coi luôn nha. Bột Yến Mạch Hạt Chia Mộc Tâm chia sẵn từng gói nhỏ như vầy nè. Pha một ly thì lấy một gói. Chị nào muốn mang đi làm thì bỏ vài gói vào túi là được. Em để đúng hộp này trong giỏ cho chị xem thêm nha.
 
-> Đây là hộp bên mình đang gửi. Còn đây là gói ở trong hộp. Mỗi lần pha, mình lấy một gói như vầy.
+**Gợi ý quay**
 
-Kết bằng tiếng kéo băng keo khi đóng đơn. Có thể để giỏ hàng hiện ở đoạn cuối.
+Dùng hộp mẫu cùng phiên bản đang bán. Lấy một gói ra ngay ở câu đầu để thấy kích thước.
 
-## 5. Ngụm đầu thấy vị gì?
+## 5. Nhìn nhãn rồi uống thử
 
-Đưa một ly ngũ cốc pha theo nhãn cho người chưa thử Bột Yến Mạch Hạt Chia Mộc Tâm. Đặt hộp cạnh ly để người xem nhận ra sản phẩm. Đợi họ uống một ngụm rồi người cầm máy hỏi.
+> Cả nhà nhìn chỗ này nè, có cả gạo lứt đỏ với đậu đỏ. Đây là bảng thành phần của Bột Yến Mạch Hạt Chia Mộc Tâm. Trong này cũng có óc chó và hạt điều, ai dị ứng thì coi kỹ nhãn nha. Ly này mình vừa pha với nước. Giờ thử coi vị gì rõ nhất nha.
 
-> Bạn thấy vị gì rõ nhất?
+**Gợi ý quay**
 
-Giữ máy đến khi người uống trả lời. Lấy câu trả lời tại chỗ làm đoạn kết.
+Quay rõ toàn bộ nhãn rồi chuyển sang ly vừa pha. Sau ngụm đầu, giữ lại câu người uống nói ngay tại chỗ.
 
-## 6. Bột trong gói, ly sau khi pha
+## 6. Một ly pha nước, một ly thêm sữa
 
-Quay cận lúc xé gói Bột Yến Mạch Hạt Chia Mộc Tâm và đổ một ít bột ra đĩa trắng. Cắt sang ly vừa pha theo nhãn. Múc một muỗng rồi nghiêng cho ngũ cốc chảy lại vào ly để người xem nhìn rõ màu và độ sánh thực tế.
+> Hai ly này cùng một loại bột nha. Em khuấy Bột Yến Mạch Hạt Chia Mộc Tâm với ít nước lọc trước, rồi mới thêm nước sôi. Ly này em để nguyên như lúc pha. Còn ly bên kia, em thêm chút sữa nè. Nhà có sẵn sữa thì thử cả hai cách xem mình thích ly nào nha.
 
-Giữ tiếng xé gói và tiếng muỗng chạm ly. Kết bằng khung hình có cả gói và ly dưới ánh sáng ở chỗ quay.
+**Gợi ý quay**
+
+Đặt hai ly cạnh nhau. Quay cận lúc thêm sữa vào một ly và giữ cả hai ly trong khung ở đoạn kết.
 
 ## Ghi chú nội bộ
 
-- Mẫu 4–6 chỉnh theo phản hồi về độ chân thật. Dùng hộp và gói đúng phiên bản, lấy âm thanh từ cảnh quay và ghi lời người uống tại chỗ.
+- Mẫu 4–6 lấy cách xưng hô, nhịp nói và thao tác trước máy từ các bản tham chiếu. Dữ kiện sản phẩm và hướng dẫn pha lấy từ brief. Dùng hộp và gói đúng phiên bản, lấy cảm nhận của người uống tại chỗ.
 - Chờ người dùng chọn mẫu nếu cần phát triển thành kịch bản. AI Kịch bản dùng mẫu đã chọn và gợi ý quay làm đầu vào.
