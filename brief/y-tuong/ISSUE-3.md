@@ -4,7 +4,7 @@
 - Trạng thái. Nháp.
 - Sản phẩm và bao bì. Dạng gói nhỏ theo brief. [CẦN XÁC MINH] Đối chiếu bao bì đang bán trước khi lên hình.
 - Nguồn. [Brief sản phẩm](https://github.com/ttv25101999-commits/conten/blob/main/brief/san-pham/Bot_Yen_Mach_Hat_Chia.md) ngày 18/11/2026, blob `cc023165c80aabcbd6b0a22072a48afef42aeb1c`. [CẦN XÁC MINH] Brief nguồn chưa ghi mã riêng.
-- Định dạng. Sáu mẫu quảng cáo ngắn; mẫu 4–6 ưu tiên cảnh quay sản phẩm và âm thanh tại chỗ.
+- Định dạng. Sáu mẫu quảng cáo ngắn. Mẫu 4–6 ưu tiên cảnh quay sản phẩm và âm thanh tại chỗ.
 
 ## 1. Sáng vội đi làm
 
@@ -48,7 +48,7 @@ Giữ máy đến khi người uống trả lời. Lấy câu trả lời tại 
 
 ## 6. Bột trong gói, ly sau khi pha
 
-Quay cận lúc xé gói Bột Yến Mạch Hạt Chia Mộc Tâm và đổ một ít bột ra đĩa trắng. Cắt sang ly vừa pha theo nhãn. Nhấc muỗng lên cho nước chảy lại vào ly để người xem nhìn rõ màu và độ sánh thực tế.
+Quay cận lúc xé gói Bột Yến Mạch Hạt Chia Mộc Tâm và đổ một ít bột ra đĩa trắng. Cắt sang ly vừa pha theo nhãn. Múc một muỗng rồi nghiêng cho ngũ cốc chảy lại vào ly để người xem nhìn rõ màu và độ sánh thực tế.
 
 Giữ tiếng xé gói và tiếng muỗng chạm ly. Kết bằng khung hình có cả gói và ly dưới ánh sáng ở chỗ quay.
 
