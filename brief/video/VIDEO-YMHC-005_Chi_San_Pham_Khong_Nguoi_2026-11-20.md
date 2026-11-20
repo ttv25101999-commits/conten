@@ -1,9 +1,10 @@
 # BRIEF VIDEO — VIDEO-YMHC-005 — CHỈ QUAY SẢN PHẨM, KHÔNG CÓ NGƯỜI
 
-**Ngày:** 20/11/2026 | **Vai trò phụ trách:** AI Kịch bản | **Trạng thái:** Nháp / Chờ đối chiếu ảnh bao bì và video thành phẩm | **Mã issue:** [CẦN XÁC MINH] phiếu điều phối chưa được liên kết.
+**Ngày:** 20/11/2026 | **Vai trò phụ trách:** AI Kịch bản | **Trạng thái:** Nháp / Chờ đối chiếu ảnh bao bì và video thành phẩm | **Mã issue:** [#8](https://github.com/ttv25101999-commits/conten/issues/8), đầu ra đã được nối vào phiếu.
 
 - **Sản phẩm:** Bột Yến Mạch Hạt Chia Mộc Tâm. Theo brief sản phẩm: 12 gói ×15g = 180g/hộp. [CẦN XÁC MINH] nhãn đang bán.
 - **Nguồn:** [Brief sản phẩm](../san-pham/Bot_Yen_Mach_Hat_Chia.md); [hồ sơ chuyển giao](../../tu-lieu/Bot_Yen_Mach_Hat_Chia/03_Chuyen_Giao_AI_Bien_Kich/Ho_So_Chuyen_Giao_2026-11-17.md); video mẫu và lời chép từ người dùng ngày 20/11/2026; [kịch bản chi tiết](../../kich-ban/VIDEO-YMHC-005_Chi_San_Pham_Khong_Nguoi_2026-11-20.md).
+- **Phiên bản lời thoại:** Đã loại bỏ các câu ngôi thứ nhất ám chỉ trải nghiệm cá nhân chưa xác minh; giữ góc kể sáng vội, sản phẩm đặt trên bàn bếp và voice-over 5 cảnh.
 - **Hook:** “Bạn nào sáng nào cũng loay hoay không biết chuẩn bị gì cho nhanh thì xem hết video này nhé.”
 - **Tóm tắt:** Quảng cáo chỉ có hộp, gói, nguyên liệu và ly ngũ cốc trên bàn bếp sáng; không hiện người, tay hay bóng người. Bắt đầu bằng nỗi đau buổi sáng vội, giới thiệu quy cách và nguyên liệu từ nhãn, cho thấy pha hai bước và kết thúc bằng hero shot hộp thật cạnh ly. Voice-over một giọng đọc gần gũi, 5 cảnh ×8 giây.
 - **Nhu cầu khách hàng [GIẢ THUYẾT]:** Muốn chuẩn bị món uống ngũ cốc gọn, ít thao tác trong buổi sáng bận.
