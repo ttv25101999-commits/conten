@@ -4,7 +4,7 @@
 - Trạng thái. Nháp.
 - Sản phẩm và bao bì. Dạng gói nhỏ theo brief. [CẦN XÁC MINH] Đối chiếu bao bì đang bán trước khi lên hình.
 - Nguồn. [Brief sản phẩm](https://github.com/ttv25101999-commits/conten/blob/main/brief/san-pham/Bot_Yen_Mach_Hat_Chia.md) ngày 18/11/2026, blob `cc023165c80aabcbd6b0a22072a48afef42aeb1c`. [CẦN XÁC MINH] Brief nguồn chưa ghi mã riêng.
-- Định dạng. Lời quảng cáo ngắn cho video bán hàng có giỏ hàng.
+- Định dạng. Sáu mẫu quảng cáo ngắn; mẫu 4–6 ưu tiên cảnh quay sản phẩm và âm thanh tại chỗ.
 
 ## 1. Sáng vội đi làm
 
@@ -30,30 +30,29 @@ Quay cận tay khuấy với ít nước lọc, rồi mới rót thêm nước s
 
 Quay cận lúc rót ngũ cốc vào ly đá, với gói sản phẩm trong khung hình.
 
-## 4. Bỏ vài gói vào balô đi chơi
+## 4. Đơn này gửi đi hộp nào?
 
-> Đi chơi hai ngày, mình nhét vài gói này vào ngăn nhỏ của balô. Đến chỗ nghỉ, lúc muốn uống ngũ cốc thì lấy một gói Bột Yến Mạch Hạt Chia Mộc Tâm ra pha. Xem sản phẩm trong giỏ hàng để chuẩn bị cho chuyến đi tới.
+Mở ngay ở bàn đóng hàng, lúc người soạn đặt hộp Bột Yến Mạch Hạt Chia Mộc Tâm vào thùng. Kéo hộp mẫu cùng phiên bản vào khung, lấy một gói đặt lên lòng bàn tay để người xem thấy kích thước.
 
-**Gợi ý quay**
+> Đây là hộp bên mình đang gửi. Còn đây là gói ở trong hộp. Mỗi lần pha, mình lấy một gói như vầy.
 
-Quay cảnh cất gói vào balô, rồi chuyển sang ly ngũ cốc ở chỗ nghỉ.
+Kết bằng tiếng kéo băng keo khi đóng đơn. Có thể để giỏ hàng hiện ở đoạn cuối.
 
-## 5. Lật hộp xem có gì bên trong
+## 5. Ngụm đầu thấy vị gì?
 
-> Ủa, có cả đậu đỏ hả? Lật mặt sau hộp Bột Yến Mạch Hạt Chia Mộc Tâm sẽ thấy cả gạo lứt đỏ và đậu đỏ trong bảng thành phần. Mình quay cận nhãn để bạn dễ xem trước khi chọn. Sản phẩm có óc chó và hạt điều. Bấm vào giỏ hàng để xem thêm.
+Đưa một ly ngũ cốc pha theo nhãn cho người chưa thử Bột Yến Mạch Hạt Chia Mộc Tâm. Đặt hộp cạnh ly để người xem nhận ra sản phẩm. Đợi họ uống một ngụm rồi người cầm máy hỏi.
 
-**Gợi ý quay**
+> Bạn thấy vị gì rõ nhất?
 
-Quay rõ toàn bộ bảng thành phần trên hộp, rồi chỉ vào dòng có gạo lứt đỏ và đậu đỏ.
+Giữ máy đến khi người uống trả lời. Lấy câu trả lời tại chỗ làm đoạn kết.
 
-## 6. Mỗi người mang một món mới
+## 6. Bột trong gói, ly sau khi pha
 
-> Lần này qua chơi, mỗi đứa chuẩn bị một món mới nha. Món của mình là Bột Yến Mạch Hạt Chia Mộc Tâm. Pha hai ly ngũ cốc ấm, đưa bạn một ly rồi tới lượt thử món bạn mang. Muốn rủ ai đó thử cùng, đặt một hộp trong giỏ hàng.
+Quay cận lúc xé gói Bột Yến Mạch Hạt Chia Mộc Tâm và đổ một ít bột ra đĩa trắng. Cắt sang ly vừa pha theo nhãn. Nhấc muỗng lên cho nước chảy lại vào ly để người xem nhìn rõ màu và độ sánh thực tế.
 
-**Gợi ý quay**
-
-Đặt món người bạn mang lên bàn, rồi đẩy một ly ngũ cốc về phía bạn.
+Giữ tiếng xé gói và tiếng muỗng chạm ly. Kết bằng khung hình có cả gói và ly dưới ánh sáng ở chỗ quay.
 
 ## Ghi chú nội bộ
 
+- Mẫu 4–6 chỉnh theo phản hồi về độ chân thật. Dùng hộp và gói đúng phiên bản, lấy âm thanh từ cảnh quay và ghi lời người uống tại chỗ.
 - Chờ người dùng chọn mẫu nếu cần phát triển thành kịch bản. AI Kịch bản dùng mẫu đã chọn và gợi ý quay làm đầu vào.
