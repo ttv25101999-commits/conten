@@ -17,7 +17,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Khách] Bột sen gì mà quảng cáo đủ thứ vậy chị? Thanh nhiệt, đẹp da, tốt tim mạch, rồi còn an thần nữa? Nghe như mua một hộp là giải quyết cả nhà ấy! [Người bán] Khoan, những câu ấy là quảng cáo chị từng nghe, không phải bằng chứng của hộp này đâu. Em bán Bột Sen Mộc Tâm, mình nhìn thông tin thật trước nhé. [Khách] Ủa, sen mà còn có gạo lứt, yến mạch, mấy loại đậu, mè đen nữa à? [Người bán] Đúng, nguồn giới thiệu ghi là củ sen phối nhiều nguyên liệu; nhãn thực tế mình phải xem kỹ. [Người bán] Bản đang đối chiếu là mười hai gói, mỗi gói mười lăm gam. Nhỏ gọn như thế này, muốn pha một ly thì lấy một gói, theo đúng hướng dẫn trên hộp. [Khách] Vậy em xem thành phần trước, không mua vì lời hứa thần kỳ nữa. [Người bán] Chính xác! Các chị muốn tìm hiểu Bột Sen Mộc Tâm thì mở giỏ hàng xem đúng phiên bản nhé.
+[Khách] Bột sen gì mà quảng cáo đủ thứ vậy chị? Thanh nhiệt, đẹp da, tốt tim mạch, rồi còn an thần nữa? Nghe như mua một hộp là giải quyết cả nhà ấy! [Người bán] Khoan, những câu ấy là quảng cáo chị từng nghe, không phải bằng chứng của hộp này đâu. Em bán Bột Sen Mộc Tâm, mình nhìn thông tin thật trước nhé. [Khách] Ủa, sen mà còn có gạo lứt, yến mạch, mấy loại đậu, mè đen nữa à? [Người bán] Đúng, nguồn giới thiệu ghi là củ sen phối nhiều nguyên liệu; nhãn thực tế mình phải xem kỹ. [Người bán] Chị nhìn đây, mười hai gói, mỗi gói mười lăm gam. Chia nhỏ thế này, muốn pha một ly thì lấy một gói; cách pha mình cứ làm đúng hướng dẫn trên hộp. [Khách] Vậy em xem thành phần trước, không mua vì lời hứa thần kỳ nữa. [Người bán] Chính xác! Các chị muốn tìm hiểu Bột Sen Mộc Tâm thì mở giỏ hàng xem đúng phiên bản nhé.
 
 ### Cảnh 1 — ảnh 1
 
@@ -48,7 +48,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 24–32s].
 2. **Trạng thái đầu cảnh:** [Ảnh 4: bàn có hộp và gói đúng thiết kế tham chiếu; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Người bán xếp một hàng các gói rồi chỉ từng gói, khách kiểm đếm; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Người bán] Bản đang đối chiếu là mười hai gói, mỗi gói mười lăm gam. Nhỏ gọn như thế này, muốn pha một ly thì lấy một gói, theo đúng hướng dẫn trên hộp.
+4. **Lời thoại:** [Người bán] Chị nhìn đây, mười hai gói, mỗi gói mười lăm gam. Chia nhỏ thế này, muốn pha một ly thì lấy một gói; cách pha mình cứ làm đúng hướng dẫn trên hộp.
 5. **Vị trí đạo cụ & nhân vật:** [Các gói nằm trước hộp, ly đặt bên phải; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 5 — ảnh 5
@@ -68,7 +68,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Con] Mẹ ơi, đừng mua chỉ vì người ta nói đẹp da, tốt sức khỏe! Mấy câu đó nghe thích thật, nhưng mình đã đọc mặt sau hộp chưa? [Mẹ] Mẹ cứ tưởng tên bột sen thì chỉ có sen thôi. [Con] Đây, thông tin Mộc Tâm đang giới thiệu là củ sen phối gạo lứt, yến mạch, đậu và mè đen đấy mẹ. [Mẹ] Thế muốn biết chính xác có gì thì đọc nhãn này chứ không phải nghe người ta kể à? [Con] Đúng rồi, cả cách dùng cũng xem trên nhãn nhé. [Con] Bản thông tin đang đối chiếu ghi một hộp mười hai gói, mỗi gói mười lăm gam. Mẹ thích chia sẵn từng lần thì hình thức này dễ cất ở góc bếp. [Mẹ] Thế này rõ ràng hơn bao nhiêu! Mẹ chọn vì đúng nhu cầu của mình, không vì quảng cáo quá đà. [Con] Nhà mình muốn tìm hiểu Bột Sen Mộc Tâm thì xem giỏ hàng nhé!
+[Con] Mẹ ơi, đừng mua chỉ vì người ta nói đẹp da, tốt sức khỏe! Mấy câu đó nghe thích thật, nhưng mình đã đọc mặt sau hộp chưa? [Mẹ] Mẹ cứ tưởng tên bột sen thì chỉ có sen thôi. [Con] Đây, thông tin Mộc Tâm đang giới thiệu là củ sen phối gạo lứt, yến mạch, đậu và mè đen đấy mẹ. [Mẹ] Thế muốn biết chính xác có gì thì đọc nhãn này chứ không phải nghe người ta kể à? [Con] Đúng rồi, cả cách dùng cũng xem trên nhãn nhé. [Con] Một hộp như thế này có mười hai gói, mỗi gói mười lăm gam. Mẹ thích chia sẵn từng lần thì để trong góc bếp cũng gọn, không cần đong bột mỗi lần. [Mẹ] Thế này rõ ràng hơn bao nhiêu! Mẹ chọn vì đúng nhu cầu của mình, không vì quảng cáo quá đà. [Con] Nhà mình muốn tìm hiểu Bột Sen Mộc Tâm thì xem giỏ hàng nhé!
 
 ### Cảnh 1 — ảnh 1
 
@@ -99,7 +99,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 24–32s].
 2. **Trạng thái đầu cảnh:** [Ảnh 4: hộp đặt trên bàn, một số gói ở trước; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Mẹ lấy một gói ra thử độ gọn; con xếp lại gói; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Con] Bản thông tin đang đối chiếu ghi một hộp mười hai gói, mỗi gói mười lăm gam. Mẹ thích chia sẵn từng lần thì hình thức này dễ cất ở góc bếp.
+4. **Lời thoại:** [Con] Một hộp như thế này có mười hai gói, mỗi gói mười lăm gam. Mẹ thích chia sẵn từng lần thì để trong góc bếp cũng gọn, không cần đong bột mỗi lần.
 5. **Vị trí đạo cụ & nhân vật:** [Hộp ở giữa, gói trong tay mẹ; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 5 — ảnh 5
@@ -119,7 +119,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Khách] Chị ơi, em nghe bột sen vừa thanh nhiệt, vừa đẹp da, vừa tốt tiêu hóa, còn giúp đủ thứ nữa! Ghi ra một tờ giấy còn không hết nè! [MC] Nếu ai nói một hộp làm được tất cả thì em cũng phải hỏi lại. Với Bột Sen Mộc Tâm, mình xem bao bì thật, đừng biến lời quảng cáo thành kết quả. [Khách] Vậy phần sen là gì? [MC] Nguồn Mộc Tâm giới thiệu là củ sen, phối cùng gạo lứt, yến mạch, các loại đậu và mè đen. Phần chính xác nhất vẫn là nhãn phiên bản đang bán. [MC] Một hộp theo bản đang đối chiếu có mười hai gói, mỗi gói mười lăm gam. Chuyện dễ thấy là gói chia sẵn; chuyện sức khỏe muốn khẳng định phải có chứng cứ riêng. [Khách] Em bỏ tờ giấy hứa hẹn này, giữ lại bảng thành phần thôi! [MC] Chuẩn luôn. Ai muốn xem Bột Sen Mộc Tâm đúng hộp thì mở giỏ hàng tìm hiểu nhé.
+[Khách] Chị ơi, em nghe bột sen vừa thanh nhiệt, vừa đẹp da, vừa tốt tiêu hóa, còn giúp đủ thứ nữa! Ghi ra một tờ giấy còn không hết nè! [MC] Nếu ai nói một hộp làm được tất cả thì em cũng phải hỏi lại. Với Bột Sen Mộc Tâm, mình xem bao bì thật, đừng biến lời quảng cáo thành kết quả. [Khách] Vậy phần sen là gì? [MC] Nguồn Mộc Tâm giới thiệu là củ sen, phối cùng gạo lứt, yến mạch, các loại đậu và mè đen. Phần chính xác nhất vẫn là nhãn phiên bản đang bán. [MC] Một hộp có mười hai gói, mỗi gói mười lăm gam. Chị xem, gói chia sẵn thật đây; còn chuyện sức khỏe thì muốn khẳng định phải có chứng cứ, không phải cứ nói hay là được. [Khách] Em bỏ tờ giấy hứa hẹn này, giữ lại bảng thành phần thôi! [MC] Chuẩn luôn. Ai muốn xem Bột Sen Mộc Tâm đúng hộp thì mở giỏ hàng tìm hiểu nhé.
 
 ### Cảnh 1 — ảnh 1
 
@@ -150,7 +150,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 24–32s].
 2. **Trạng thái đầu cảnh:** [Ảnh 4: bàn trống bớt cuộn giấy, chỉ còn hộp và gói; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [MC lấy gói xếp cạnh hộp, khách đếm bằng tay; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [MC] Một hộp theo bản đang đối chiếu có mười hai gói, mỗi gói mười lăm gam. Chuyện dễ thấy là gói chia sẵn; chuyện sức khỏe muốn khẳng định phải có chứng cứ riêng.
+4. **Lời thoại:** [MC] Một hộp có mười hai gói, mỗi gói mười lăm gam. Chị xem, gói chia sẵn thật đây; còn chuyện sức khỏe thì muốn khẳng định phải có chứng cứ, không phải cứ nói hay là được.
 5. **Vị trí đạo cụ & nhân vật:** [Gói ở hàng trước, hộp sau; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 5 — ảnh 5
@@ -170,7 +170,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Khách] Khoan khoan! Chị cứ đưa mặt trước làm gì, em muốn xem mặt sau cơ. Người ta nói bột sen uống vào đẹp da, tốt tiêu hóa; em cần biết trong hộp có gì trước đã! [Người bán] Chị hỏi đúng chỗ rồi. Còn mấy lời công dụng kia, mình chưa có chứng cứ của đúng thành phẩm thì không thể nói chắc được. [Khách] À, tên là bột sen mà không phải nguyên một loại sen? [Người bán] Theo thông tin sản phẩm, có củ sen, gạo lứt, yến mạch, đậu và mè đen phối cùng. [Người bán] Bản nghiên cứu ghi mười hai gói, mỗi gói mười lăm gam. Dạng chia sẵn thuận tiện mang theo; nếu pha, nhớ xem đúng cách dùng trên hộp. [Khách] Em thích kiểu nói rõ ràng thế này hơn. Chọn món uống là chọn thứ mình hiểu, chứ không đoán công dụng qua lời quảng cáo. [Người bán] Chị xem thêm Bột Sen Mộc Tâm trong giỏ hàng nhé!
+[Khách] Khoan khoan! Chị cứ đưa mặt trước làm gì, em muốn xem mặt sau cơ. Người ta nói bột sen uống vào đẹp da, tốt tiêu hóa; em cần biết trong hộp có gì trước đã! [Người bán] Chị hỏi đúng chỗ rồi. Còn mấy lời công dụng kia, mình chưa có chứng cứ của đúng thành phẩm thì không thể nói chắc được. [Khách] À, tên là bột sen mà không phải nguyên một loại sen? [Người bán] Theo thông tin sản phẩm, có củ sen, gạo lứt, yến mạch, đậu và mè đen phối cùng. [Người bán] Đây, mười hai gói, mỗi gói mười lăm gam, chị cầm thử xem. Dạng chia sẵn thì thuận tiện mang theo; còn khi pha, mình nhớ làm đúng cách dùng in trên hộp. [Khách] Em thích kiểu nói rõ ràng thế này hơn. Chọn món uống là chọn thứ mình hiểu, chứ không đoán công dụng qua lời quảng cáo. [Người bán] Chị xem thêm Bột Sen Mộc Tâm trong giỏ hàng nhé!
 
 ### Cảnh 1 — ảnh 1
 
@@ -201,7 +201,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 24–32s].
 2. **Trạng thái đầu cảnh:** [Ảnh 4: người bán đặt hộp cạnh gói; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Khách lấy một gói, ướm cạnh chìa khóa trong tay để thấy độ nhỏ; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Người bán] Bản nghiên cứu ghi mười hai gói, mỗi gói mười lăm gam. Dạng chia sẵn thuận tiện mang theo; nếu pha, nhớ xem đúng cách dùng trên hộp.
+4. **Lời thoại:** [Người bán] Đây, mười hai gói, mỗi gói mười lăm gam, chị cầm thử xem. Dạng chia sẵn thì thuận tiện mang theo; còn khi pha, mình nhớ làm đúng cách dùng in trên hộp.
 5. **Vị trí đạo cụ & nhân vật:** [Gói gần camera, hộp ở giữa bàn; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 5 — ảnh 5
@@ -221,7 +221,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Khách] Nghe quảng cáo nào là đẹp da, thanh nhiệt, bồi bổ, em tưởng một hộp bột sen chứa mười hai phép màu cơ! Có thật thế không chị? [Người bán] Không chị ơi, đừng đếm phép màu, mình đếm gói thật đây này. Còn công dụng nào chưa được xác minh, em không dám hứa thay cho sản phẩm. [Người bán] Theo nguồn sản phẩm đang đối chiếu, mười hai gói, mỗi gói mười lăm gam, tổng một trăm tám mươi gam. Mình sẽ kiểm lại bao bì trước khi đưa con số này lên video. [Khách] Thành phần cũng cần xem kỹ nhỉ? [Người bán] Đúng rồi. Nguồn hiện có nhắc củ sen, gạo lứt, yến mạch, các loại đậu và mè đen; không phải bột sen nguyên chất. [Khách] Thôi, em chọn gói nhỏ tiện mang chứ chẳng chờ phép màu nào cả. [Người bán] Ai muốn biết rõ Bột Sen Mộc Tâm, mình mở giỏ hàng xem đúng nhãn nhé!
+[Khách] Nghe quảng cáo nào là đẹp da, thanh nhiệt, bồi bổ, em tưởng một hộp bột sen chứa mười hai phép màu cơ! Có thật thế không chị? [Người bán] Không chị ơi, đừng đếm phép màu, mình đếm gói thật đây này. Còn công dụng nào chưa được xác minh, em không dám hứa thay cho sản phẩm. [Người bán] Đếm với em nhé, mười hai gói, mỗi gói mười lăm gam, tổng một trăm tám mươi gam. Chị thấy không, chỉ cần đặt gói cạnh hộp là mình nhìn rõ quy cách ngay. [Khách] Thành phần cũng cần xem kỹ nhỉ? [Người bán] Đúng rồi. Nguồn hiện có nhắc củ sen, gạo lứt, yến mạch, các loại đậu và mè đen; không phải bột sen nguyên chất. [Khách] Thôi, em chọn gói nhỏ tiện mang chứ chẳng chờ phép màu nào cả. [Người bán] Ai muốn biết rõ Bột Sen Mộc Tâm, mình mở giỏ hàng xem đúng nhãn nhé!
 
 ### Cảnh 1 — ảnh 1
 
@@ -244,7 +244,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 16–24s].
 2. **Trạng thái đầu cảnh:** [Ảnh 3: mười hai gói thật dự kiến trên mặt bàn; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Người bán xếp gói thành hàng, khách đếm nhẩm; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Người bán] Theo nguồn sản phẩm đang đối chiếu, mười hai gói, mỗi gói mười lăm gam, tổng một trăm tám mươi gam. Mình sẽ kiểm lại bao bì trước khi đưa con số này lên video.
+4. **Lời thoại:** [Người bán] Đếm với em nhé, mười hai gói, mỗi gói mười lăm gam, tổng một trăm tám mươi gam. Chị thấy không, chỉ cần đặt gói cạnh hộp là mình nhìn rõ quy cách ngay.
 5. **Vị trí đạo cụ & nhân vật:** [Các gói giữ nguyên dáng và chữ thực; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 4 — ảnh 4
@@ -272,7 +272,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Người dẫn] Trời ơi, bình luận hỏi liên tục: bột sen có đẹp da không, có an thần không, tốt tim mạch thật à? Các chị bình tĩnh, mình xem thứ xác minh được trước nha! [Người dẫn] Không phải cứ thấy quảng cáo ghi nhiều công dụng là hộp nào cũng làm được vậy đâu. Đây là Bột Sen Mộc Tâm; em giới thiệu đúng thông tin sản phẩm trước. [Người dẫn] Nguồn nghiên cứu ghi sản phẩm có củ sen, gạo lứt, đậu nành, yến mạch, đậu xanh, đậu đỏ và mè đen. Mình cần đối chiếu đầy đủ trên nhãn thật nhé. [Người dẫn] Quy cách nguồn đang ghi mười hai gói, mười lăm gam mỗi gói, phù hợp ai thích sản phẩm chia nhỏ để cất hoặc mang theo. Pha thì theo hướng dẫn hộp, đừng tự đoán. [Người dẫn] Thế nên hỏi công dụng là đúng, nhưng trả lời phải có căn cứ. Các chị quan tâm Bột Sen Mộc Tâm, mở giỏ hàng xem kỹ thành phần và cách dùng giúp em nhé!
+[Người dẫn] Trời ơi, bình luận hỏi liên tục: bột sen có đẹp da không, có an thần không, tốt tim mạch thật à? Các chị bình tĩnh, mình xem thứ xác minh được trước nha! [Người dẫn] Không phải cứ thấy quảng cáo ghi nhiều công dụng là hộp nào cũng làm được vậy đâu. Đây là Bột Sen Mộc Tâm; em giới thiệu đúng thông tin sản phẩm trước. [Người dẫn] Chị nhìn thành phần này, có củ sen, gạo lứt, đậu nành, yến mạch, đậu xanh, đậu đỏ và mè đen. Còn gì nữa thì mình cứ đọc tiếp mặt sau hộp nha. [Người dẫn] Hộp này có mười hai gói, mười lăm gam mỗi gói. Chị thích chia nhỏ để cất ở nhà hoặc mang theo thì xem thử; pha thế nào đã có hướng dẫn trên hộp. [Người dẫn] Thế nên hỏi công dụng là đúng, nhưng trả lời phải có căn cứ. Các chị quan tâm Bột Sen Mộc Tâm, mở giỏ hàng xem kỹ thành phần và cách dùng giúp em nhé!
 
 ### Cảnh 1 — ảnh 1
 
@@ -295,7 +295,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 16–24s].
 2. **Trạng thái đầu cảnh:** [Ảnh 3: cận bao bì không tạo chữ mới; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [MC xoay nhãn mặt sau và chỉ từng phần; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Người dẫn] Nguồn nghiên cứu ghi sản phẩm có củ sen, gạo lứt, đậu nành, yến mạch, đậu xanh, đậu đỏ và mè đen. Mình cần đối chiếu đầy đủ trên nhãn thật nhé.
+4. **Lời thoại:** [Người dẫn] Chị nhìn thành phần này, có củ sen, gạo lứt, đậu nành, yến mạch, đậu xanh, đậu đỏ và mè đen. Còn gì nữa thì mình cứ đọc tiếp mặt sau hộp nha.
 5. **Vị trí đạo cụ & nhân vật:** [Hộp giữ trong hai tay, camera đứng yên; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 4 — ảnh 4
@@ -303,7 +303,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 24–32s].
 2. **Trạng thái đầu cảnh:** [Ảnh 4: một gói đặt cạnh hộp; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [MC lấy gói ra, đặt vào lòng bàn tay, cho thấy kích thước; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Người dẫn] Quy cách nguồn đang ghi mười hai gói, mười lăm gam mỗi gói, phù hợp ai thích sản phẩm chia nhỏ để cất hoặc mang theo. Pha thì theo hướng dẫn hộp, đừng tự đoán.
+4. **Lời thoại:** [Người dẫn] Hộp này có mười hai gói, mười lăm gam mỗi gói. Chị thích chia nhỏ để cất ở nhà hoặc mang theo thì xem thử; pha thế nào đã có hướng dẫn trên hộp.
 5. **Vị trí đạo cụ & nhân vật:** [Hộp trái, gói trên lòng bàn tay phải; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 5 — ảnh 5
@@ -323,7 +323,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Khách] Em thách chị bán hộp bột sen này mà không nói đẹp da, thanh nhiệt hay bồi bổ sức khỏe. Không có những câu ấy, chị còn gì để kể? [Người bán] Dễ mà chị! Em kể điều nhìn thấy được. Bột Sen Mộc Tâm có thông tin thành phần trên nhãn, không cần lấy công dụng chưa kiểm chứng để làm chiêu quảng cáo. [Người bán] Theo nghiên cứu từ trang bán Mộc Tâm, có củ sen, gạo lứt, yến mạch, đậu nành, đậu xanh, đậu đỏ, củ dong và mè đen. Nhãn hiện hành phải kiểm lại. [Người bán] Một hộp theo nguồn đang đối chiếu gồm mười hai gói, mỗi gói mười lăm gam. Chị có thể nhìn gói, đọc hướng dẫn, rồi chọn xem có hợp nhu cầu không. [Khách] Thôi, chị thắng rồi! Không cần lời hứa bay bổng vẫn có chuyện để nói. [Người bán] Muốn xem đúng Bột Sen Mộc Tâm, các chị mở giỏ hàng kiểm tra sản phẩm nhé!
+[Khách] Em thách chị bán hộp bột sen này mà không nói đẹp da, thanh nhiệt hay bồi bổ sức khỏe. Không có những câu ấy, chị còn gì để kể? [Người bán] Dễ mà chị! Em kể điều nhìn thấy được. Bột Sen Mộc Tâm có thông tin thành phần trên nhãn, không cần lấy công dụng chưa kiểm chứng để làm chiêu quảng cáo. [Người bán] Theo nghiên cứu từ trang bán Mộc Tâm, có củ sen, gạo lứt, yến mạch, đậu nành, đậu xanh, đậu đỏ, củ dong và mè đen. Chị cứ xem kỹ phần in trên hộp nhé. [Người bán] Một hộp gồm mười hai gói, mỗi gói mười lăm gam. Chị có thể nhìn gói, đọc hướng dẫn, rồi chọn xem có hợp nhu cầu không. [Khách] Thôi, chị thắng rồi! Không cần lời hứa bay bổng vẫn có chuyện để nói. [Người bán] Muốn xem đúng Bột Sen Mộc Tâm, các chị mở giỏ hàng kiểm tra sản phẩm nhé!
 
 ### Cảnh 1 — ảnh 1
 
@@ -346,7 +346,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 16–24s].
 2. **Trạng thái đầu cảnh:** [Ảnh 3: mặt sau hộp vào khung; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Khách soi thành phần, người bán đưa tay giải thích; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Người bán] Theo nghiên cứu từ trang bán Mộc Tâm, có củ sen, gạo lứt, yến mạch, đậu nành, đậu xanh, đậu đỏ, củ dong và mè đen. Nhãn hiện hành phải kiểm lại.
+4. **Lời thoại:** [Người bán] Theo nghiên cứu từ trang bán Mộc Tâm, có củ sen, gạo lứt, yến mạch, đậu nành, đậu xanh, đậu đỏ, củ dong và mè đen. Chị cứ xem kỹ phần in trên hộp nhé.
 5. **Vị trí đạo cụ & nhân vật:** [Hộp gần máy, không bịa họa tiết; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 4 — ảnh 4
@@ -354,7 +354,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 24–32s].
 2. **Trạng thái đầu cảnh:** [Ảnh 4: người bán lấy gói từ hộp; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Người bán đặt một gói vào lòng tay khách, khách thử bỏ vào túi nhỏ; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Người bán] Một hộp theo nguồn đang đối chiếu gồm mười hai gói, mỗi gói mười lăm gam. Chị có thể nhìn gói, đọc hướng dẫn, rồi chọn xem có hợp nhu cầu không.
+4. **Lời thoại:** [Người bán] Một hộp gồm mười hai gói, mỗi gói mười lăm gam. Chị có thể nhìn gói, đọc hướng dẫn, rồi chọn xem có hợp nhu cầu không.
 5. **Vị trí đạo cụ & nhân vật:** [Gói trong tay khách, hộp đặt tại giữa; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 5 — ảnh 5
@@ -374,7 +374,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Bố] Bố tưởng bột sen là xay từ hạt sen, thế sao người ta còn quảng cáo đủ chuyện từ tiêu hóa tới sức khỏe vậy con? Bố muốn biết thứ này thực sự có gì. [Con] Con cũng không muốn tin lời hứa chỉ vì nghe hay đâu. Theo mô tả sản phẩm Mộc Tâm, phần sen được nhắc là củ sen, phối cùng các nguyên liệu khác. [Bố] À, còn gạo lứt, yến mạch, đậu với mè đen nữa. [Con] Vâng, mình đọc chính xác bản nhãn đang bán rồi mới chọn, chứ không coi mọi bột sen là cùng một công thức. [Con] Nguồn nghiên cứu ghi mười hai gói, mỗi gói mười lăm gam. Chia thành gói nhỏ thì tiện cất, còn cách pha và lưu ý sử dụng mình đọc đúng trên bao bì bố nhé. [Bố] Thế mới đáng mua: biết thứ mình chọn, không mua vì người ta bảo chữa được đủ thứ. [Con] Ai muốn tìm hiểu Bột Sen Mộc Tâm thì xem bảng thành phần ở giỏ hàng nha.
+[Bố] Bố tưởng bột sen là xay từ hạt sen, thế sao người ta còn quảng cáo đủ chuyện từ tiêu hóa tới sức khỏe vậy con? Bố muốn biết thứ này thực sự có gì. [Con] Con cũng không muốn tin lời hứa chỉ vì nghe hay đâu. Theo mô tả sản phẩm Mộc Tâm, phần sen được nhắc là củ sen, phối cùng các nguyên liệu khác. [Bố] À, còn gạo lứt, yến mạch, đậu với mè đen nữa. [Con] Vâng, mình đọc chính xác bản nhãn đang bán rồi mới chọn, chứ không coi mọi bột sen là cùng một công thức. [Con] Một hộp có mười hai gói, mỗi gói mười lăm gam. Chia nhỏ thế này tiện cất đấy bố; còn pha ra sao và cần lưu ý gì mình cứ đọc theo bao bì nhé. [Bố] Thế mới đáng mua: biết thứ mình chọn, không mua vì người ta bảo chữa được đủ thứ. [Con] Ai muốn tìm hiểu Bột Sen Mộc Tâm thì xem bảng thành phần ở giỏ hàng nha.
 
 ### Cảnh 1 — ảnh 1
 
@@ -405,7 +405,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 24–32s].
 2. **Trạng thái đầu cảnh:** [Ảnh 4: con xếp gói cạnh hộp; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Con đặt vài gói trong một cái khay, bố cầm một gói; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Con] Nguồn nghiên cứu ghi mười hai gói, mỗi gói mười lăm gam. Chia thành gói nhỏ thì tiện cất, còn cách pha và lưu ý sử dụng mình đọc đúng trên bao bì bố nhé.
+4. **Lời thoại:** [Con] Một hộp có mười hai gói, mỗi gói mười lăm gam. Chia nhỏ thế này tiện cất đấy bố; còn pha ra sao và cần lưu ý gì mình cứ đọc theo bao bì nhé.
 5. **Vị trí đạo cụ & nhân vật:** [Hộp cạnh khay, một gói trong tay bố; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 5 — ảnh 5
@@ -425,7 +425,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Khách] Chị ơi, bên kia rao bột sen giá sốc, còn bảo đẹp da, bồi bổ đủ thứ. Bên chị có rẻ hơn không? Em đang định chốt ngay đây! [Người bán] Giá thì chị xem đúng trên giỏ hàng ở thời điểm mua nhé. Nhưng trước khi so giá, mình xem có đúng sản phẩm và cùng quy cách không đã. [Người bán] Mộc Tâm đang được nguồn nghiên cứu mô tả là hộp mười hai gói, mỗi gói mười lăm gam. Có bản quảng cáo khác tới ba trăm gam, không thể coi là một hộp giống nhau. [Khách] Vậy thành phần cũng phải so nữa? [Người bán] Chính xác. Nguồn ghi củ sen, gạo lứt, yến mạch, các loại đậu, mè đen. Còn lời hứa sức khỏe thì phải có bằng chứng. [Khách] May mà chị nhắc, không lại so hai món khác nhau. [Người bán] Các chị mở giỏ hàng xem đúng Bột Sen Mộc Tâm, quy cách, thành phần và giá hiện tại trước khi chọn nhé!
+[Khách] Chị ơi, bên kia rao bột sen giá sốc, còn bảo đẹp da, bồi bổ đủ thứ. Bên chị có rẻ hơn không? Em đang định chốt ngay đây! [Người bán] Giá thì chị xem đúng trên giỏ hàng ở thời điểm mua nhé. Nhưng trước khi so giá, mình xem có đúng sản phẩm và cùng quy cách không đã. [Người bán] Hộp Mộc Tâm này gồm mười hai gói, mỗi gói mười lăm gam. Có bản quảng cáo khác tới ba trăm gam, không thể coi là một hộp giống nhau. [Khách] Vậy thành phần cũng phải so nữa? [Người bán] Chính xác. Nguồn ghi củ sen, gạo lứt, yến mạch, các loại đậu, mè đen. Còn lời hứa sức khỏe thì phải có bằng chứng. [Khách] May mà chị nhắc, không lại so hai món khác nhau. [Người bán] Các chị mở giỏ hàng xem đúng Bột Sen Mộc Tâm, quy cách, thành phần và giá hiện tại trước khi chọn nhé!
 
 ### Cảnh 1 — ảnh 1
 
@@ -448,7 +448,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 16–24s].
 2. **Trạng thái đầu cảnh:** [Ảnh 3: người bán chỉ mặt hộp; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Khách đặt điện thoại xuống, so nhãn với hộp; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Người bán] Mộc Tâm đang được nguồn nghiên cứu mô tả là hộp mười hai gói, mỗi gói mười lăm gam. Có bản quảng cáo khác tới ba trăm gam, không thể coi là một hộp giống nhau.
+4. **Lời thoại:** [Người bán] Hộp Mộc Tâm này gồm mười hai gói, mỗi gói mười lăm gam. Có bản quảng cáo khác tới ba trăm gam, không thể coi là một hộp giống nhau.
 5. **Vị trí đạo cụ & nhân vật:** [Không đưa hộp đối thủ lên hình; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 4 — ảnh 4
@@ -476,7 +476,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 
 **Lời thoại master (đọc liền 40 giây):**
 
-[Chị] Nghe quảng cáo thôi mà chị tưởng đang mua phép màu! Nào đẹp da, nào thanh nhiệt, nào tốt tiêu hóa… có mỗi hộp bột sen mà nói gì cũng được à? [Em] Chị cứ bình tĩnh. Những lời đó là quảng cáo mình nghe thấy, chưa phải bằng chứng cho hộp Bột Sen Mộc Tâm. Muốn hiểu đúng, mình xem nhãn cùng nhau. [Chị] À, phần sen ở đây là củ sen à? [Em] Theo nguồn Mộc Tâm, đúng là củ sen phối gạo lứt, yến mạch, đậu, củ dong và mè đen. Mình đối chiếu nhãn thật nhé. [Em] Thông tin nghiên cứu ghi mười hai gói, mỗi gói mười lăm gam. Gói chia sẵn thế này tiện mang theo; còn pha ra sao thì mình làm đúng hướng dẫn trên bao bì hiện hành. [Chị] Chị chọn vì hiểu sản phẩm, chứ không chạy theo phép màu. [Em] Vậy là đúng rồi! Ai muốn xem Bột Sen Mộc Tâm, mở giỏ hàng kiểm tra thành phần và quy cách nhé!
+[Chị] Nghe quảng cáo thôi mà chị tưởng đang mua phép màu! Nào đẹp da, nào thanh nhiệt, nào tốt tiêu hóa… có mỗi hộp bột sen mà nói gì cũng được à? [Em] Chị cứ bình tĩnh. Những lời đó là quảng cáo mình nghe thấy, chưa phải bằng chứng cho hộp Bột Sen Mộc Tâm. Muốn hiểu đúng, mình xem nhãn cùng nhau. [Chị] À, phần sen ở đây là củ sen à? [Em] Theo nguồn Mộc Tâm, đúng là củ sen phối gạo lứt, yến mạch, đậu, củ dong và mè đen. Mình đối chiếu nhãn thật nhé. [Em] Mười hai gói, mỗi gói mười lăm gam. Chia từng gói thế này, chị bỏ vài gói vào túi cũng tiện; còn khi pha, cứ làm đúng như phần hướng dẫn in trên bao bì. [Chị] Chị chọn vì hiểu sản phẩm, chứ không chạy theo phép màu. [Em] Vậy là đúng rồi! Ai muốn xem Bột Sen Mộc Tâm, mở giỏ hàng kiểm tra thành phần và quy cách nhé!
 
 ### Cảnh 1 — ảnh 1
 
@@ -507,7 +507,7 @@ Nguồn chính: [AGENTS.md](../AGENTS.md) · [AI Nội dung Issue #6](../brief/y
 1. **Thời lượng:** [8 giây, 24–32s].
 2. **Trạng thái đầu cảnh:** [Ảnh 4: bên cạnh hộp có gói mẫu; ảnh dự kiến, chưa có ảnh thật].
 3. **Hành động nối tiếp:** [Chị lấy một gói, đặt vào túi xách nhỏ để thử độ gọn; chuyển động liền mạch, không nhảy đạo cụ].
-4. **Lời thoại:** [Em] Thông tin nghiên cứu ghi mười hai gói, mỗi gói mười lăm gam. Gói chia sẵn thế này tiện mang theo; còn pha ra sao thì mình làm đúng hướng dẫn trên bao bì hiện hành.
+4. **Lời thoại:** [Em] Mười hai gói, mỗi gói mười lăm gam. Chia từng gói thế này, chị bỏ vài gói vào túi cũng tiện; còn khi pha, cứ làm đúng như phần hướng dẫn in trên bao bì.
 5. **Vị trí đạo cụ & nhân vật:** [Túi xách bên trái, hộp và gói ở giữa; giữ đúng bao bì Mộc Tâm theo ảnh được duyệt].
 
 ### Cảnh 5 — ảnh 5
