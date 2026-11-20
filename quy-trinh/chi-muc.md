@@ -173,3 +173,7 @@ AI Hình ảnh nhận thêm **01 ảnh bìa dọc 9:16 riêng cho từng video h
 ### Quyết định ngày 19/11/2026 về giao việc
 
 Codex thực hiện vai trò Điều phối và chịu trách nhiệm bàn giao cuối. AI Nội dung là vai trò chính thức, tham gia khi cần phát triển ý tưởng. Điều phối dùng một phiếu GitHub theo từng nhiệm vụ. Brief ý tưởng có một đường dẫn ổn định trên phiếu cho AI Kịch bản. AI Đo hiệu quả tiếp tục ở mức đề xuất. Quy tắc trạng thái và bằng chứng thực hiện nằm tại [AGENTS.md](../AGENTS.md#phiếu-giao-việc-và-brief-ý-tưởng).
+
+### Phân quyền ảnh video đã chốt — 20/11/2026
+
+Theo lệnh người dùng tại [Issue #9](https://github.com/ttv25101999-commits/conten/issues/9): **AI Kịch bản không còn tự tạo ảnh không gian, nhân vật hoặc năm ảnh đầu vào video**. AI Kịch bản vẫn soạn đầy đủ trạng thái đầu cảnh, hành động nối tiếp, lời thoại và vị trí đạo cụ/nhân vật để giữ logic câu chuyện. **AI Hình ảnh chịu trách nhiệm thiết kế và tạo ảnh thật** theo brief sản phẩm, bao bì đúng phiên bản và kịch bản đúng mã, lưu trong [san-xuat/anh-video/](../san-xuat/anh-video/); với video không người, chỉ tạo ảnh sản phẩm và không gian, tuyệt đối không thêm tay/người. Điều phối liên kết phiếu và kiểm chất lượng ảnh trước khi chuyển sang AI tạo prompt/video. Tạo quy trình không đồng nghĩa AI Hình ảnh đã nhận việc hoặc tạo ảnh. Quy định ảnh sàn và ảnh bìa video vẫn là luồng riêng.
