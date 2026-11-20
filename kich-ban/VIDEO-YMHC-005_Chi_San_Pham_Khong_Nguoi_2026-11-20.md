@@ -8,6 +8,10 @@
 
 **Nguồn làm việc:** [AGENTS.md](../AGENTS.md); [brief sản phẩm](../brief/san-pham/Bot_Yen_Mach_Hat_Chia.md), [hồ sơ nghiên cứu chuyển giao](../tu-lieu/Bot_Yen_Mach_Hat_Chia/03_Chuyen_Giao_AI_Bien_Kich/Ho_So_Chuyen_Giao_2026-11-17.md); video người dùng cung cấp `snaptik.vn_7659244120925342996_wm.mp4` (29,04 giây, 24fps, 576×1024) và bản văn người dùng dán ngày 20/11/2026. Video tham chiếu có cảnh sản phẩm, gói, bàn bếp sáng, các cảnh có tay và người mẫu; **bản mới theo yêu cầu không có người/tay**. Chưa xác minh audio của clip theo từng giây nên chỉ dùng lời người dùng dán làm căn cứ phong cách.
 
+## Bàn giao hình ảnh theo phân vai đã chốt (#9)
+
+**AI Kịch bản chỉ giao ý định hình và hành động cốt lõi cho mỗi cảnh; không tạo ảnh bối cảnh, nhân vật hoặc ảnh đầu vào.** Toàn bộ việc thiết kế và tạo 5 ảnh đầu vào cho video này thuộc AI Hình ảnh: [BRIEF_HINH_ANH.md](../san-xuat/anh-video/VIDEO-YMHC-005/BRIEF_HINH_ANH.md), [thư mục ảnh video](../san-xuat/anh-video/). Những mô tả không gian/góc máy dưới đây là **đề xuất sơ bộ để AI Hình ảnh triển khai và điều chỉnh**, không phải ảnh đã được tạo hay xác nhận. **Chờ AI Hình ảnh nhận việc**, đối chiếu ảnh hộp và gói đúng phiên bản.
+
 ## Khóa hình – âm
 
 - [Video quảng cáo sản phẩm dọc 9:16, 24fps. Mục tiêu 40 giây, 5 cảnh × 8 giây, một ảnh đầu vào cho mỗi cảnh.]
