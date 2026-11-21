@@ -21,6 +21,8 @@
 
 **[CẦN XÁC MINH]** Cụm “thực phẩm hỗ trợ” là cách gọi do người dùng chốt, không thay thế việc xác định đúng phân loại trên nhãn/hồ sơ trước khi xuất bản.
 
+- **Đã sửa cảnh 3 của A/B/C:** Cà gai leo và an xoa: có nghiên cứu nguyên liệu/chiết xuất về hoạt tính bảo vệ gan; xạ đen: theo dân gian dùng thanh nhiệt/làm mát; cỏ ngọt: tạo vị dịu. Đây là **dữ liệu cấp nguyên liệu/kinh nghiệm dân gian**, không phải khẳng định trà thành phẩm cải thiện gan hoặc thanh nhiệt đã chứng minh. Tư liệu khoa học/dân gian và giới hạn bằng chứng ghi trong kịch bản cùng mã.
+
 ## Bảng claim (không chuyển trực tiếp thành lời khẳng định)
 
 - **[THÔNG TIN NGƯỜI DÙNG]** Người dùng khẳng định mong muốn nhấn mạnh “hỗ trợ cải thiện gan”. Lời thoại nháp dùng câu **“thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan”** để thể hiện đó là lời giới thiệu của chủ sản phẩm, **chưa phải kết luận bằng chứng**.
