@@ -1,37 +1,24 @@
-# BRIEF AI HÌNH ẢNH — VIDEO-CGL-001 — 3 LỰA CHỌN, CHỈ MỘT NGƯỜI
+# BRIEF AI HÌNH ẢNH — VIDEO-CGL-001 — ĐÃ CHỌN KỊCH BẢN 1
 
-**Ngày cập nhật:** 21/11/2026 (đồng bộ bản kịch bản nhấn thông điệp gan và câu kết mới) · **Phiếu:** [#14](https://github.com/ttv25101999-commits/conten/issues/14)  
-**Trạng thái:** **Nháp / Chờ chốt A/B/C và xác nhận ảnh hộp/gói**. Không tạo ảnh hai mẹ con theo bản cũ. **Chưa có ảnh đầu vào hoàn thiện**, AI Hình ảnh chưa xác nhận nhận việc.
+**Ngày cập nhật:** 21/11/2026 · **Issue:** [#14](https://github.com/ttv25101999-commits/conten/issues/14) · **Chủ đầu ra:** AI Hình ảnh  
+**Trạng thái:** **Đã chọn phương án A / Chờ ảnh bao bì thực tế và AI Hình ảnh xác nhận nhận việc**. Đây là brief, **chưa có ảnh đã tạo/kiểm**.
+**Nguồn:** [Kịch bản được chọn](../../../kich-ban/VIDEO-CGL-001_Kich_Ban_1_An_Uong_That_Thuong_2026-11-21.md); [brief video](../../../brief/video/VIDEO-CGL-001_Tra_Ca_Gai_Leo_2026-11-21.md); [brief sản phẩm](../../../brief/san-pham/Tra_Ca_Gai_Leo.md).
+**Sản phẩm:** Trà Cà Gai Leo Mộc Tâm hộp 90g, 30 túi lọc ×3g. **[CẦN XÁC MINH]** tệp ảnh chụp hộp trước/sau và túi lọc phiên bản đang bán chưa được đưa đầy đủ vào kho. [Ảnh nhãn hồ sơ trang 9](../../../tu-lieu/anh-bao-bi/tra-ca-gai-leo/nhan-trong-ho-so-trang-09.jpg) hiện đã có trên GitHub. Không lấy bao bì đối thủ để thay.
 
-## Nguồn & khóa sản phẩm
+## Phân vai đã chốt
 
-- **Sản phẩm:** Trà Cà Gai Leo Mộc Tâm, hộp 90g = 30 túi lọc ×3g.
-- **Brief sản phẩm:** [Tra_Ca_Gai_Leo.md](../../../brief/san-pham/Tra_Ca_Gai_Leo.md).
-- **Kịch bản hiện hành:** [VIDEO-CGL-001 — 3 phương án một người](../../../kich-ban/VIDEO-CGL-001_Ba_Phuong_An_Mot_Nguoi_2026-11-21.md), [brief video](../../../brief/video/VIDEO-CGL-001_Tra_Ca_Gai_Leo_2026-11-21.md).
-- **Ảnh mẫu nhãn duy nhất đang mở trên GitHub:** [nhãn hồ sơ trang 9](../../../tu-lieu/anh-bao-bi/tra-ca-gai-leo/nhan-trong-ho-so-trang-09.jpg).
-- **[CẦN XÁC MINH]** Ảnh chụp hộp và túi lọc thật phiên bản đang bán, mã lô nếu áp dụng. Không tự lấy hộp/gói của đối thủ hoặc vẽ lại chữ trên nhãn.
+**AI Kịch bản** xác định nhịp kể, mục đích hình và hành động chính trong kịch bản; **AI Hình ảnh** tự thiết kế nhân vật trưởng thành, bố cục bàn trà/phòng khách, ánh sáng, đạo cụ và tạo 5 ảnh tĩnh đầu vào. **Chỉ 01 người dẫn xuyên suốt**, không thêm mẹ/con, khách hàng, bác sĩ, người nhà hoặc tay người thứ hai. Giữ khuôn mặt, trang phục, phòng và bao bì giống nhau giữa ảnh.
 
-## Phân quyền tạo ảnh
+## Bộ 5 ảnh cần sản xuất (khi đủ ảnh thật)
 
-**AI Kịch bản** đưa ý định cảnh, khoảnh khắc mở và hành động/đạo cụ cốt lõi trong từng bản. **AI Hình ảnh** phụ trách chọn ngoại hình người dẫn, thiết kế không gian, bố cục, nguồn sáng, phối cảnh, chỉnh bảo toàn bao bì và tạo/kiểm 5 ảnh 9:16. **Chỉ một người trưởng thành** trong toàn bộ các ảnh và **một giọng người dẫn** từ đầu tới cuối. Không thêm mẹ, con, người bán, khách hay nhân viên y tế vào hình.
+| Ảnh | Mốc | Ý định hình – những thứ cần có | Trạng thái |
+|---|---|---|---|
+| `canh-01` | 00–08s | Hook một người nhắc ăn uống thất thường; bàn trà, hộp thật, cốc trống, đĩa đồ ăn minh họa | CHƯA TẠO |
+| `canh-02` | 08–16s | Cùng nhân vật đẩy đĩa ra, chuyển sang hộp sản phẩm, gợi việc chọn thói quen uống trà | CHƯA TẠO |
+| `canh-03` | 16–24s | Nhân vật đưa **mặt thành phần thật** ra camera, chỉ cà gai leo/an xoa/xạ đen/cỏ ngọt; một túi lọc cạnh cốc | CHƯA TẠO |
+| `canh-04` | 24–32s | Cùng nhân vật cho một túi lọc thật vào cốc; bình nước nóng; hãm 200–250mL 95–100°C, chuyển thời gian đủ 7–10 phút | CHƯA TẠO |
+| `canh-05` | 32–40s | Hộp thật và cốc trà sau hãm; một người nhìn camera đọc CTA và khuyến cáo | CHƯA TẠO |
 
-**Tùy lựa chọn đã chốt:**
-- **A – Đời thường:** một người cạnh bàn trà, hook ăn uống thất thường/quan tâm sức khỏe gan; camera hướng người rồi hộp và bảng thành phần, không mô phỏng hiệu quả y tế.
-- **B – Bán hàng ngược:** một MC tại studio livestream, hook phản biện câu “thải sạch độc tố/hạ men gan ngay” như lời hứa không đáng tin (không cho nhân vật chứng thực hoặc hiển thị claim này như kết quả thật). Điện thoại đặt xuống, hộp và bảng thành phần được đưa gần camera. Không dùng trang phục blouse/bác sĩ.
-- **C – Thói quen chăm sóc gan:** một người trong bếp, hook về bữa ăn và thói quen quan tâm gan, chuyển sang hộp, thành phần và thao tác dùng trà túi lọc đúng nhãn. Không cần chiếc nồi hoặc nhân vật khác.
+**Khóa kỹ thuật:** 9:16, 24fps, 1 ảnh/cảnh, video mục tiêu 5 cảnh ×8s, thoại một giọng liên tục; **TEXT OVERLAY: NONE**, không thêm nhãn, giá, logo hay hình y tế, không mô tả giải độc/hạ men gan/khả năng chữa bệnh bằng hiệu ứng. Không thêm người/tay. Phần hình biểu đạt trải nghiệm pha trà và vai trò thành phần, **không chứng minh sản phẩm có tác dụng điều trị**.
 
-## 5 ảnh phải tạo theo PHƯƠNG ÁN ĐƯỢC CHỌN
-
-| Ảnh | Ý định & nhịp | Phần bắt buộc |
-|---|---|---|
-| canh-01 | 00–08s: hook mạnh, người dẫn nói ngay | Một nhân vật và đạo cụ tạo tình huống; hộp thật trong khung |
-| canh-02 | 08–16s: giới thiệu đúng sản phẩm | Người dẫn cầm hộp Mộc Tâm đúng thiết kế, đủ tên |
-| canh-03 | 16–24s: thành phần, bằng chứng nhãn | Hộp xoay mặt thành phần, một túi lọc thật, cốc |
-| canh-04 | 24–32s: quy cách/động tác hãm | Người dẫn đặt một túi trong cốc, 200–250mL nước 95–100°C theo nhãn, ủ 7–10 phút |
-| canh-05 | 32–40s: cốc trà thành phẩm + CTA + khuyến cáo nói | Cùng nhân vật, hộp, cốc sau thời gian hãm; không text overlay |
-
-**Câu kết voice-over đúng từng chữ:** “Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.” [CẦN XÁC MINH] phân loại trên nhãn trước khi xuất bản.
-
-**KHÓA KỸ THUẬT:** 9:16, 24fps, 1 ảnh đầu vào/cảnh, 5 cảnh ×8s, giọng người dẫn liền mạch; `TEXT OVERLAY: NONE` (chỉ chữ thật trên bao bì), không sinh giá/ưu đãi, không mô phỏng tác dụng gan bằng hình cơ thể/bệnh lý/scan y tế. Bối cảnh và mặt nhân vật nhất quán, đạo cụ không tự biến mất.
-
-**Bàn giao chỉ khi ảnh thật có trong repo:** `canh-01.png` ... `canh-05.png` và `BAN_GIAO_HINH_ANH.md`; ghi QA đúng phiên bản, ảnh chụp nhãn, thời điểm ủ trà, một nhân vật; gắn link vào Issue #14. **Hiện chưa có ảnh nào được tạo/kiểm.**
+**Khâu ảnh:** Sau khi có mẫu thật và tạo file, AI Hình ảnh kiểm từng ảnh, lưu `canh-01.png` ... `canh-05.png` và `BAN_GIAO_HINH_ANH.md` trong thư mục này rồi gắn liên kết vào Issue #14. Không ghi đã tạo/đã kiểm khi chưa có tệp.
