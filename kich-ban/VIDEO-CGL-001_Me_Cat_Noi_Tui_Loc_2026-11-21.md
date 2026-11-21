@@ -1,3 +1,7 @@
+> **ĐÃ ĐƯỢC THAY THẾ BẰNG YÊU CẦU MỚI NGÀY 21/11/2026.** Người dùng không muốn hai mẹ con mà muốn **chỉ một người giới thiệu** và **ba phương án kịch bản có cảnh báo cuối video**. Xem [VIDEO-CGL-001 — ba phương án một người](VIDEO-CGL-001_Ba_Phuong_An_Mot_Nguoi_2026-11-21.md) và [phiếu #14](https://github.com/ttv25101999-commits/conten/issues/14). **Phần nội dung cũ bên dưới chỉ để tra lịch sử, không được giao AI Hình ảnh/AI tạo prompt làm bản hiện hành.**
+
+---
+
 # VIDEO-CGL-001 — TRÀ CÀ GAI LEO MỘC TÂM — MẸ CẤT NỒI ĐI!
 
 **Ngày:** 21/11/2026 · **Vai trò:** AI Kịch bản · **Phiếu việc:** [#14](https://github.com/ttv25101999-commits/conten/issues/14)  
