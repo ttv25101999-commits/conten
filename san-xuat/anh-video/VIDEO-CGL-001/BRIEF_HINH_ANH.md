@@ -1,33 +1,35 @@
-# BRIEF AI HÌNH ẢNH — VIDEO-CGL-001 — HAI MẸ CON VÀ HỘP TRÀ TÚI LỌC
+# BRIEF AI HÌNH ẢNH — VIDEO-CGL-001 — 3 LỰA CHỌN, CHỈ MỘT NGƯỜI
 
-**Ngày:** 21/11/2026 · **Issue:** [#14](https://github.com/ttv25101999-commits/conten/issues/14)  
-**Chủ đầu ra:** AI Hình ảnh · **Người viết yêu cầu nội dung:** AI Kịch bản · **Trạng thái:** **Nháp / Chờ AI Hình ảnh nhận việc và nguồn hộp/gói đầy đủ**. **KHÔNG PHẢI ẢNH ĐÃ TẠO.**
+**Ngày cập nhật:** 21/11/2026 · **Phiếu:** [#14](https://github.com/ttv25101999-commits/conten/issues/14)  
+**Trạng thái:** **Nháp / Chờ chốt A/B/C và xác nhận ảnh hộp/gói**. Không tạo ảnh hai mẹ con theo bản cũ. **Chưa có ảnh đầu vào hoàn thiện**, AI Hình ảnh chưa xác nhận nhận việc.
 
-## Nguồn chuẩn và khóa bao bì
+## Nguồn & khóa sản phẩm
 
-- **Sản phẩm:** Trà Cà Gai Leo Mộc Tâm, hộp 90g = 30 túi ×3g, có bốn thành phần 33/33/33/1.
+- **Sản phẩm:** Trà Cà Gai Leo Mộc Tâm, hộp 90g = 30 túi lọc ×3g.
 - **Brief sản phẩm:** [Tra_Ca_Gai_Leo.md](../../../brief/san-pham/Tra_Ca_Gai_Leo.md).
-- **Kịch bản theo cảnh:** [VIDEO-CGL-001](../../../kich-ban/VIDEO-CGL-001_Me_Cat_Noi_Tui_Loc_2026-11-21.md); [brief video](../../../brief/video/VIDEO-CGL-001_Tra_Ca_Gai_Leo_2026-11-21.md).
-- **Mẫu nhãn có thể mở trên GitHub:** [mẫu nhãn trang 9](../../../tu-lieu/anh-bao-bi/tra-ca-gai-leo/nhan-trong-ho-so-trang-09.jpg).
-- **[CẦN XÁC MINH]** File ảnh chụp hộp thật (mặt trước/cạnh/mã vạch), ảnh túi lọc đúng phiên bản trong kho chung chưa được xác nhận đầy đủ; không tự lấy ảnh hãng/đối thủ hoặc dựng lại nhãn từ văn bản.
+- **Kịch bản hiện hành:** [VIDEO-CGL-001 — 3 phương án một người](../../../kich-ban/VIDEO-CGL-001_Ba_Phuong_An_Mot_Nguoi_2026-11-21.md), [brief video](../../../brief/video/VIDEO-CGL-001_Tra_Ca_Gai_Leo_2026-11-21.md).
+- **Ảnh mẫu nhãn duy nhất đang mở trên GitHub:** [nhãn hồ sơ trang 9](../../../tu-lieu/anh-bao-bi/tra-ca-gai-leo/nhan-trong-ho-so-trang-09.jpg).
+- **[CẦN XÁC MINH]** Ảnh chụp hộp và túi lọc thật phiên bản đang bán, mã lô nếu áp dụng. Không tự lấy hộp/gói của đối thủ hoặc vẽ lại chữ trên nhãn.
 
-## Phần AI Kịch bản cần hình ảnh để kể chuyện
+## Phân quyền tạo ảnh
 
-**Bối cảnh/nhân vật:** Một căn bếp gia đình buổi sáng, **hai nhân vật** là mẹ và con gái trưởng thành. Mẹ chuẩn bị lấy nồi nấu trà, con chuyển sang dùng túi lọc. AI Hình ảnh tự chọn thiết kế căn bếp, ngoại hình, độ tuổi trưởng thành và phong cách hình miễn giữ nhân vật/căn bếp nhất quán giữa năm ảnh, diễn xuất tự nhiên, không mô phỏng áo blouse/bác sĩ hay khẳng định y tế.
+**AI Kịch bản** đưa ý định cảnh, khoảnh khắc mở và hành động/đạo cụ cốt lõi trong từng bản. **AI Hình ảnh** phụ trách chọn ngoại hình người dẫn, thiết kế không gian, bố cục, nguồn sáng, phối cảnh, chỉnh bảo toàn bao bì và tạo/kiểm 5 ảnh 9:16. **Chỉ một người trưởng thành** trong toàn bộ các ảnh và **một giọng người dẫn** từ đầu tới cuối. Không thêm mẹ, con, người bán, khách hay nhân viên y tế vào hình.
 
-**Yêu cầu kỹ thuật:** 5 ảnh tĩnh **9:16 riêng lẻ**, một ảnh đầu vào mỗi cảnh cho video AI 40s (5 ×8s), liên tục về nhân vật, quần áo, ánh sáng, hộp, nồi, cốc; `TEXT OVERLAY: NONE`, chỉ chữ có thật trên hộp/gói khi kiểm được. Không tự thay thiết kế hộp hay tạo logo/chứng nhận giả.
+**Tùy lựa chọn đã chốt:**
+- **A – Đời thường:** người dẫn ở bàn trà gia đình, mở bằng lời nhắc chăm sóc bản thân; tập trung hộp thật, bảng thành phần, cốc.
+- **B – Bán hàng ngược:** một MC tại studio livestream, điện thoại đặt xuống, đưa bao bì và bảng thành phần cho xem. Không dùng trang phục blouse/bác sĩ.
+- **C – Demo hài nhẹ:** một người ở bếp, chiếc nồi làm đạo cụ hook, chuyển sang túi lọc, cốc trà; chiếc nồi ở hậu cảnh đúng logic.
 
-| Ảnh | Ý định hình, mốc 8s | Vật / người cần có (AI Hình ảnh triển khai chi tiết) |
+## 5 ảnh phải tạo theo PHƯƠNG ÁN ĐƯỢC CHỌN
+
+| Ảnh | Ý định & nhịp | Phần bắt buộc |
 |---|---|---|
-| **canh-01** | 0–8s: hook hài nhẹ “sao lại bê nồi?” | Hai mẹ con, nồi nhỏ vừa được đặt lên bàn, hộp trà thật ở rìa khung |
-| **canh-02** | 8–16s: đảo chiều kỳ vọng “có trà túi lọc” | Con đưa hộp, 1 túi lọc thật, mẹ ngạc nhiên; nồi vẫn ở mép bàn |
-| **canh-03** | 16–24s: hỏi về thành phần | Mẹ nhìn nhãn, con chỉ vào thành phần trên đúng hộp thật; túi lọc và cốc ở gần |
-| **canh-04** | 24–32s: hướng dẫn hãm | 1 túi lọc trong cốc chịu nhiệt, bình nước nóng, hộp thật; mẹ hỏi, con thao tác |
-| **canh-05** | 32–40s: sau 7–10 phút, cất nồi, CTA | Tách trà đã hãm đủ thời gian, đồng hồ vật lý chỉ thời gian trôi qua, mẹ cất nồi, con chỉ nhẹ về sản phẩm |
+| canh-01 | 00–08s: hook mạnh, người dẫn nói ngay | Một nhân vật và đạo cụ tạo tình huống; hộp thật trong khung |
+| canh-02 | 08–16s: giới thiệu đúng sản phẩm | Người dẫn cầm hộp Mộc Tâm đúng thiết kế, đủ tên |
+| canh-03 | 16–24s: thành phần, bằng chứng nhãn | Hộp xoay mặt thành phần, một túi lọc thật, cốc |
+| canh-04 | 24–32s: quy cách/động tác hãm | Người dẫn đặt một túi trong cốc, 200–250mL nước 95–100°C theo nhãn, ủ 7–10 phút |
+| canh-05 | 32–40s: cốc trà thành phẩm + CTA + khuyến cáo nói | Cùng nhân vật, hộp, cốc sau thời gian hãm; không text overlay |
 
-## Bàn giao & QA chỉ khi có ảnh thật
+**KHÓA KỸ THUẬT:** 9:16, 24fps, 1 ảnh đầu vào/cảnh, 5 cảnh ×8s, giọng người dẫn liền mạch; `TEXT OVERLAY: NONE` (chỉ chữ thật trên bao bì), không sinh giá/ưu đãi, không mô phỏng tác dụng gan bằng hình cơ thể/bệnh lý/scan y tế. Bối cảnh và mặt nhân vật nhất quán, đạo cụ không tự biến mất.
 
-- Tạo tệp ảnh thật trong thư mục này: `canh-01.png` ... `canh-05.png` (hoặc JPG), có thể tạo ảnh tham chiếu nhân vật nếu cần. Ảnh placeholder hoặc mô tả Markdown **không được coi là ảnh hoàn thành**.
-- Kiểm từng ảnh: đúng hộp và gói, không sai chữ, giữ nguyên hai người, không đổi trang phục/tay, cốc/nồi đúng logic, nhân vật không uống trà trước khi đủ 7–10 phút hãm, 9:16, không overlay, không nhầm **cao cà gai leo** với **trà túi lọc**.
-- Sau khi tạo và mở kiểm từng ảnh, AI Hình ảnh ghi `BAN_GIAO_HINH_ANH.md` kèm link thực, trạng thái và điểm chưa đối chiếu, gắn [phiếu #14](https://github.com/ttv25101999-commits/conten/issues/14).
-- **Trạng thái hiện tại:** CHƯA TẠO 5 ẢNH; CHƯA XÁC NHẬN AI Hình ảnh nhận việc. Tiếp nhận bởi AI Hình ảnh sau khi Điều phối giao/AI Hình ảnh xác nhận.
+**Bàn giao chỉ khi ảnh thật có trong repo:** `canh-01.png` ... `canh-05.png` và `BAN_GIAO_HINH_ANH.md`; ghi QA đúng phiên bản, ảnh chụp nhãn, thời điểm ủ trà, một nhân vật; gắn link vào Issue #14. **Hiện chưa có ảnh nào được tạo/kiểm.**
