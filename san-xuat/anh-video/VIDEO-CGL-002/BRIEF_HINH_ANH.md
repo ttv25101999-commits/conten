@@ -9,7 +9,7 @@
 ## Khóa sáng tạo
 
 - Chỉ **một người phụ nữ Việt Nam trưởng thành** xuyên suốt video; không tạo người thứ hai hoặc bàn tay lạ. Một góc sinh hoạt có gương và bàn trà, ánh sáng liên tục. AI Hình ảnh tự quyết chọn bối cảnh, nhân vật, góc máy và đạo cụ thích hợp, không sửa lời thoại.
-- Video mục tiêu **40 giây, 5 ảnh riêng dọc 9:16, 24fps** khi dựng; ảnh giữ đồng bộ nhân vật, trang phục và hộp thật. **TEXT OVERLAY: NONE**; không phụ đề mới, không tạo chữ khác nhãn, không thêm số liệu hay hiệu ứng y khoa.
+- Video mục tiêu **40 giây, 5 ảnh riêng dọc 9:16, 24fps** khi dựng; ảnh giữ đồng bộ nhân vật, trang phục và hộp thật. **Riêng cảnh 5:** nhân vật nói CTA rồi ngừng khẩu hình; giọng nói từ sau camera đọc câu khuyến cáo, không tạo nhân vật thứ hai trong hình. **TEXT OVERLAY: NONE**; không phụ đề mới, không tạo chữ khác nhãn, không thêm số liệu hay hiệu ứng y khoa.
 - Nốt mụn trên da là tình huống kể chuyện, tuyệt đối **không dựng cảnh hết mụn, da trắng lên, gan thải độc, nhiệt kế cơ thể giảm, trước–sau** hoặc cảnh giải phẫu gan. Các cụm “mát gan”, “giảm mụn” trong kịch bản chỉ là nhu cầu/lời đồn khách hàng, không phải công dụng được chứng minh của thành phẩm.
 
 ## Đầu vào 5 ảnh cần AI Hình ảnh tự sản xuất
@@ -20,7 +20,7 @@
 | `canh-02` | 08–16s | Cùng nhân vật dừng soi gương, quay về bàn trà; nhấn câu “mụn có nhiều nguyên nhân”, không chỉ vào gan | CHƯA TẠO |
 | `canh-03` | 16–24s | Cùng nhân vật giới thiệu hộp Trà Cà Gai Leo Mộc Tâm đúng phiên bản, nhìn rõ tên và mặt thành phần thật | CHƯA TẠO |
 | `canh-04` | 24–32s | Một túi lọc đúng mẫu vào cốc chịu nhiệt, bình nước nóng, mô tả chuyển thời gian hãm 7–10 phút | CHƯA TẠO |
-| `canh-05` | 32–40s | Một người dẫn, hộp thật cạnh cốc trà sau hãm, hướng về camera đọc CTA và câu lưu ý | CHƯA TẠO |
+| `canh-05` | 32–40s | Một người dẫn HIỆN HÌNH, hộp thật cạnh cốc trà sau hãm. Nhân vật chỉ nói CTA rồi khép miệng, tiếp tục động tác tự nhiên; câu khuyến cáo do người đứng sau camera/voice-over đọc, không lip-sync, không hiện người đọc, không thêm chữ | CHƯA TẠO |
 
 ## Bàn giao cần thực hiện khi nhận việc
 
