@@ -59,7 +59,7 @@ Muốn thưởng trà thảo mộc nhưng không có nhiều thời gian chuẩn
 
 **Xem thông tin và chọn đúng phiên bản 30 túi lọc × 3g tại gian hàng.**
 
-**Sản phẩm không phải là thuốc, không có tác dụng chữa bệnh.**
+**Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.**
 
 ## Đối chiếu nội bộ — không đưa vào nội dung đăng
 
@@ -71,10 +71,11 @@ Muốn thưởng trà thảo mộc nhưng không có nhiều thời gian chuẩn
 - Ba tên khác nhau, không nhét từ khóa điều trị; mô tả phân biệt lời trên bao bì và hiệu quả thành phẩm; dòng lưu ý cuối theo đúng yêu cầu người dùng.
 
 ### [CẦN XÁC MINH]
+- **Phân loại sản phẩm:** Câu chữ mới ở cuối mô tả ghi “thực phẩm hỗ trợ” đúng theo yêu cầu người dùng; hồ sơ nguồn hiện ghi sản phẩm là Trà Cà Gai Leo (bản **tự công bố thực phẩm**), chưa có căn cứ riêng xác nhận sản phẩm được phân loại chính thức là “thực phẩm hỗ trợ” hoặc “thực phẩm bảo vệ sức khỏe”. AI Nghiên cứu/AI Điều phối cần xác nhận cách gọi pháp lý phù hợp trước khi đăng; câu cảnh báo không tự hợp thức hóa một công dụng chưa được chứng minh.
 - **Mâu thuẫn giữa ảnh dựng và hồ sơ:** cạnh hộp ảnh người dùng vừa gửi ghi **5 phút**, trong khi TCCS trang 8 và nhãn mẫu trang 9 ghi **7–10 phút**. Đề xuất dùng **7–10 phút** theo nhãn mẫu/TCCS; AI Nghiên cứu đối chiếu bao bì thực tế và yêu cầu AI Hình ảnh/thiết kế sửa chữ nếu ảnh dựng được chọn để bán.
 - Bao bì có nội dung về người sử dụng đồ uống có cồn, “thanh nhiệt cơ thể”, “đầy hơi” và “kích thích tiêu hóa”; trong mô tả **chỉ dẫn lại có ghi nguồn là bao bì**, không chuyển thành khẳng định hiệu quả đã được chứng minh. Cụm “làm mát gan” do người dùng yêu cầu bổ sung **[CẦN XÁC MINH]**: chưa thấy trên nhãn mẫu hoặc hồ sơ tự công bố, chưa đưa thành công dụng của sản phẩm. Biểu trưng “FDA”/ISO và chữ “100% thiên nhiên” chưa có căn cứ chứng nhận riêng được đối chiếu.
 - Kiểm tra nhãn trên hộp thực tế của **SKU đang bán**, NSX/HSD theo từng lô, giá và ưu đãi trước khi xuất bản. Không đưa số tự công bố vào danh sách tiêu đề như dấu chứng thực hiệu quả; tự công bố không đồng nghĩa được cơ quan có thẩm quyền chứng nhận công dụng.
 
-**Trạng thái giao tiếp:** Nội dung đã chỉnh ngày 21/11/2026 theo yêu cầu người dùng, **chưa có kiểm duyệt của sàn, chưa đăng, chưa có số liệu hiệu suất**.
+**Trạng thái giao tiếp:** Nội dung chỉnh lần 2 ngày 21/11/2026 theo câu chữ do người dùng chỉ định, **chưa có kiểm duyệt của sàn, chưa đăng, chưa có số liệu hiệu suất**.
 
 **Khâu nhận tiếp theo:** AI Điều phối kiểm nội dung và lựa chọn phương án tên; AI Nghiên cứu đối chiếu nhãn thời gian hãm; AI Hình ảnh sửa phần chữ 5 phút trên ảnh dựng nếu áp dụng; sau khi đối chiếu mới chốt nội dung đăng.
