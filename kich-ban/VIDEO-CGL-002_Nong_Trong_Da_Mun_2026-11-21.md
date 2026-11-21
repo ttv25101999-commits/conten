@@ -10,13 +10,13 @@
 
 ## Khóa sản xuất chung
 
-[40 giây mục tiêu, 5 cảnh ×8 giây, 9:16, 24fps, mỗi cảnh một ảnh đầu vào. Một phụ nữ Việt Nam trưởng thành xuyên suốt; một giọng nói tự nhiên, mở tiếng trong khoảng 0–0,5 giây, nối thoại giữa năm cảnh, không cắt tiếng, không đông cứng hình. AI Hình ảnh tự thiết kế bối cảnh/nhân vật và tạo ảnh theo brief; AI Kịch bản chỉ bàn giao hành động và logic hình.]
+[40 giây mục tiêu, 5 cảnh ×8 giây, 9:16, 24fps, mỗi cảnh một ảnh đầu vào. Một phụ nữ Việt Nam trưởng thành HIỆN HÌNH xuyên suốt; giọng nhân vật nói các cảnh 1–4 và câu CTA đầu cảnh 5. Riêng câu khuyến cáo cuối dùng giọng voice-over độc lập của người đứng sau camera, không xuất hiện trong hình và không đồng bộ khẩu hình nhân vật. Mở tiếng trong khoảng 0–0,5 giây, nối thoại liền mạch giữa năm cảnh và đoạn chuyển giọng, không cắt tiếng, không đông cứng hình. AI Hình ảnh tự thiết kế bối cảnh/nhân vật và tạo ảnh theo brief; AI Kịch bản chỉ bàn giao hành động và logic hình.]
 
 [Khóa chữ in thực trên hộp và túi lọc Mộc Tâm đúng phiên bản 90g. **TEXT OVERLAY: NONE**; không phụ đề, hình y khoa, logo mới, chữ giá, giỏ hàng giả hay hiệu ứng trước/sau giảm mụn.]
 
 ## Master thoại duy nhất — thu âm một mạch
 
-Sáng soi gương thấy thêm một nốt mụn, tối qua lại ăn cay. Thế là ai cũng bảo: nóng gan, phải làm mát từ bên trong! Nghe thì quen, nhưng mụn có nhiều nguyên nhân. Muốn da ổn hơn, vẫn cần ngủ nghỉ, ăn uống và chăm da cho đúng. Còn muốn thêm thói quen thưởng trà, đây là Trà Cà Gai Leo Mộc Tâm, phối trộn cà gai leo, an xoa, xạ đen và cỏ ngọt. Một hộp ba mươi túi lọc, mỗi túi ba gam. Hãm với nước nóng theo nhãn, đợi bảy đến mười phút rồi thưởng thức. Xem kỹ thành phần ở giỏ hàng nhé. Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+Sáng soi gương thấy thêm một nốt mụn, tối qua lại ăn cay. Thế là ai cũng bảo: nóng gan, phải làm mát từ bên trong! Nghe thì quen, nhưng mụn có nhiều nguyên nhân. Muốn da ổn hơn, vẫn cần ngủ nghỉ, ăn uống và chăm da cho đúng. Còn muốn thêm thói quen thưởng trà, đây là Trà Cà Gai Leo Mộc Tâm, phối trộn cà gai leo, an xoa, xạ đen và cỏ ngọt. Một hộp ba mươi túi lọc, mỗi túi ba gam. Hãm với nước nóng theo nhãn, đợi bảy đến mười phút rồi thưởng thức. [Nhân vật trên hình] Xem kỹ thành phần ở giỏ hàng nhé. [Giọng đọc phía sau camera, không phải nhân vật trên hình] Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
 
 ## Kịch bản 5 cảnh ×8 giây
 
@@ -51,9 +51,9 @@ Sáng soi gương thấy thêm một nốt mụn, tối qua lại ăn cay. Thế
 ### Cảnh 5 — Kết: xem sản phẩm và khuyến cáo (ảnh 5)
 1. **Thời lượng:** [00:32–00:40; 8 giây].
 2. **Trạng thái đầu cảnh:** [Cốc trà đã được hãm đủ thời gian; hộp thật 90g đứng cạnh cốc, cùng nhân vật nhìn thẳng camera.]
-3. **Hành động nối tiếp:** [Nhân vật đặt cốc xuống, nhẹ nhàng hướng tay về hộp khi mời xem thông tin, rồi đọc rõ nguyên văn câu khuyến cáo; duy trì chuyển động nhẹ đến giây cuối.]
-4. **Lời thoại:** Xem kỹ thành phần ở giỏ hàng nhé. Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
-5. **Vị trí đạo cụ và nhân vật:** [Một nhân vật trong cùng không gian, cốc trà bên phải, hộp thật bên trái; không tạo nút giỏ hàng giả, không chèn chữ hoặc hình bệnh lý.]
+3. **Hành động nối tiếp:** [Nhân vật đặt cốc xuống, hướng tay về hộp và trực tiếp nói câu mời xem giỏ hàng. Ngay sau đó, nhân vật ngừng nói, khép miệng và chỉ tiếp tục cử động tự nhiên, nhìn sản phẩm hoặc mỉm cười. Câu khuyến cáo vang lên bằng giọng người đứng phía sau camera/voice-over riêng; nhân vật trên hình KHÔNG mấp máy môi theo câu khuyến cáo. Người đọc hậu trường không xuất hiện trong khung hình. Không ngắt âm ở điểm chuyển giọng, không chèn chữ mới.]
+4. **Lời thoại:** [Nhân vật trên hình] Xem kỹ thành phần ở giỏ hàng nhé. [Giọng đọc phía sau camera, không phải nhân vật trên hình] Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+5. **Vị trí đạo cụ và nhân vật:** [Chỉ một nhân vật HIỆN HÌNH trong cùng không gian, cốc trà bên phải, hộp thật bên trái. Giọng đọc khuyến cáo phát từ ngoài khung hình; KHÔNG thêm người thứ hai hoặc tay lạ, KHÔNG tạo nút giỏ hàng giả, phụ đề, trích dẫn dạng chữ hay hình bệnh lý.]
 
 ## Kiểm tra và bàn giao nội bộ — không đưa vào thoại
 
