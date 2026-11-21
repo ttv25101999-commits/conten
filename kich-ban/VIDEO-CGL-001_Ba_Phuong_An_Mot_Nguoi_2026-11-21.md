@@ -1,212 +1,225 @@
-# VIDEO-CGL-001 — BA PHƯƠNG ÁN QUẢNG CÁO MỘT NGƯỜI
+# VIDEO-CGL-001 — 3 KỊCH BẢN ĐIỀU CHỈNH: TẬP TRUNG THÔNG ĐIỆP CHĂM SÓC GAN
 
-**Ngày hiệu đính:** 21/11/2026 · **Phiếu:** [#14](https://github.com/ttv25101999-commits/conten/issues/14) · **Vai trò:** AI Kịch bản.  
-**Trạng thái:** **NHÁP / CHỜ ĐỐI CHIẾU**; 3 phương án **A/B/C cùng mã VIDEO-CGL-001**, chưa lựa chọn bản cuối, chưa có ảnh 5 cảnh hoặc video. Thay thế phương án hai mẹ con trước đây theo yêu cầu mới nhất.
-**Sản phẩm:** Trà Cà Gai Leo Mộc Tâm, hộp 90g = 30 túi lọc × 3g. **Thành phần theo nhãn/TCCS:** cà gai leo 33%, an xoa 33%, xạ đen 33%, cỏ ngọt 1%. **Cách hãm đúng:** 200–250 mL nước 95–100°C, 7–10 phút.
-**Nguồn sản phẩm:** [Brief Trà Cà Gai Leo](../brief/san-pham/Tra_Ca_Gai_Leo.md), blob `00c7a5e10a1886057535fcc3965fc5a8e2105bac`. **Nguồn tham khảo cách kể:** [Bàn giao AI Nghiên cứu 56 tệp](../tu-lieu/Tra_Ca_Gai_Leo/03_Chuyen_Giao_AI_Bien_Kich/Bo_56_Tep_2026-11-21.md) và 20 mẫu phân tích, các tệp gốc CG-01, CG-03, CG-09, CG-10, CG-13, CG-17. Các công dụng trong lời đối thủ **không phải dữ kiện công dụng Mộc Tâm**.
+**Ngày sửa:** 21/11/2026 · **Phiếu:** [#14](https://github.com/ttv25101999-commits/conten/issues/14) · **Vai trò:** AI Kịch bản.
+**Trạng thái:** NHÁP / CHỜ ĐỐI CHIẾU; giữ mã VIDEO-CGL-001, ba phương án A/B/C, chưa chọn bản cuối.
+**Sản phẩm:** Trà Cà Gai Leo Mộc Tâm, 30 túi lọc ×3g = 90g/hộp, cà gai leo 33%, an xoa 33%, xạ đen 33%, cỏ ngọt 1%, hãm 200–250mL nước 95–100°C trong 7–10 phút.
+**Nguồn đối chiếu:** [Brief sản phẩm](../brief/san-pham/Tra_Ca_Gai_Leo.md) (blob `00c7a5e10a1886057535fcc3965fc5a8e2105bac`), [bàn giao nghiên cứu 56 tệp](../tu-lieu/Tra_Ca_Gai_Leo/03_Chuyen_Giao_AI_Bien_Kich/Bo_56_Tep_2026-11-21.md), mẫu lời CG-01, CG-09, CG-13, CG-17 trong [nguyên văn TXT](../tu-lieu/Tra_Ca_Gai_Leo/02_Nghien_Cuu_Doi_Thu/Bo_56_Tep_2026-11-21/Nguyen_Van/TXT/). Học nhịp mở, nỗi lo, thao tác hộp, CTA; không sao chép lời mẫu.
 
-## Khóa công dụng / lưu ý trước đăng
-- **Người dùng yêu cầu trọng tâm:** hỗ trợ/cải thiện sức khỏe gan; người dùng khẳng định tin tưởng vào công dụng. **[CẦN XÁC MINH]** Hồ sơ bản tự công bố, TCCS và nhãn được AI Nghiên cứu đối chiếu **chưa ghi công dụng “hỗ trợ cải thiện chức năng gan” của thành phẩm**. Không chuyển lời quảng cáo đối thủ (“giải độc, hạ men gan, điều trị viêm gan, gan nhiễm mỡ”) thành lời khẳng định đã chứng minh.
-- **Giải pháp kịch bản nháp:** nói trực tiếp đến người quan tâm **chăm sóc sức khỏe gan** và mô tả đúng thành phần, quy cách, cách dùng; **không nói sản phẩm trực tiếp cải thiện chỉ số/sức khỏe gan**. Nếu người dùng cung cấp căn cứ công bố/quảng cáo được phép dùng cho đúng thành phẩm, AI Nghiên cứu đối chiếu trước khi thêm cụm “hỗ trợ cải thiện chức năng gan”.
-- **Cảnh báo cuối theo yêu cầu người dùng, đọc thành lời ở cả 3 bản:** “Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.” Đây là cảnh báo, **không tự hợp thức hóa claim**. [CẦN XÁC MINH] Phân loại sản phẩm và mẫu nội dung quảng cáo yêu cầu riêng cho đúng sản phẩm.
-- Không dùng giá/ưu đãi, lời hứa chữa bệnh, trang phục bác sĩ, hình ảnh bệnh lý, nhận xét khách hàng tự tạo, hoặc lời kể “đã dùng có hiệu quả”.
-- **Chuẩn kỹ thuật:** 9:16, 24fps, 40s mục tiêu, 5 ×8s, một ảnh/cảnh, **chỉ một người dẫn** từ đầu tới cuối, thoại master không ngắt cảnh, bắt đầu giây 0–0,5; **TEXT OVERLAY: NONE**, giữ chữ thật trên nhãn. Chưa đo bằng giọng thật để xác nhận vừa 40s. **AI Hình ảnh** chịu trách nhiệm tạo/kiểm ảnh theo [brief hình](../san-xuat/anh-video/VIDEO-CGL-001/BRIEF_HINH_ANH.md).
+## Chốt mới của người dùng
 
----
+- Một người dẫn xuyên suốt mỗi video, 40 giây mục tiêu, 5 cảnh ×8 giây, 1 ảnh đầu vào/cảnh, 9:16, 24fps, master thoại không ngắt; **TEXT OVERLAY: NONE**.
+- **Thông điệp:** nhấn mạnh mối quan tâm sức khỏe gan như trong lời mẫu; không chỉ giới thiệu quy cách.
+- **Câu cuối PHẢI GIỮ NGUYÊN:** “Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.”
+- **[CẦN XÁC MINH]** Cụm “được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan” dựa trên **lời người dùng chủ sở hữu sản phẩm** và định hướng quảng cáo mẫu, chưa phải công dụng đã được hồ sơ thành phẩm xác nhận. Trước khi đăng cần đối chiếu nhãn/căn cứ được phép công bố. Không thể dùng lời cam đoan thay chứng cứ.
+- **Không đưa** “giải độc gan, thải sạch độc tố, hạ men gan, giảm mỡ máu, chữa gan nhiễm mỡ, viêm gan, giải rượu bia” như hiệu quả đã chứng minh của trà Mộc Tâm khi chưa có tài liệu phù hợp; lời mẫu CG-09, CG-13, CG-17 có các câu này nhưng không có giá trị như căn cứ thành phẩm. Câu cảnh báo cuối không tự hợp thức hóa claim.
+- **[CẦN XÁC MINH]** Phân loại sản phẩm trên nhãn/hồ sơ để dùng chuẩn cụm “thực phẩm hỗ trợ”; câu kết trong các bản giữ nguyên theo yêu cầu người dùng nhưng cần xác minh trước khi phát hành.
+- **[CẦN XÁC MINH]** Ảnh hộp và túi lọc thương mại, chứng cứ công dụng, bản thu giọng đọc thực tế 40 giây và bản dựng. AI Hình ảnh phụ trách tạo ảnh, AI Kịch bản chỉ giao mục đích/hành động cảnh; chưa có ảnh thật.
 
-## PHƯƠNG ÁN A — ĐỪNG ĐỂ CHUYỆN CHĂM SÓC GAN BỊ BỎ QUÊN
+## Bảng công dụng trong lời mẫu (CHỈ ĐỂ SO SÁNH, KHÔNG ĐƯA VÀO QUẢNG CÁO NHƯ DỮ KIỆN)
 
-**Phong cách:** Chia sẻ trực tiếp, gần gũi, đánh vào ý thức chăm sóc sức khỏe.
-**Một người dẫn / hoàn cảnh:** Một người dẫn nữ hoặc nam trưởng thành đứng tại bàn trà ở nhà, nói thẳng camera.
-**Hook 1–3s:** “Điều lạ là mình nhớ đủ thứ việc mỗi ngày, nhưng chuyện chăm sóc lá gan thì nhiều người lại cứ để sau!”
-**Điểm chuyển:** từ quên chăm sóc bản thân sang đọc thành phần thật.
-
-### Thoại master — đọc liên tục 40 giây
-
-Điều lạ là mình nhớ đủ thứ việc mỗi ngày, nhưng chuyện chăm sóc lá gan thì nhiều người lại cứ để sau!
-
-Ai đang quan tâm sức khỏe gan, thử bắt đầu bằng việc xem kỹ thứ mình uống. Đây là Trà Cà Gai Leo Mộc Tâm.
-
-Công thức có cà gai leo, an xoa, xạ đen và cỏ ngọt. Hộp ghi rõ thành phần để mình xem và lựa chọn.
-
-Một hộp ba mươi túi lọc, mỗi túi ba gam. Hãm nước nóng theo nhãn, chờ bảy đến mười phút cho trà ngấm.
-
-Ai quan tâm thì mở giỏ hàng xem nhé. Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.
-
-### Chi tiết 5 cảnh gửi AI tạo prompt
-
-#### Cảnh 1 — Ảnh 1
-
-1. **Thời lượng:** [0–8s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Một người dẫn trưởng thành đứng cạnh bàn trà tại nhà, nhìn thẳng camera; hộp Mộc Tâm đúng nhãn ở trước mặt.]
-3. **Hành động nối tiếp:** [Dừng thao tác sắp xếp bàn, nhìn thẳng camera và mở bằng giọng nhấn mạnh, hơi bất ngờ; tay chỉ một nhịp vào chiếc cốc đang trống.]
-4. **Lời thoại:** Điều lạ là mình nhớ đủ thứ việc mỗi ngày, nhưng chuyện chăm sóc lá gan thì nhiều người lại cứ để sau!
-5. **Vị trí đạo cụ & nhân vật:** [Duy nhất một nhân vật trung tâm; hộp nằm trước người dẫn, cốc bên phải, không có người thứ hai.]
-
-#### Cảnh 2 — Ảnh 2
-
-1. **Thời lượng:** [8–16s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng một người dẫn và bàn trà, hộp đứng thẳng hướng nhãn trước vào camera.]
-3. **Hành động nối tiếp:** [Người dẫn lấy hộp lên và xoay rất nhẹ để nhận rõ tên/loại sản phẩm, sau đó đặt đúng vị trí ban đầu.]
-4. **Lời thoại:** Ai đang quan tâm sức khỏe gan, thử bắt đầu bằng việc xem kỹ thứ mình uống. Đây là Trà Cà Gai Leo Mộc Tâm.
-5. **Vị trí đạo cụ & nhân vật:** [Người dẫn giữa, hộp trên tay trước ngực; cốc bên phải giữ nguyên.]
-
-#### Cảnh 3 — Ảnh 3
-
-1. **Thời lượng:** [16–24s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng bàn trà, hộp được xoay đến mặt thành phần đã đối chiếu; một túi lọc được đặt cạnh.]
-3. **Hành động nối tiếp:** [Người dẫn chỉ từng nguyên liệu bằng ngón tay, không che chữ và không sáng tạo thêm các thành phần.]
-4. **Lời thoại:** Công thức có cà gai leo, an xoa, xạ đen và cỏ ngọt. Hộp ghi rõ thành phần để mình xem và lựa chọn.
-5. **Vị trí đạo cụ & nhân vật:** [Hộp giữa bàn sát camera; người dẫn phía sau, một túi lọc bên cạnh cốc.]
-
-#### Cảnh 4 — Ảnh 4
-
-1. **Thời lượng:** [24–32s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng bàn, cốc chịu nhiệt và một túi lọc đúng phiên bản; hộp vẫn nằm trong khung.]
-3. **Hành động nối tiếp:** [Người dẫn cho túi lọc vào cốc và rót nước nóng theo nhãn 200–250 mL ở 95–100°C; bước hãm 7–10 phút thể hiện bằng cắt thời gian phù hợp.]
-4. **Lời thoại:** Một hộp ba mươi túi lọc, mỗi túi ba gam. Hãm nước nóng theo nhãn, chờ bảy đến mười phút cho trà ngấm.
-5. **Vị trí đạo cụ & nhân vật:** [Cốc ở tâm, hộp bên trái, bình nước nóng bên phải, một người dẫn.]
-
-#### Cảnh 5 — Ảnh 5
-
-1. **Thời lượng:** [32–40s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng nhân vật sau thời gian hãm, tách trà và hộp thật ở bàn, ánh sáng tự nhiên không đổi.]
-3. **Hành động nối tiếp:** [Người dẫn đưa hộp gần camera vừa đủ đọc, nói CTA rồi đọc câu khuyến cáo nguyên vẹn, nhịp rõ ràng.]
-4. **Lời thoại:** Ai quan tâm thì mở giỏ hàng xem nhé. Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.
-5. **Vị trí đạo cụ & nhân vật:** [Nhân vật duy nhất phía sau bàn; hộp ở tâm và cốc trà đã hãm bên phải, không overlay.]
+| Cụm lời trong tư liệu mẫu | Nguồn | Trạng thái đối với thành phẩm Mộc Tâm |
+|---|---|---|
+| hỗ trợ chăm sóc sức khỏe gan, hỗ trợ chức năng gan | CG-01, CG-13 | [CẦN XÁC MINH] claim của thành phẩm; hiện chỉ dùng diễn đạt có quy chiếu đến lời giới thiệu của chủ thương hiệu |
+| thanh lọc cơ thể, mát gan | CG-01, CG-09, CG-13 | [CẦN XÁC MINH] hiệu quả cụ thể |
+| hạ men gan, giảm mỡ máu, giải độc, giải rượu | CG-09, CG-17 | [CHƯA CÓ CĂN CỨ CHO THÀNH PHẨM]; không sử dụng làm claim trực tiếp |
+| chữa bệnh gan, viêm gan, gan nhiễm mỡ | CG-17 | không dùng làm claim thực phẩm khi chưa có bằng chứng đáng tin cậy và phân loại phù hợp |
 
 
 ---
 
-## PHƯƠNG ÁN B — BÁN HÀNG NGƯỢC – ĐỪNG TIN LỜI HỨA THẦN KỲ
+## PHƯƠNG ÁN A — ĂN UỐNG THẤT THƯỜNG – NHỚ CHĂM SÓC GAN
 
-**Phong cách:** Bán hàng ngược, phản biện lời hứa không có chứng cứ.
-**Một người dẫn / hoàn cảnh:** Một người MC đứng trong studio livestream nhỏ, sản phẩm đặt trên bàn.
-**Hook 1–3s:** “Tôi nói thật nhé: đừng tin ai bảo uống một loại trà là giải quyết được mọi vấn đề về gan!”
-**Điểm chuyển:** phản biện lời hứa thần kỳ, chuyển sang bằng chứng trên nhãn.
+**Phong cách:** Nỗi lo bận rộn, chăm sóc gan, một thói quen có thể chủ động.
+**Một người dẫn và bối cảnh:** Một người dẫn đứng cạnh bàn trà trong phòng khách, giọng thân thiện với người trưởng thành.
+**Hook mở:** “Các bác ơi, ăn uống thất thường, đồ dầu mỡ liên tục, có khi nào các bác nghĩ đến chuyện chăm sóc lá gan mỗi ngày chưa?”
+**CTA:** Các bác muốn xem kỹ thì mở giỏ hàng nhé.
 
-### Thoại master — đọc liên tục 40 giây
+### Lời thoại master — nối liên tục
 
-Tôi nói thật nhé: đừng tin ai bảo uống một loại trà là giải quyết được mọi vấn đề về gan!
+Các bác ơi, ăn uống thất thường, đồ dầu mỡ liên tục, có khi nào các bác nghĩ đến chuyện chăm sóc lá gan mỗi ngày chưa?
 
-Quan tâm sức khỏe gan là chuyện lâu dài. Còn nếu tìm một loại trà thảo mộc, đây là Trà Cà Gai Leo Mộc Tâm.
+Muốn quan tâm sức khỏe gan, ngoài ăn uống điều độ, mình còn có thể xây một thói quen uống trà thảo mộc đơn giản.
 
-Cà gai leo, an xoa, xạ đen, cỏ ngọt: bốn thành phần có tỷ lệ rõ trên nhãn. Xem thật kỹ rồi hãy chọn.
+Đây là Trà Cà Gai Leo Mộc Tâm. Thương hiệu giới thiệu dòng trà theo hướng hỗ trợ chăm sóc sức khỏe gan, với cà gai leo, an xoa, xạ đen và cỏ ngọt.
 
-Hộp ba mươi túi lọc, tiện lấy từng túi. Dùng nước nóng theo hướng dẫn, đợi bảy đến mười phút để trà ngấm.
+Một hộp ba mươi túi lọc, mỗi túi ba gam. Lấy một túi hãm nước nóng theo nhãn, chờ bảy đến mười phút.
 
-Muốn biết rõ hơn, mở giỏ hàng xem nhé. Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+Các bác muốn xem kỹ thì mở giỏ hàng nhé. Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
 
-### Chi tiết 5 cảnh gửi AI tạo prompt
+### Phân cảnh 5 ×8s, một ảnh/cảnh
 
-#### Cảnh 1 — Ảnh 1
+#### Cảnh 1 — ảnh 1
 
-1. **Thời lượng:** [0–8s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Một MC trưởng thành trong studio review mộc mạc, hộp trà thật trên bàn, cốc trống bên cạnh.]
-3. **Hành động nối tiếp:** [MC bất ngờ đặt điện thoại xuống, nhìn thẳng camera, đưa tay ra dấu khoan để tạo hook và khẳng định không hứa tác dụng điều trị.]
-4. **Lời thoại:** Tôi nói thật nhé: đừng tin ai bảo uống một loại trà là giải quyết được mọi vấn đề về gan!
-5. **Vị trí đạo cụ & nhân vật:** [Một MC ở giữa, không có khách thứ hai, điện thoại bên trái, hộp và cốc ở tâm.]
+1. **Thời lượng:** [0–8 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Một người trưởng thành ngồi cạnh bàn trà. Người dẫn đưa chiếc đĩa ăn mẫu sang bên, nhìn camera với ánh mắt nghiêm túc. Hộp trà thật trong khung.]
+3. **Hành động nối tiếp:** [Người dẫn nhìn thẳng máy ngay giây đầu, đặt tay cạnh cốc, nói hook rành mạch. Không mô tả bệnh lý hoặc gan tổn thương.]
+4. **Lời thoại:** Các bác ơi, ăn uống thất thường, đồ dầu mỡ liên tục, có khi nào các bác nghĩ đến chuyện chăm sóc lá gan mỗi ngày chưa?
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
-#### Cảnh 2 — Ảnh 2
+#### Cảnh 2 — ảnh 2
 
-1. **Thời lượng:** [8–16s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng MC trong studio, hộp đúng nhãn đặt trên bàn, ánh sáng không đổi.]
-3. **Hành động nối tiếp:** [MC lật điện thoại úp xuống, đưa hộp lên và đọc tên, tạo nhịp chuyển từ câu phủ định sang thông tin thật.]
-4. **Lời thoại:** Quan tâm sức khỏe gan là chuyện lâu dài. Còn nếu tìm một loại trà thảo mộc, đây là Trà Cà Gai Leo Mộc Tâm.
-5. **Vị trí đạo cụ & nhân vật:** [MC trung tâm, hộp trên tay, điện thoại bên trái, cốc bên phải.]
+1. **Thời lượng:** [8–16 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Cùng một người dẫn, cùng bàn trà. Bỏ bát ăn sang bên, hộp sản phẩm ở tâm bàn.]
+3. **Hành động nối tiếp:** [Người dẫn đưa hộp lại gần camera, chuyển câu chuyện từ thói quen sang lựa chọn trà thảo mộc.]
+4. **Lời thoại:** Muốn quan tâm sức khỏe gan, ngoài ăn uống điều độ, mình còn có thể xây một thói quen uống trà thảo mộc đơn giản.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
-#### Cảnh 3 — Ảnh 3
+#### Cảnh 3 — ảnh 3
 
-1. **Thời lượng:** [16–24s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Một MC duy nhất, mặt thành phần hộp thật nằm gần camera, túi lọc đặt trước hộp.]
-3. **Hành động nối tiếp:** [MC xoay hộp mặt sau, chỉ lần lượt tên và tỷ lệ thực trên nhãn, không đưa hình bác sĩ/chứng nhận giả.]
-4. **Lời thoại:** Cà gai leo, an xoa, xạ đen, cỏ ngọt: bốn thành phần có tỷ lệ rõ trên nhãn. Xem thật kỹ rồi hãy chọn.
-5. **Vị trí đạo cụ & nhân vật:** [Hộp ở tiền cảnh, MC phía sau, túi lọc bên phải nhãn.]
+1. **Thời lượng:** [16–24 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Hộp 90g đúng mẫu và mặt bảng thành phần nhìn thấy rõ; một gói lọc đúng nhãn cạnh cốc.]
+3. **Hành động nối tiếp:** [Người dẫn chỉ vào bảng thành phần, không làm hiệu ứng minh họa giải độc hoặc lá gan hồi phục.]
+4. **Lời thoại:** Đây là Trà Cà Gai Leo Mộc Tâm. Thương hiệu giới thiệu dòng trà theo hướng hỗ trợ chăm sóc sức khỏe gan, với cà gai leo, an xoa, xạ đen và cỏ ngọt.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
-#### Cảnh 4 — Ảnh 4
+#### Cảnh 4 — ảnh 4
 
-1. **Thời lượng:** [24–32s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng studio, cốc chịu nhiệt, gói thật và bình nước nóng có mặt; hộp ở hậu cảnh.]
-3. **Hành động nối tiếp:** [MC lấy túi lọc, hãm theo hướng dẫn nhãn; dùng chuyển thời gian thực có chủ đích nếu xuất hiện cốc trà hoàn thành.]
-4. **Lời thoại:** Hộp ba mươi túi lọc, tiện lấy từng túi. Dùng nước nóng theo hướng dẫn, đợi bảy đến mười phút để trà ngấm.
-5. **Vị trí đạo cụ & nhân vật:** [MC duy nhất phía sau cốc, hộp ở bên trái, bình nước bên phải.]
+1. **Thời lượng:** [24–32 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Người dẫn cạnh cốc chịu nhiệt, nước nóng, hộp vẫn nằm trong khung.]
+3. **Hành động nối tiếp:** [Đặt túi lọc vào cốc và thêm nước đúng nhãn 200–250 mL, 95–100°C; cắt thời gian cho đủ 7–10 phút, không nói uống tức thì.]
+4. **Lời thoại:** Một hộp ba mươi túi lọc, mỗi túi ba gam. Lấy một túi hãm nước nóng theo nhãn, chờ bảy đến mười phút.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
-#### Cảnh 5 — Ảnh 5
+#### Cảnh 5 — ảnh 5
 
-1. **Thời lượng:** [32–40s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng MC, hộp Mộc Tâm và tách trà đã hãm trên bàn, không xuất hiện người khác.]
-3. **Hành động nối tiếp:** [MC đặt túi lọc sang bên, nhìn thẳng camera mời xem và đọc rõ cảnh báo cuối, không thêm cam kết sức khỏe.]
-4. **Lời thoại:** Muốn biết rõ hơn, mở giỏ hàng xem nhé. Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.
-5. **Vị trí đạo cụ & nhân vật:** [MC đứng giữa; hộp phía trước bên trái, cốc bên phải.]
+1. **Thời lượng:** [32–40 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Cùng một người dẫn, hộp thật và tách trà đã hãm trên bàn, camera cận rồi mở rộng nhẹ.]
+3. **Hành động nối tiếp:** [Giữ một người, nhìn camera, CTA ngắn rồi đọc khuyến cáo cuối không cắt chữ.]
+4. **Lời thoại:** Các bác muốn xem kỹ thì mở giỏ hàng nhé. Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 
 ---
 
-## PHƯƠNG ÁN C — AI BẢO TRÀ THẢO MỘC PHẢI ĐUN CẢ NỒI?
+## PHƯƠNG ÁN B — ĐỪNG MUA VÌ LỜI HỨA GIẢI ĐỘC THẦN KỲ
 
-**Phong cách:** Demo sinh động, hài nhẹ, một người tự giới thiệu.
-**Một người dẫn / hoàn cảnh:** Một người dẫn ở gian bếp gia đình sáng, có nồi nhỏ để tạo tình huống.
-**Hook 1–3s:** “Ai nói pha trà thảo mộc là phải đứng canh nồi? Chiếc nồi đằng sau tôi sắp được nghỉ rồi đây!”
-**Điểm chuyển:** chiếc nồi trở thành đạo cụ hài rồi được thay bằng túi lọc.
+**Phong cách:** Bán hàng ngược, dùng sự trung thực để phân biệt lời đối thủ với công thức thật.
+**Một người dẫn và bối cảnh:** Một người bán hàng trước bàn livestream nhỏ, không mặc blouse hay áo bác sĩ.
+**Hook mở:** “Một ly trà mà thải sạch độc tố, hạ men gan ngay? Các bác nghe thế đừng vội tin, tôi không bán bằng lời hứa thần kỳ!”
+**CTA:** Muốn tìm hiểu, các bác xem giỏ hàng nhé.
 
-### Thoại master — đọc liên tục 40 giây
+### Lời thoại master — nối liên tục
 
-Ai nói pha trà thảo mộc là phải đứng canh nồi? Chiếc nồi đằng sau tôi sắp được nghỉ rồi đây!
+Một ly trà mà thải sạch độc tố, hạ men gan ngay? Các bác nghe thế đừng vội tin, tôi không bán bằng lời hứa thần kỳ!
 
-Vì Trà Cà Gai Leo Mộc Tâm làm dạng túi lọc. Một hộp có ba mươi túi, mỗi túi ba gam, chia sẵn.
+Chăm sóc sức khỏe gan là chuyện lâu dài. Các bác hãy xem thành phần, cách dùng của sản phẩm trước khi chọn cho mình.
 
-Thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt. Ai quan tâm việc chăm sóc gan thì nhớ xem kỹ nhãn.
+Trà Cà Gai Leo Mộc Tâm được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan. Nhãn ghi cà gai leo, an xoa, xạ đen và cỏ ngọt.
 
-Thả một túi vào ly, thêm nước nóng theo hướng dẫn, hãm bảy đến mười phút. Thế là không cần đứng canh nồi nữa!
+Hộp ba mươi túi lọc, ba gam một túi. Hãm trong nước nóng theo hướng dẫn, đủ bảy đến mười phút mới dùng.
 
-Thấy cách dùng gọn thì xem giỏ hàng nhé. Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+Muốn tìm hiểu, các bác xem giỏ hàng nhé. Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
 
-### Chi tiết 5 cảnh gửi AI tạo prompt
+### Phân cảnh 5 ×8s, một ảnh/cảnh
 
-#### Cảnh 1 — Ảnh 1
+#### Cảnh 1 — ảnh 1
 
-1. **Thời lượng:** [0–8s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Một người dẫn đứng ở bếp sáng, chiếc nồi nhỏ để trên bếp phía sau; hộp trà Mộc Tâm thật ở trước mặt trên bàn.]
-3. **Hành động nối tiếp:** [Người dẫn nhìn về chiếc nồi với vẻ hóm hỉnh, lắc nhẹ đầu rồi chỉ hộp trà, chỉ một người suốt video.]
-4. **Lời thoại:** Ai nói pha trà thảo mộc là phải đứng canh nồi? Chiếc nồi đằng sau tôi sắp được nghỉ rồi đây!
-5. **Vị trí đạo cụ & nhân vật:** [Nhân vật trung tâm, nồi phía sau lệch trái, hộp ở giữa tiền cảnh.]
+1. **Thời lượng:** [0–8 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Một người dẫn ở studio livestream nhỏ, đưa tay ra dấu khoan, bên cạnh là hộp trà thật và chiếc điện thoại úp màn hình.]
+3. **Hành động nối tiếp:** [Hook phản biện rõ, không hiện chữ quảng cáo sai hoặc hình ảnh bệnh lý.]
+4. **Lời thoại:** Một ly trà mà thải sạch độc tố, hạ men gan ngay? Các bác nghe thế đừng vội tin, tôi không bán bằng lời hứa thần kỳ!
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
-#### Cảnh 2 — Ảnh 2
+#### Cảnh 2 — ảnh 2
 
-1. **Thời lượng:** [8–16s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng người dẫn ở bếp, hộp trà thật và một túi lọc đúng mẫu trước mặt.]
-3. **Hành động nối tiếp:** [Người dẫn nâng hộp, nhẹ nhàng mở và lấy một túi để minh họa quy cách; nét mặt vui nhưng động tác thật.]
-4. **Lời thoại:** Vì Trà Cà Gai Leo Mộc Tâm làm dạng túi lọc. Một hộp có ba mươi túi, mỗi túi ba gam, chia sẵn.
-5. **Vị trí đạo cụ & nhân vật:** [Hộp giữa bàn, túi lọc trong tay người dẫn, chiếc nồi vẫn ở hậu cảnh.]
+1. **Thời lượng:** [8–16 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Cùng một MC, cùng bàn. Hộp sản phẩm được cầm cao ngang ngực.]
+3. **Hành động nối tiếp:** [Chuyển giọng từ ngăn cản sang thân thiện, hướng máy tới mặt trước hộp thật.]
+4. **Lời thoại:** Chăm sóc sức khỏe gan là chuyện lâu dài. Các bác hãy xem thành phần, cách dùng của sản phẩm trước khi chọn cho mình.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
-#### Cảnh 3 — Ảnh 3
+#### Cảnh 3 — ảnh 3
 
-1. **Thời lượng:** [16–24s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng nhân vật ở bếp, hộp xoay sang mặt thành phần, cốc chịu nhiệt đặt bên cạnh.]
-3. **Hành động nối tiếp:** [Người dẫn chỉ các dòng thành phần và hướng mặt hộp về camera, không đọc các công dụng của đối thủ thành lợi ích của Mộc Tâm.]
-4. **Lời thoại:** Thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt. Ai quan tâm việc chăm sóc gan thì nhớ xem kỹ nhãn.
-5. **Vị trí đạo cụ & nhân vật:** [Hộp gần camera, người dẫn sau hộp, cốc bên phải.]
+1. **Thời lượng:** [16–24 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Một người dẫn, mặt thành phần hộp thật hướng camera, gói lọc thật bên cạnh.]
+3. **Hành động nối tiếp:** [Chỉ thành phần, đọc tên rõ. Không thêm dữ kiện được chứng minh về gan/men gan/độc tố.]
+4. **Lời thoại:** Trà Cà Gai Leo Mộc Tâm được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan. Nhãn ghi cà gai leo, an xoa, xạ đen và cỏ ngọt.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
-#### Cảnh 4 — Ảnh 4
+#### Cảnh 4 — ảnh 4
 
-1. **Thời lượng:** [24–32s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Cùng một người dẫn trong bếp, cốc chịu nhiệt, bình nước nóng và túi lọc đặt sẵn.]
-3. **Hành động nối tiếp:** [Người dẫn hãm nước đúng nhãn và đưa nồi sang một bên; dùng cắt thời gian để thể hiện sau 7–10 phút, không giả ủ tức thời.]
-4. **Lời thoại:** Thả một túi vào ly, thêm nước nóng theo hướng dẫn, hãm bảy đến mười phút. Thế là không cần đứng canh nồi nữa!
-5. **Vị trí đạo cụ & nhân vật:** [Cốc trung tâm, hộp gần cốc, nồi ở góc trái phía sau, bình nước bên phải.]
+1. **Thời lượng:** [24–32 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Cùng studio, bình nước nóng, cốc chịu nhiệt, một túi lọc.]
+3. **Hành động nối tiếp:** [Đặt túi vào cốc theo nhãn 200–250mL, 95–100°C; điểm cắt thể hiện thời gian hãm.]
+4. **Lời thoại:** Hộp ba mươi túi lọc, ba gam một túi. Hãm trong nước nóng theo hướng dẫn, đủ bảy đến mười phút mới dùng.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
-#### Cảnh 5 — Ảnh 5
+#### Cảnh 5 — ảnh 5
 
-1. **Thời lượng:** [32–40s, 8 giây].
-2. **Trạng thái đầu cảnh:** [Người dẫn duy nhất ở cùng bếp sau 7–10 phút, cốc trà ngấm màu thực và hộp đúng nhãn trên bàn.]
-3. **Hành động nối tiếp:** [Người dẫn cười tự nhiên, nâng hộp bên cạnh cốc, nói CTA và đọc khuyến cáo chậm rõ, không kết thúc đột ngột.]
-4. **Lời thoại:** Thấy cách dùng gọn thì xem giỏ hàng nhé. Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.
-5. **Vị trí đạo cụ & nhân vật:** [Hộp ở tiền cảnh, cốc bên phải, nồi đã dời sang bên trái; chỉ có một người dẫn.]
+1. **Thời lượng:** [32–40 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Người dẫn đứng trước sản phẩm thật và cốc trà sau khi hãm.]
+3. **Hành động nối tiếp:** [Nói CTA và câu kết rõ, không chèn overlay.]
+4. **Lời thoại:** Muốn tìm hiểu, các bác xem giỏ hàng nhé. Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 
-## Bàn giao nội bộ
+---
 
-- **Mã việc:** #14, giữ mã video VIDEO-CGL-001; người dùng chưa chốt phương án A/B/C nên không tạo ba video độc lập có trạng thái Đã chốt.
-- **Đầu ra:** ba phương án script/thoại 40s, yêu cầu hình mới chỉ một người, brief video cùng mã.
-- **Đã đối chiếu văn bản:** 3 phương án có 5 cảnh ×8s, một người, đủ 5 trường, thoại master khớp từng đoạn, CTA và khuyến cáo cuối. Giọng thực chưa đo.
-- **Điểm chờ:** nguồn chứng minh claim hỗ trợ chức năng gan trên **thành phẩm**, ảnh hộp/gói phiên bản bán, 5 ảnh đầu vào, giọng 40s và video dựng. **Khâu nhận:** Điều phối xác nhận chọn phương án; AI Nghiên cứu đối chiếu claims; AI Hình ảnh tạo ảnh sau khi giao; AI Caption dùng đúng brief khi bản được chọn.
+## PHƯƠNG ÁN C — CHĂM SÓC GAN KHÔNG PHẢI CHỜ CÓ VẤN ĐỀ
+
+**Phong cách:** Hook khách hàng tiêu dùng và demo tiện lợi, giọng sinh hoạt chân thật.
+**Một người dẫn và bối cảnh:** Một người dẫn trong gian bếp gia đình, không có khách hoặc người thân.
+**Hook mở:** “Nhiều bác chăm chút từng bữa ăn, nhưng lại quên hỏi mình đã quan tâm sức khỏe gan đủ chưa. Đừng để chuyện đó mãi sang ngày mai!”
+**CTA:** Các bác quan tâm thì mở giỏ hàng nhé.
+
+### Lời thoại master — nối liên tục
+
+Nhiều bác chăm chút từng bữa ăn, nhưng lại quên hỏi mình đã quan tâm sức khỏe gan đủ chưa. Đừng để chuyện đó mãi sang ngày mai!
+
+Muốn chăm sóc gan, mình vẫn cần ăn uống và sinh hoạt hợp lý. Với ai thích đồ uống thảo mộc, tôi giới thiệu thêm một lựa chọn.
+
+Đây là Trà Cà Gai Leo Mộc Tâm, được giới thiệu theo hướng hỗ trợ chăm sóc gan. Bốn thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt.
+
+Hộp ba mươi túi, mỗi túi ba gam. Chỉ cần hãm đúng hướng dẫn với nước nóng, chờ bảy đến mười phút cho trà ngấm.
+
+Các bác quan tâm thì mở giỏ hàng nhé. Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+
+### Phân cảnh 5 ×8s, một ảnh/cảnh
+
+#### Cảnh 1 — ảnh 1
+
+1. **Thời lượng:** [0–8 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Một người dẫn trong căn bếp sáng, bỏ chiếc túi đi làm xuống cạnh bàn, hộp trà Mộc Tâm đặt nổi bật.]
+3. **Hành động nối tiếp:** [Nói hook liên tục, không mô tả dùng trà chống lại tác hại rượu bia.]
+4. **Lời thoại:** Nhiều bác chăm chút từng bữa ăn, nhưng lại quên hỏi mình đã quan tâm sức khỏe gan đủ chưa. Đừng để chuyện đó mãi sang ngày mai!
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
+
+#### Cảnh 2 — ảnh 2
+
+1. **Thời lượng:** [8–16 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Cùng người dẫn, cùng căn bếp, một cốc trống và hộp trà.]
+3. **Hành động nối tiếp:** [Đưa hộp vào khung, chuyển nét từ bàn ăn sang sản phẩm.]
+4. **Lời thoại:** Muốn chăm sóc gan, mình vẫn cần ăn uống và sinh hoạt hợp lý. Với ai thích đồ uống thảo mộc, tôi giới thiệu thêm một lựa chọn.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
+
+#### Cảnh 3 — ảnh 3
+
+1. **Thời lượng:** [16–24 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Người dẫn xoay mặt thành phần của hộp thật và đặt một túi lọc trước ly.]
+3. **Hành động nối tiếp:** [Chỉ nhãn, không hiện người khác hoặc thêm thành phần không nguồn.]
+4. **Lời thoại:** Đây là Trà Cà Gai Leo Mộc Tâm, được giới thiệu theo hướng hỗ trợ chăm sóc gan. Bốn thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
+
+#### Cảnh 4 — ảnh 4
+
+1. **Thời lượng:** [24–32 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Cùng không gian, cốc chịu nhiệt có túi lọc đúng mẫu, bình nước nóng đặt bên cạnh.]
+3. **Hành động nối tiếp:** [Một túi cho vào cốc, thêm 200–250mL nước ở 95–100°C theo nhãn, chuyển thời gian tới khi hãm xong.]
+4. **Lời thoại:** Hộp ba mươi túi, mỗi túi ba gam. Chỉ cần hãm đúng hướng dẫn với nước nóng, chờ bảy đến mười phút cho trà ngấm.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
+
+#### Cảnh 5 — ảnh 5
+
+1. **Thời lượng:** [32–40 giây, 8 giây].
+2. **Trạng thái đầu cảnh:** [Một người dẫn nhìn camera, hộp và ly trà đã hoàn thành ở trước mặt.]
+3. **Hành động nối tiếp:** [Nói CTA rồi đọc khuyến cáo trọn câu, không dựng icon giỏ hoặc phụ đề.]
+4. **Lời thoại:** Các bác quan tâm thì mở giỏ hàng nhé. Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
+
+
+## Bàn giao và kiểm soát
+
+- **Đã chuẩn bị:** ba phương án kịch bản, mỗi bản có master thoại, 5 ×8s, một người dẫn, đủ 5 trường; câu kết chính xác theo người dùng.
+- **[CHƯA ĐO]** Âm thanh thực tế chưa thử, các mốc 8 giây chỉ là kế hoạch. Đếm chữ tham khảo lần lượt: A 138; B 133; C 141 từ tính theo khoảng trắng.
+- **Nguồn có thật:** brief nhãn/trang 9 trong GitHub; [CẦN XÁC MINH] ảnh bao bì thật và túi lọc phiên bản bán.
+- **Khâu nhận:** AI Điều phối soát; AI Nghiên cứu đối chiếu claim gan và phân loại; người dùng chọn A/B/C; AI Hình ảnh tạo ảnh sau khi được giao; AI Caption chỉ nhận brief cùng mã sau khi chốt. Không tuyên bố AI khác đã nhận hoặc ảnh/video đã tạo.
