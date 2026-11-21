@@ -43,6 +43,10 @@ Muốn thưởng trà thảo mộc nhưng không có nhiều thời gian chuẩn
 - Kết hợp bốn thành phần thảo mộc trong cùng sản phẩm.
 - Có thể hãm tại nhà hoặc văn phòng theo hướng dẫn trên nhãn.
 
+**Đối tượng và nhu cầu sử dụng ghi trên bao bì**
+- Bao bì giới thiệu sản phẩm dành cho người thường xuyên sử dụng đồ uống có cồn.
+- Bao bì nêu nhu cầu “thanh nhiệt cơ thể”, tình trạng “đầy hơi” và cụm “kích thích tiêu hóa”. Đây là **nội dung thể hiện trên bao bì**, chưa phải bằng chứng xác nhận hiệu quả sức khỏe đối với thành phẩm.
+
 **Hướng dẫn sử dụng**
 - Hãm **1 túi lọc** với **200–250ml nước nóng ở 95–100°C**.
 - Ủ khoảng **7–10 phút** cho trà ngấm rồi sử dụng.
@@ -55,6 +59,8 @@ Muốn thưởng trà thảo mộc nhưng không có nhiều thời gian chuẩn
 
 **Xem thông tin và chọn đúng phiên bản 30 túi lọc × 3g tại gian hàng.**
 
+**Sản phẩm không phải là thuốc, không có tác dụng chữa bệnh.**
+
 ## Đối chiếu nội bộ — không đưa vào nội dung đăng
 
 ### Đã kiểm
@@ -62,13 +68,13 @@ Muốn thưởng trà thảo mộc nhưng không có nhiều thời gian chuẩn
 - Hồ sơ tự công bố trang 2: tên Trà Cà Gai Leo, thành phần **33/33/33/1%**, có quy cách túi 3g và hộp 30 túi; hạn dùng 24 tháng.
 - TCCS trang 8 và nhãn mẫu trang 9: hãm **200–250ml ở 95–100°C, 7–10 phút**; cảnh báo và bảo quản.
 - Brief chính thức GitHub `brief/san-pham/Tra_Ca_Gai_Leo.md` ghi hộp 90g, 30×3g, hướng dẫn 7–10 phút, đối chiếu nguồn.
-- Ba tên khác nhau, không nhét từ khóa điều trị; mô tả không chứa quảng cáo kết quả chữa bệnh/gan/thải độc/giảm men gan.
+- Ba tên khác nhau, không nhét từ khóa điều trị; mô tả phân biệt lời trên bao bì và hiệu quả thành phẩm; dòng lưu ý cuối theo đúng yêu cầu người dùng.
 
 ### [CẦN XÁC MINH]
 - **Mâu thuẫn giữa ảnh dựng và hồ sơ:** cạnh hộp ảnh người dùng vừa gửi ghi **5 phút**, trong khi TCCS trang 8 và nhãn mẫu trang 9 ghi **7–10 phút**. Đề xuất dùng **7–10 phút** theo nhãn mẫu/TCCS; AI Nghiên cứu đối chiếu bao bì thực tế và yêu cầu AI Hình ảnh/thiết kế sửa chữ nếu ảnh dựng được chọn để bán.
-- Ảnh dựng ghi các ngụ ý về thanh nhiệt, đầy hơi và tiêu hóa, đồng thời có biểu trưng “FDA”/ISO và chữ “100% thiên nhiên”. Những nội dung này **chưa có căn cứ quảng cáo cho chính thành phẩm** trong nguồn được kiểm; không đưa vào tên/mô tả.
+- Bao bì có nội dung về người sử dụng đồ uống có cồn, “thanh nhiệt cơ thể”, “đầy hơi” và “kích thích tiêu hóa”; trong mô tả **chỉ dẫn lại có ghi nguồn là bao bì**, không chuyển thành khẳng định hiệu quả đã được chứng minh. Cụm “làm mát gan” do người dùng yêu cầu bổ sung **[CẦN XÁC MINH]**: chưa thấy trên nhãn mẫu hoặc hồ sơ tự công bố, chưa đưa thành công dụng của sản phẩm. Biểu trưng “FDA”/ISO và chữ “100% thiên nhiên” chưa có căn cứ chứng nhận riêng được đối chiếu.
 - Kiểm tra nhãn trên hộp thực tế của **SKU đang bán**, NSX/HSD theo từng lô, giá và ưu đãi trước khi xuất bản. Không đưa số tự công bố vào danh sách tiêu đề như dấu chứng thực hiệu quả; tự công bố không đồng nghĩa được cơ quan có thẩm quyền chứng nhận công dụng.
 
-**Trạng thái giao tiếp:** Nội dung mới soạn, **chưa có kiểm duyệt của sàn, chưa đăng, chưa có số liệu hiệu suất**.
+**Trạng thái giao tiếp:** Nội dung đã chỉnh ngày 21/11/2026 theo yêu cầu người dùng, **chưa có kiểm duyệt của sàn, chưa đăng, chưa có số liệu hiệu suất**.
 
 **Khâu nhận tiếp theo:** AI Điều phối kiểm nội dung và lựa chọn phương án tên; AI Nghiên cứu đối chiếu nhãn thời gian hãm; AI Hình ảnh sửa phần chữ 5 phút trên ảnh dựng nếu áp dụng; sau khi đối chiếu mới chốt nội dung đăng.
