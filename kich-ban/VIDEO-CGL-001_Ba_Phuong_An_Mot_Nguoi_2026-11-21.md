@@ -15,6 +15,15 @@
 - **[CẦN XÁC MINH]** Phân loại sản phẩm trên nhãn/hồ sơ để dùng chuẩn cụm “thực phẩm hỗ trợ”; câu kết trong các bản giữ nguyên theo yêu cầu người dùng nhưng cần xác minh trước khi phát hành.
 - **[CẦN XÁC MINH]** Ảnh hộp và túi lọc thương mại, chứng cứ công dụng, bản thu giọng đọc thực tế 40 giây và bản dựng. AI Hình ảnh phụ trách tạo ảnh, AI Kịch bản chỉ giao mục đích/hành động cảnh; chưa có ảnh thật.
 
+
+### Cập nhật cảnh 3 — công dụng ở cấp nguyên liệu (21/11/2026)
+
+- **Cà gai leo:** nghiên cứu dược liệu về những hoạt tính liên quan bảo vệ gan; mức bằng chứng không đồng nghĩa hộp trà Mộc Tâm chữa bệnh hay làm giảm men gan. Nguồn: https://pharmacy.tdtu.edu.vn/duoc-lieu/ca-gai-leo
+- **An xoa (Helicteres hirsuta):** hoạt tính chống oxy hóa và bảo vệ gan đã khảo sát ở chiết xuất/mô hình nghiên cứu, không phải thử nghiệm thành phẩm của Mộc Tâm. Nguồn: https://tapchiyhocvietnam.vn/index.php/vmj/article/view/6115
+- **Xạ đen:** dân gian sử dụng với mục đích *thanh nhiệt, làm mát*; đây là cách gọi/y học cổ truyền, không khẳng định đo được tác dụng giảm nhiệt độ cơ thể ở người uống trà. Nguồn tham khảo: https://nhathuoclongchau.com.vn/thanh-phan/xa-den
+- **Cỏ ngọt:** có chất tạo ngọt (steviol glycoside), dùng nhằm tạo vị ngọt dịu. Nguồn tham khảo: https://www.ipvietnam.gov.vn/documents/20182/1777289/41329.pdf/e7a7158e-f01c-4b26-b7f1-a279eabe74a2
+- [CẦN XÁC MINH] Các nghiên cứu là ở cấp nguyên liệu/chiết xuất, nhãn và bản tự công bố sản phẩm Mộc Tâm chưa thể hiện kết luận về hiệu quả hỗ trợ gan hoặc thanh nhiệt của **toàn thành phẩm**. Việc nói về “công dụng” phải giữ câu giới hạn bằng chứng như trên; câu kết “không phải thuốc” không tự làm công dụng trở nên có căn cứ.
+
 ## Bảng công dụng trong lời mẫu (CHỈ ĐỂ SO SÁNH, KHÔNG ĐƯA VÀO QUẢNG CÁO NHƯ DỮ KIỆN)
 
 | Cụm lời trong tư liệu mẫu | Nguồn | Trạng thái đối với thành phẩm Mộc Tâm |
@@ -40,7 +49,7 @@ Các bác ơi, ăn uống thất thường, đồ dầu mỡ liên tục, có kh
 
 Muốn quan tâm sức khỏe gan, ngoài ăn uống điều độ, mình còn có thể xây một thói quen uống trà thảo mộc đơn giản.
 
-Đây là Trà Cà Gai Leo Mộc Tâm, được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan. Thành phần có cà gai leo, an xoa, xạ đen, cỏ ngọt.
+Cà gai leo, an xoa được nghiên cứu về bảo vệ gan. Xạ đen được dân gian dùng để thanh nhiệt, làm mát cơ thể; cỏ ngọt giúp trà dịu vị.
 
 Một hộp ba mươi túi lọc, mỗi túi ba gam. Lấy một túi hãm nước nóng theo nhãn, chờ bảy đến mười phút.
 
@@ -69,7 +78,7 @@ Các bác muốn xem kỹ thì mở giỏ hàng nhé. Đây là thực phẩm h�
 1. **Thời lượng:** [16–24 giây, 8 giây].
 2. **Trạng thái đầu cảnh:** [Hộp 90g đúng mẫu và mặt bảng thành phần nhìn thấy rõ; một gói lọc đúng nhãn cạnh cốc.]
 3. **Hành động nối tiếp:** [Người dẫn chỉ vào bảng thành phần, không làm hiệu ứng minh họa giải độc hoặc lá gan hồi phục.]
-4. **Lời thoại:** Đây là Trà Cà Gai Leo Mộc Tâm, được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan. Thành phần có cà gai leo, an xoa, xạ đen, cỏ ngọt.
+4. **Lời thoại:** Cà gai leo, an xoa được nghiên cứu về bảo vệ gan. Xạ đen được dân gian dùng để thanh nhiệt, làm mát cơ thể; cỏ ngọt giúp trà dịu vị.
 5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 #### Cảnh 4 — ảnh 4
@@ -104,7 +113,7 @@ Một ly trà mà thải sạch độc tố, hạ men gan ngay? Các bác nghe t
 
 Chăm sóc sức khỏe gan là chuyện lâu dài. Các bác hãy xem thành phần, cách dùng của sản phẩm trước khi chọn cho mình.
 
-Trà Cà Gai Leo Mộc Tâm được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan. Nhãn ghi cà gai leo, an xoa, xạ đen và cỏ ngọt.
+Nói rõ từng vị nhé: cà gai leo, an xoa được nghiên cứu về bảo vệ gan; xạ đen dùng thanh nhiệt theo dân gian, cỏ ngọt cho vị ngọt nhẹ.
 
 Hộp ba mươi túi lọc, ba gam một túi. Hãm trong nước nóng theo hướng dẫn, đủ bảy đến mười phút mới dùng.
 
@@ -133,7 +142,7 @@ Muốn tìm hiểu, các bác xem giỏ hàng nhé. Đây là thực phẩm hỗ
 1. **Thời lượng:** [16–24 giây, 8 giây].
 2. **Trạng thái đầu cảnh:** [Một người dẫn, mặt thành phần hộp thật hướng camera, gói lọc thật bên cạnh.]
 3. **Hành động nối tiếp:** [Chỉ thành phần, đọc tên rõ. Không thêm dữ kiện được chứng minh về gan/men gan/độc tố.]
-4. **Lời thoại:** Trà Cà Gai Leo Mộc Tâm được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan. Nhãn ghi cà gai leo, an xoa, xạ đen và cỏ ngọt.
+4. **Lời thoại:** Nói rõ từng vị nhé: cà gai leo, an xoa được nghiên cứu về bảo vệ gan; xạ đen dùng thanh nhiệt theo dân gian, cỏ ngọt cho vị ngọt nhẹ.
 5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 #### Cảnh 4 — ảnh 4
@@ -168,7 +177,7 @@ Nhiều bác chăm chút từng bữa ăn, nhưng lại quên hỏi mình đã q
 
 Muốn chăm sóc gan, mình vẫn cần ăn uống và sinh hoạt hợp lý. Với ai thích đồ uống thảo mộc, tôi giới thiệu thêm một lựa chọn.
 
-Đây là Trà Cà Gai Leo Mộc Tâm, hướng đến người quan tâm chăm sóc gan. Thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt.
+Cà gai leo, an xoa gắn với nghiên cứu bảo vệ gan; xạ đen được dùng theo kinh nghiệm dân gian để thanh nhiệt, cỏ ngọt làm vị trà dịu hơn.
 
 Hộp ba mươi túi, mỗi túi ba gam. Chỉ cần hãm đúng hướng dẫn với nước nóng, chờ bảy đến mười phút cho trà ngấm.
 
@@ -197,7 +206,7 @@ Các bác quan tâm thì mở giỏ hàng nhé. Đây là thực phẩm hỗ tr�
 1. **Thời lượng:** [16–24 giây, 8 giây].
 2. **Trạng thái đầu cảnh:** [Người dẫn xoay mặt thành phần của hộp thật và đặt một túi lọc trước ly.]
 3. **Hành động nối tiếp:** [Chỉ nhãn, không hiện người khác hoặc thêm thành phần không nguồn.]
-4. **Lời thoại:** Đây là Trà Cà Gai Leo Mộc Tâm, hướng đến người quan tâm chăm sóc gan. Thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt.
+4. **Lời thoại:** Cà gai leo, an xoa gắn với nghiên cứu bảo vệ gan; xạ đen được dùng theo kinh nghiệm dân gian để thanh nhiệt, cỏ ngọt làm vị trà dịu hơn.
 5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 #### Cảnh 4 — ảnh 4
