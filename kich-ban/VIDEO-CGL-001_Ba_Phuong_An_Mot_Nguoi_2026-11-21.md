@@ -40,7 +40,7 @@ Các bác ơi, ăn uống thất thường, đồ dầu mỡ liên tục, có kh
 
 Muốn quan tâm sức khỏe gan, ngoài ăn uống điều độ, mình còn có thể xây một thói quen uống trà thảo mộc đơn giản.
 
-Đây là Trà Cà Gai Leo Mộc Tâm. Thương hiệu giới thiệu dòng trà theo hướng hỗ trợ chăm sóc sức khỏe gan, với cà gai leo, an xoa, xạ đen và cỏ ngọt.
+Đây là Trà Cà Gai Leo Mộc Tâm, được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan. Thành phần có cà gai leo, an xoa, xạ đen, cỏ ngọt.
 
 Một hộp ba mươi túi lọc, mỗi túi ba gam. Lấy một túi hãm nước nóng theo nhãn, chờ bảy đến mười phút.
 
@@ -69,7 +69,7 @@ Các bác muốn xem kỹ thì mở giỏ hàng nhé. Đây là thực phẩm h�
 1. **Thời lượng:** [16–24 giây, 8 giây].
 2. **Trạng thái đầu cảnh:** [Hộp 90g đúng mẫu và mặt bảng thành phần nhìn thấy rõ; một gói lọc đúng nhãn cạnh cốc.]
 3. **Hành động nối tiếp:** [Người dẫn chỉ vào bảng thành phần, không làm hiệu ứng minh họa giải độc hoặc lá gan hồi phục.]
-4. **Lời thoại:** Đây là Trà Cà Gai Leo Mộc Tâm. Thương hiệu giới thiệu dòng trà theo hướng hỗ trợ chăm sóc sức khỏe gan, với cà gai leo, an xoa, xạ đen và cỏ ngọt.
+4. **Lời thoại:** Đây là Trà Cà Gai Leo Mộc Tâm, được thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan. Thành phần có cà gai leo, an xoa, xạ đen, cỏ ngọt.
 5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 #### Cảnh 4 — ảnh 4
@@ -168,7 +168,7 @@ Nhiều bác chăm chút từng bữa ăn, nhưng lại quên hỏi mình đã q
 
 Muốn chăm sóc gan, mình vẫn cần ăn uống và sinh hoạt hợp lý. Với ai thích đồ uống thảo mộc, tôi giới thiệu thêm một lựa chọn.
 
-Đây là Trà Cà Gai Leo Mộc Tâm, được giới thiệu theo hướng hỗ trợ chăm sóc gan. Bốn thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt.
+Đây là Trà Cà Gai Leo Mộc Tâm, hướng đến người quan tâm chăm sóc gan. Thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt.
 
 Hộp ba mươi túi, mỗi túi ba gam. Chỉ cần hãm đúng hướng dẫn với nước nóng, chờ bảy đến mười phút cho trà ngấm.
 
@@ -197,7 +197,7 @@ Các bác quan tâm thì mở giỏ hàng nhé. Đây là thực phẩm hỗ tr�
 1. **Thời lượng:** [16–24 giây, 8 giây].
 2. **Trạng thái đầu cảnh:** [Người dẫn xoay mặt thành phần của hộp thật và đặt một túi lọc trước ly.]
 3. **Hành động nối tiếp:** [Chỉ nhãn, không hiện người khác hoặc thêm thành phần không nguồn.]
-4. **Lời thoại:** Đây là Trà Cà Gai Leo Mộc Tâm, được giới thiệu theo hướng hỗ trợ chăm sóc gan. Bốn thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt.
+4. **Lời thoại:** Đây là Trà Cà Gai Leo Mộc Tâm, hướng đến người quan tâm chăm sóc gan. Thành phần gồm cà gai leo, an xoa, xạ đen và cỏ ngọt.
 5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 #### Cảnh 4 — ảnh 4
