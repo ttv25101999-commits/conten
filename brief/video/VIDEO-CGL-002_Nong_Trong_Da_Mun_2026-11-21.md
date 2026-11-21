@@ -12,9 +12,9 @@
 - **Nhu cầu/đối tượng [GIẢ THUYẾT]:** Người có mụn và lo lắng “nóng trong”; muốn tìm hiểu thảo mộc và uống trà tiện lợi. Không suy diễn rằng trà có tác dụng với mụn hoặc gan.
 - **Điểm bán minh họa:** 4 thành phần, 30×3g, túi lọc chia sẵn và thao tác hãm 7–10 phút.
 - **CTA:** “Xem kỹ thành phần ở giỏ hàng nhé.” Chỉ áp dụng khi có giỏ đúng SKU.
-- **Câu cuối (nguyên văn theo yêu cầu):** “Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.” **[CẦN XÁC MINH]** cách phân loại “thực phẩm hỗ trợ”.
+- **Câu cuối (nguyên văn theo yêu cầu):** “Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.” **Giọng người phía sau camera đọc như lời trích dẫn/voice-over độc lập; nhân vật trên hình không đọc hoặc mấp máy môi theo câu này.** **[CẦN XÁC MINH]** cách phân loại “thực phẩm hỗ trợ”.
 - **Từ khóa cho AI Caption:** Trà Cà Gai Leo Mộc Tâm; trà cà gai leo; trà thảo mộc; túi lọc; cà gai leo an xoa xạ đen; cách pha trà. “Mát gan”, “mát bên trong” và “giảm mụn” là **chủ đề tâm lý khách hàng/chưa chứng minh ở cấp thành phẩm**, không phải keyword công dụng để khẳng định trong caption.
-- **Định dạng/diễn xuất:** 40 giây mục tiêu, 5 cảnh × 8 giây, 9:16, 24fps, một người, một giọng nói liền mạch, 1 ảnh tĩnh đầu vào mỗi cảnh, **TEXT OVERLAY: NONE**, không tạo logo/giỏ giả.
+- **Định dạng/diễn xuất:** 40 giây mục tiêu, 5 cảnh ×8 giây, 9:16, 24fps; một người duy nhất hiện trên hình, một ảnh tĩnh đầu vào mỗi cảnh. Giọng nhân vật nói toàn bộ các cảnh 1–4 và CTA đầu cảnh 5; **riêng câu khuyến cáo kết thúc là lời trích dẫn được một giọng hậu trường/voice-over đứng sau camera đọc**, không phải lời nhân vật, không thêm người thứ hai. Chuyển giọng không ngắt mạch âm thanh. **TEXT OVERLAY: NONE**, không tạo logo/giỏ giả.
 - **Trạng thái hình/âm:** 0/5 ảnh đầu vào đã tạo; chưa có bản thu giọng hoặc bản dựng, chưa kiểm được thời lượng thoại, nhãn gói trong video, CTA giỏ hàng.
 
 ## Giới hạn công dụng và bàn giao
