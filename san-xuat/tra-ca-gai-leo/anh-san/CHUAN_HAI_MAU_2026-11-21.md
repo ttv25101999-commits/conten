@@ -17,8 +17,8 @@
 1. **Học trọn poster, không chỉ lấy phông.** Hộp đứng nguyên góc nhìn/vị trí bên trái trên bệ gỗ, không lơ lửng; ly trà, ánh nắng, lá/quả và họa tiết hiệu ứng là phần thống nhất của bố cục.
 2. **Chữ như ảnh mẫu:** tựa đề đỏ/cam viền kem/vàng dày, có chiều sâu và bóng nhẹ; nhãn chủ đề trắng trên dải cọ cam; viên thông tin xanh kem, dải nhấn cam bóng, icon ngắn, chữ Việt đúng dấu, phân cấp đọc được trên màn hình nhỏ.
 3. **Hai bộ 9 ảnh khác nhau theo Mẫu 1/Mẫu 2, nhưng nhất quán bên trong bộ:** ảnh chính, Q&A, 4 thành phần, quy cách, 3 bước pha, thưởng trà, thông tin, bảo quản, thông điệp. Mỗi ảnh phải chỉnh đồng bộ tiêu đề/nhãn/thông tin, **không chỉ ghép hộp lên nền**.
-4. **03 combo chung**: 2, 3, 5 hộp **nhìn thấy đủ**, đặt trên bệ 3D, bố cục chữ tương thích mẫu; không tự ghi “mua 4 tặng 1” khi chưa xác nhận ưu đãi.
-5. **Chừa vùng logo** x khoảng 343–907, y khoảng 10–110 trên ảnh 1254×1254; không đặt chữ lên vùng đó; có thể chèn khung logo của người dùng sau.
+4. **03 combo chung**: 2, 3, 5 hộp **nhìn thấy đủ**, đặt trên bệ 3D, bố cục chữ tương thích mẫu. **Người dùng đã xác nhận trực tiếp ngày 21/11/2026:** combo 5 hộp ghi **MUA 4 TẶNG 1**; không suy ra giá hay chương trình áp dụng cho sản phẩm khác.
+5. **Không vẽ ô trống/hình chữ nhật ở mép trên** (yêu cầu sửa đã chốt ngày 21/11). Để vùng giữa phía trên thoáng tự nhiên cho người dùng ghép logo sau, không thêm nền kem/khung bo góc hoặc đặt tiêu đề lên vùng logo.
 6. Không tự vẽ lại hoặc sửa chữ trên hộp; đối chiếu bao bì và các đặc điểm kiểm chứng. Các ký hiệu **FDA/ISO và “100% thiên nhiên” nằm sẵn trên bao bì mẫu**: [CẦN XÁC MINH] căn cứ trước khi đăng; không bổ sung chúng như một chứng nhận của bản thiết kế.
 7. Dữ kiện kiểm chứng: Cà gai leo 33% – An xoa 33% – Xạ đen 33% – Cỏ ngọt 1%; cách dùng 200–250ml, 95–100°C, 7–10 phút; 90g/hộp; 24 tháng; tự công bố 68/MỘC TÂM/2025. Không khẳng định chữa bệnh/giảm men gan.
 
@@ -37,10 +37,18 @@ Không sử dụng ảnh nền, cách dàn chữ hoặc poster trong hai thư m�
 - `Bo_A_Theo_Mau1/`: 09 tệp JPG khác nhau + `XEM_TRUOC.jpg`.
 - `Bo_B_Theo_Mau2/`: 09 tệp JPG khác nhau + `XEM_TRUOC.jpg`.
 - `Combo_Chung/`: `combo-2-hop.jpg`, `combo-3-hop.jpg`, `combo-5-hop.jpg` + `XEM_TRUOC.jpg`.
-- `XEM_TRUOC_21_ANH.jpg`, `DANH_MUC_VA_KIEM_TRA.json`, `QA_VA_XOA_ANH_CU.json`.
+- `XEM_TRUOC_21_ANH.jpg`, `DANH_MUC_VA_KIEM_TRA.json`, `DANH_MUC_CAP_NHAT.json`, `MO_THU_MUC_ANH.html`, `QA_VA_XOA_ANH_CU.json`.
 
 **Đã kiểm trong phiên:** đúng 21 JPG, kích thước **1254×1254**, cả 18 ảnh hồ sơ bảo toàn nội dung vùng sản phẩm và bệ của mẫu chuẩn (chênh lệch ảnh JPEG nhỏ do nén), các phần typography và biểu trưng bổ sung ở cột phải. Đã mở xem ảnh tổng quan từng bộ và combo; combo 2/3/5 hộp trên các bệ tách rời. Hai thư mục cũ đã xóa khỏi vùng làm việc. Bản sao nội dung trong các tin nhắn cũ nếu còn hiển thị **không thể bị xóa từ cuộc trò chuyện này**.
 
 **Tình trạng GitHub:** chỉ tệp tài liệu Markdown này được lưu trên `main`. **21 JPG và 2 PNG mẫu chưa được tải lên GitHub vì công cụ ghi tài liệu hiện có không nhận nhị phân từ ổ đĩa.** Không ghi “đã bàn giao hình trên GitHub” cho đến khi có chứng cứ upload.
 
 **Khâu nhận:** AI Điều phối / người dùng lựa chọn và đối chiếu mẫu; **trạng thái cuối:** Chờ đối chiếu trước đăng và chờ bàn giao GitHub tệp nhị phân.
+
+## 5. Cập nhật trực tiếp theo yêu cầu 21/11/2026 03:10
+
+- **Ảnh combo 5 hộp** đã đổi headline từ `COMBO 5 HỘP` sang **`MUA 4 TẶNG 1`**, giữ số lượng **5 hộp = 150 túi lọc × 3g = 450g**, tại `Combo_Chung/combo-5-hop.jpg` trong thư mục hội thoại.
+- **Tất cả 21 JPG** được xuất lại **không còn ô nền hình chữ nhật ở phía trên**. Thay đổi không xóa chỗ đặt logo tự nhiên; tên ảnh, hai mẫu chuẩn và bố cục sản phẩm vẫn giữ nguyên.
+- **Đã kiểm** có 21 JPG vuông 1254×1254, ảnh combo cuối hiển thị đúng `MUA 4 TẶNG 1` và đủ 5 hộp; SHA256 tệp combo mới: `36a4fb24b8715f11c7cfa795d2560ddc8c34c82583a6255f89aaf6e4860cc790`.
+- **Trang danh mục cục bộ:** `MO_THU_MUC_ANH.html` chứa liên kết từng tệp của Bộ A, Bộ B và Combo dùng chung; **đường dẫn thư mục ChatGPT:** `/mnt/data/Tra_Ca_Gai_Leo_CHUAN_HAI_MAU/`. Không nhầm với folder đã upload lên GitHub.
+- **Chưa bàn giao JPG lên GitHub:** chỉ tài liệu và status được lưu lên `main`; toàn bộ tệp nhị phân còn ở thư mục hiện hành. Giữ trạng thái **Chờ bàn giao GitHub tệp JPG / Chờ kiểm duyệt trước đăng**. 
