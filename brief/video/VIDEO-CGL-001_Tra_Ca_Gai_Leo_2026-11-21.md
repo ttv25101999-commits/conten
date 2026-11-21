@@ -1,27 +1,36 @@
-# BRIEF VIDEO — VIDEO-CGL-001 — 3 PHƯƠNG ÁN CHỈ MỘT NGƯỜI
+# BRIEF VIDEO — VIDEO-CGL-001 — BA PHƯƠNG ÁN NHẤN SỨC KHỎE GAN
 
-**Ngày sửa:** 21/11/2026 · **Phiếu:** [#14](https://github.com/ttv25101999-commits/conten/issues/14) · **Vai trò:** AI Kịch bản  
-**Trạng thái:** **Nháp / Chờ đối chiếu** — có 3 phương án A/B/C, **chưa chốt bản chọn**, chưa có video thành phẩm, ảnh đầu vào hoặc phép đo giọng đọc thực tế.  
-**Sản phẩm:** Trà Cà Gai Leo Mộc Tâm, hộp 90g, 30 túi ×3g. **[CẦN XÁC MINH]** ảnh hộp/túi lọc thương mại cùng phiên bản.  
-**Nguồn sản phẩm:** [Brief Trà Cà Gai Leo](../san-pham/Tra_Ca_Gai_Leo.md), blob `00c7a5e10a1886057535fcc3965fc5a8e2105bac`; [bàn giao AI Nghiên cứu](../../tu-lieu/Tra_Ca_Gai_Leo/03_Chuyen_Giao_AI_Bien_Kich/Bo_56_Tep_2026-11-21.md), [nghiên cứu #13](https://github.com/ttv25101999-commits/conten/issues/13).
-**Kịch bản hiện hành:** [Ba phương án một người](../../kich-ban/VIDEO-CGL-001_Ba_Phuong_An_Mot_Nguoi_2026-11-21.md); phương án “mẹ và con” trước đó đã thay theo chỉ đạo mới.
-**Ảnh video:** [Brief ảnh một người](../../san-xuat/anh-video/VIDEO-CGL-001/BRIEF_HINH_ANH.md) — chưa tạo ảnh.
+**Ngày cập nhật:** 21/11/2026 · **Phiếu:** [#14](https://github.com/ttv25101999-commits/conten/issues/14) · **Khâu:** AI Kịch bản.  
+**Trạng thái:** **Nháp / Chờ đối chiếu** — ba phương án A/B/C cùng mã, chưa chọn bản cuối, chưa video/ảnh thật hoặc giọng đọc đã đo.  
+**Sản phẩm khóa:** Trà Cà Gai Leo Mộc Tâm — hộp 90g, 30 túi lọc ×3g; 33% cà gai leo, 33% an xoa, 33% xạ đen, 1% cỏ ngọt, hãm 200–250mL 95–100°C trong 7–10 phút.
+**Nguồn dữ kiện:** [Brief sản phẩm](../san-pham/Tra_Ca_Gai_Leo.md), blob `00c7a5e10a1886057535fcc3965fc5a8e2105bac`. [Bàn giao AI Nghiên cứu 56 tệp](../../tu-lieu/Tra_Ca_Gai_Leo/03_Chuyen_Giao_AI_Bien_Kich/Bo_56_Tep_2026-11-21.md); [nguồn lời mẫu đối thủ](../../tu-lieu/Tra_Ca_Gai_Leo/02_Nghien_Cuu_Doi_Thu/Bo_56_Tep_2026-11-21/Nguyen_Van/TXT/), đặc biệt CG-01, CG-09, CG-13, CG-17.  
+**Kịch bản 3 phương án đã cập nhật:** [VIDEO-CGL-001](../../kich-ban/VIDEO-CGL-001_Ba_Phuong_An_Mot_Nguoi_2026-11-21.md).
+**Yêu cầu ảnh:** [AI Hình ảnh theo mã](../../san-xuat/anh-video/VIDEO-CGL-001/BRIEF_HINH_ANH.md), chỉ một nhân vật.
 
-## Góc tiếp cận theo 3 phương án
+## Ba phương án
 
-| Phương án | Hook mở | Tình huống | Điểm chuyển |
-|---|---|---|---|
-| **A — Chăm sóc bản thân** | “Điều lạ là mình nhớ đủ thứ việc mỗi ngày...” | Một người dẫn tại bàn trà gia đình, nhắc việc quan tâm sức khỏe gan | Nhấn thông tin trên nhãn rồi minh họa túi lọc |
-| **B — Bán hàng ngược** | “Đừng tin ai bảo uống một loại trà là giải quyết được mọi vấn đề về gan!” | Một MC livestream phản biện lời hứa quá mức | Thay claim bằng bằng chứng 4 thành phần/quy cách |
-| **C — Demo hài nhẹ** | “Ai nói pha trà thảo mộc là phải đứng canh nồi?” | Một người tự giới thiệu với nồi làm đạo cụ hài | Từ nồi sang trà túi lọc pha theo nhãn |
+| Bản | Hook | Nhu cầu & nội dung | Minh họa | CTA |
+|---|---|---|---|---|
+| **A — Quan tâm gan** | “Các bác ơi, ăn uống thất thường, đồ dầu mỡ liên tục...” | Khuyến khích chủ động quan tâm sức khỏe gan; giới thiệu theo lời thương hiệu, đọc thành phần thật | Một người cạnh bàn trà; hộp, nhãn, gói và cốc | “Các bác muốn xem kỹ thì mở giỏ hàng nhé.” |
+| **B — Bán hàng ngược** | “Một ly trà mà thải sạch độc tố, hạ men gan ngay?” | Phản biện lời hứa quá mức, chuyển sang định hướng hỗ trợ chăm sóc gan do người bán cung cấp và dữ kiện thực | Một MC livestream, điện thoại, hộp/gói/cốc | “Muốn tìm hiểu, các bác xem giỏ hàng nhé.” |
+| **C — Thói quen** | “Nhiều bác chăm chút từng bữa ăn...” | Chăm sóc gan đi cùng nếp sống hợp lý, trà thảo mộc là lựa chọn tham khảo | Một người tại bếp; hộp, thành phần, thao tác hãm | “Các bác quan tâm thì mở giỏ hàng nhé.” |
 
-## Thông tin chung để AI Caption/Điều phối đọc
+## Câu kết giữ nguyên 100% theo người dùng
 
-- **Nỗi đau [GIẢ THUYẾT KHÁCH HÀNG]:** Quan tâm chăm sóc sức khỏe gan và muốn một thói quen trà thảo mộc rõ thành phần, dễ pha. Không tự xác định bệnh trạng hay đổ tại rượu bia/dầu mỡ.
-- **Điểm bán có căn cứ:** Trà túi lọc, 30 ×3g (90g); cà gai leo 33%, an xoa 33%, xạ đen 33%, cỏ ngọt 1%; hãm với 200–250mL nước 95–100°C trong 7–10 phút.
-- **Công dụng người dùng muốn nhấn:** “Hỗ trợ cải thiện chức năng gan”. **[CẦN XÁC MINH]** Hồ sơ công bố/nhãn hiện được đọc trên GitHub **chưa xác nhận công dụng này đối với thành phẩm**. Lời quảng cáo mẫu CG-01/CG-13/CG-17 là lời **đối thủ/mẫu**, không chứng minh Mộc Tâm có tác dụng tương tự. Chỉ dùng nội dung an toàn trong các phương án (quan tâm chăm sóc gan, đọc nhãn, thành phần, cách dùng) cho đến khi AI Nghiên cứu xác nhận căn cứ claim. Người dùng tự cam đoan không thay thế chứng cứ từ hồ sơ có thẩm quyền.
-- **Khuyến cáo cuối do người dùng yêu cầu, giữ ở cả A/B/C:** “Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.” Khuyến cáo không biến công dụng chưa có căn cứ thành công dụng được phép quảng cáo; loại thực phẩm/phân loại quảng cáo cần đối chiếu.
-- **CTA:** A “Ai quan tâm thì mở giỏ hàng xem nhé.” / B “Muốn biết rõ hơn, mở giỏ hàng xem nhé.” / C “Thấy cách dùng gọn thì xem giỏ hàng nhé.” Chỉ dùng nếu gian hàng gắn đúng sản phẩm.
-- **Từ khóa:** Trà Cà Gai Leo Mộc Tâm; chăm sóc sức khỏe gan; trà túi lọc cà gai leo; an xoa; xạ đen; cỏ ngọt; 30 túi 3g; trà thảo mộc; cách hãm trà.
-- **Trạng thái hình:** 0/5 ảnh được tạo/kiểm. Một người dẫn duy nhất; AI Hình ảnh tự thiết kế nhân vật và không gian sau khi phương án A/B/C được chọn, dùng ảnh gốc hộp/gói đã xác minh.
-- **Khâu nhận:** AI Điều phối tiếp nhận ba bản nháp, người dùng chốt phương án, AI Nghiên cứu đối chiếu công dụng/hình, AI Hình ảnh tạo và QA 5 ảnh; AI Caption chỉ dùng brief này cùng brief sản phẩm **sau khi có bản được chốt**. Không khẳng định AI khác đã nhận việc chỉ vì có link.
+> Đây là thực phẩm hỗ trợ, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.
+
+**[CẦN XÁC MINH]** Cụm “thực phẩm hỗ trợ” là cách gọi do người dùng chốt, không thay thế việc xác định đúng phân loại trên nhãn/hồ sơ trước khi xuất bản.
+
+## Bảng claim (không chuyển trực tiếp thành lời khẳng định)
+
+- **[THÔNG TIN NGƯỜI DÙNG]** Người dùng khẳng định mong muốn nhấn mạnh “hỗ trợ cải thiện gan”. Lời thoại nháp dùng câu **“thương hiệu giới thiệu theo hướng hỗ trợ chăm sóc gan”** để thể hiện đó là lời giới thiệu của chủ sản phẩm, **chưa phải kết luận bằng chứng**.
+- **[ĐỐI THỦ TUYÊN BỐ]** CG-01 nhắc “hỗ trợ chức năng gan, thanh lọc”; CG-09 nhắc “mát gan/thải sạch độc tố”; CG-13 “cải thiện chức năng gan/giải độc”; CG-17 nhắc “hạ men gan, giảm mỡ máu, giải rượu, viêm gan”. Các mẫu chỉ để học tâm lý và cấu trúc. Không coi là nghiên cứu hiệu quả trên thành phẩm.
+- **[CẦN XÁC MINH]** Bản tự công bố/TCCS/nhãn hiện có không chứng minh các công dụng vừa nêu cho **đúng thành phẩm Trà Cà Gai Leo Mộc Tâm**. AI Nghiên cứu cần kiểm văn bản công bố/căn cứ, phân loại sản phẩm và điều kiện sử dụng trước khi biến claim thành lời khẳng định. Câu cuối “không phải thuốc” không chứng minh tác dụng gan.
+- Không tạo claim hạ men gan, thải độc gan, giảm mỡ máu, giải rượu, chữa bệnh, giảm bệnh trạng, bảo đảm hiệu quả; không thêm giá/khuyến mãi, chứng nhận hoặc review giả.
+
+## Yêu cầu sản xuất & khâu nhận
+
+- 40 giây mục tiêu, **5 ×8 giây**, 9:16, 24fps, **một người giới thiệu duy nhất**, lời thoại master liền cảnh, một ảnh đầu vào/cảnh; `TEXT OVERLAY: NONE`; giữ nhãn thật, không tạo chữ/bao bì giả.
+- Từ khóa: Trà Cà Gai Leo Mộc Tâm; chăm sóc sức khỏe gan; thảo mộc; túi lọc 30 gói; an xoa; xạ đen; cỏ ngọt; cách hãm 7–10 phút.
+- **Trạng thái hình:** 0/5 ảnh đã tạo/kiểm; không có video dựng; **[CẦN XÁC MINH]** ảnh hộp/túi phiên bản bán và thời lượng thực tế giọng đọc.
+- **Khâu nhận tiếp theo:** AI Điều phối kiểm/đề nghị chọn bản A/B/C; AI Nghiên cứu xác minh công dụng/đúng nhãn; AI Hình ảnh tạo 5 ảnh sau khi đủ đầu vào; AI Caption chỉ dùng đúng cặp brief sau khi đã xác nhận phương án. Không suy diễn AI khác đã nhận việc.
