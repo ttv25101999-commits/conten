@@ -23,3 +23,8 @@ KB-006 đến KB-017 | 12 tệp nguyên văn (giữ cả lỗi nhận dạng) | 
 Thư mục nguồn từng mẫu: tu-lieu/Kho_Kich_Ban_Tham_Chieu/Bo_12_Kich_Ban_Mau_Bot_Sen_Gao_Lut_2026-11-20/01_Nguyen_Van/
 Bản chuyển giao ngắn: tu-lieu/Kho_Kich_Ban_Tham_Chieu/Bo_12_Kich_Ban_Mau_Bot_Sen_Gao_Lut_2026-11-20/02_Ban_Giao_AI_Kich_Ban.md
 Trạng thái: chờ đối chiếu văn bản với từng video/audio; không phải brief sản phẩm hay công dụng đã xác minh.
+
+BỔ SUNG 21/11/2026 — TRÀ CÀ GAI LEO MỘC TÂM / 56 FILE NGƯỜI DÙNG TẢI LÊN
+CG-01…CG-20 | 19 MP4 + 1 MP3 + 18 SRT + 18 TXT | Phân tích 20 mẫu, 36 bản SRT/TXT nguyên văn; MP4/MP3 gốc chưa upload GitHub | tu-lieu/Tra_Ca_Gai_Leo/02_Nghien_Cuu_Doi_Thu/Bo_56_Tep_2026-11-21/README.md
+Bản chuyển giao sàng lọc: tu-lieu/Tra_Ca_Gai_Leo/03_Chuyen_Giao_AI_Bien_Kich/Bo_56_Tep_2026-11-21.md
+Phiếu: https://github.com/ttv25101999-commits/conten/issues/13 | Chờ đối chiếu audio với SRT, nguồn bài đăng, giá và claim; dùng brief 90g chính thức.
