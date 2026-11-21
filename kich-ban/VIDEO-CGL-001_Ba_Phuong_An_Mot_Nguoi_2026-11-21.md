@@ -49,7 +49,7 @@ Các bác ơi, ăn uống thất thường, đồ dầu mỡ liên tục, có kh
 
 Muốn quan tâm sức khỏe gan, ngoài ăn uống điều độ, mình còn có thể xây một thói quen uống trà thảo mộc đơn giản.
 
-Cà gai leo, an xoa được nghiên cứu về bảo vệ gan. Xạ đen được dân gian dùng để thanh nhiệt, làm mát cơ thể; cỏ ngọt giúp trà dịu vị.
+Trà Cà Gai Leo Mộc Tâm: cà gai leo, an xoa được nghiên cứu về bảo vệ gan; xạ đen dân gian dùng thanh nhiệt, cỏ ngọt dịu vị.
 
 Một hộp ba mươi túi lọc, mỗi túi ba gam. Lấy một túi hãm nước nóng theo nhãn, chờ bảy đến mười phút.
 
@@ -78,7 +78,7 @@ Các bác muốn xem kỹ thì mở giỏ hàng nhé. Đây là thực phẩm h�
 1. **Thời lượng:** [16–24 giây, 8 giây].
 2. **Trạng thái đầu cảnh:** [Hộp 90g đúng mẫu và mặt bảng thành phần nhìn thấy rõ; một gói lọc đúng nhãn cạnh cốc.]
 3. **Hành động nối tiếp:** [Người dẫn chỉ vào bảng thành phần, không làm hiệu ứng minh họa giải độc hoặc lá gan hồi phục.]
-4. **Lời thoại:** Cà gai leo, an xoa được nghiên cứu về bảo vệ gan. Xạ đen được dân gian dùng để thanh nhiệt, làm mát cơ thể; cỏ ngọt giúp trà dịu vị.
+4. **Lời thoại:** Trà Cà Gai Leo Mộc Tâm: cà gai leo, an xoa được nghiên cứu về bảo vệ gan; xạ đen dân gian dùng thanh nhiệt, cỏ ngọt dịu vị.
 5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 #### Cảnh 4 — ảnh 4
@@ -113,7 +113,7 @@ Một ly trà mà thải sạch độc tố, hạ men gan ngay? Các bác nghe t
 
 Chăm sóc sức khỏe gan là chuyện lâu dài. Các bác hãy xem thành phần, cách dùng của sản phẩm trước khi chọn cho mình.
 
-Nói rõ từng vị nhé: cà gai leo, an xoa được nghiên cứu về bảo vệ gan; xạ đen dùng thanh nhiệt theo dân gian, cỏ ngọt cho vị ngọt nhẹ.
+Trà Cà Gai Leo Mộc Tâm có cà gai leo, an xoa được nghiên cứu về bảo vệ gan; xạ đen dân gian dùng thanh nhiệt, cỏ ngọt làm trà dịu.
 
 Hộp ba mươi túi lọc, ba gam một túi. Hãm trong nước nóng theo hướng dẫn, đủ bảy đến mười phút mới dùng.
 
@@ -142,7 +142,7 @@ Muốn tìm hiểu, các bác xem giỏ hàng nhé. Đây là thực phẩm hỗ
 1. **Thời lượng:** [16–24 giây, 8 giây].
 2. **Trạng thái đầu cảnh:** [Một người dẫn, mặt thành phần hộp thật hướng camera, gói lọc thật bên cạnh.]
 3. **Hành động nối tiếp:** [Chỉ thành phần, đọc tên rõ. Không thêm dữ kiện được chứng minh về gan/men gan/độc tố.]
-4. **Lời thoại:** Nói rõ từng vị nhé: cà gai leo, an xoa được nghiên cứu về bảo vệ gan; xạ đen dùng thanh nhiệt theo dân gian, cỏ ngọt cho vị ngọt nhẹ.
+4. **Lời thoại:** Trà Cà Gai Leo Mộc Tâm có cà gai leo, an xoa được nghiên cứu về bảo vệ gan; xạ đen dân gian dùng thanh nhiệt, cỏ ngọt làm trà dịu.
 5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 #### Cảnh 4 — ảnh 4
@@ -177,7 +177,7 @@ Nhiều bác chăm chút từng bữa ăn, nhưng lại quên hỏi mình đã q
 
 Muốn chăm sóc gan, mình vẫn cần ăn uống và sinh hoạt hợp lý. Với ai thích đồ uống thảo mộc, tôi giới thiệu thêm một lựa chọn.
 
-Cà gai leo, an xoa gắn với nghiên cứu bảo vệ gan; xạ đen được dùng theo kinh nghiệm dân gian để thanh nhiệt, cỏ ngọt làm vị trà dịu hơn.
+Trà Cà Gai Leo Mộc Tâm: cà gai leo, an xoa gắn với nghiên cứu bảo vệ gan; xạ đen dân gian dùng thanh nhiệt, cỏ ngọt cho vị nhẹ.
 
 Hộp ba mươi túi, mỗi túi ba gam. Chỉ cần hãm đúng hướng dẫn với nước nóng, chờ bảy đến mười phút cho trà ngấm.
 
@@ -206,7 +206,7 @@ Các bác quan tâm thì mở giỏ hàng nhé. Đây là thực phẩm hỗ tr�
 1. **Thời lượng:** [16–24 giây, 8 giây].
 2. **Trạng thái đầu cảnh:** [Người dẫn xoay mặt thành phần của hộp thật và đặt một túi lọc trước ly.]
 3. **Hành động nối tiếp:** [Chỉ nhãn, không hiện người khác hoặc thêm thành phần không nguồn.]
-4. **Lời thoại:** Cà gai leo, an xoa gắn với nghiên cứu bảo vệ gan; xạ đen được dùng theo kinh nghiệm dân gian để thanh nhiệt, cỏ ngọt làm vị trà dịu hơn.
+4. **Lời thoại:** Trà Cà Gai Leo Mộc Tâm: cà gai leo, an xoa gắn với nghiên cứu bảo vệ gan; xạ đen dân gian dùng thanh nhiệt, cỏ ngọt cho vị nhẹ.
 5. **Vị trí đạo cụ & nhân vật:** [Chỉ một người dẫn xuyên 5 ảnh; hộp Mộc Tâm đúng thiết kế, cốc và gói túi lọc thật. AI Hình ảnh quyết định bố cục chi tiết, không được thêm người khác.]
 
 #### Cảnh 4 — ảnh 4
