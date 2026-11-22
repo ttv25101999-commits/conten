@@ -18,7 +18,7 @@
 
 ## LỜI THOẠI MASTER — SAO CHÉP NGUYÊN VĂN TỪ NGUỒN
 
-<escape>Không đưa đoạn mô tả hoặc lưu ý vào phần thoại. Phần văn bản dưới đây được trích đúng nguyên văn người dùng:</escape>
+Không đưa đoạn mô tả hoặc lưu ý vào phần thoại. Phần văn bản dưới đây được trích đúng nguyên văn người dùng:
 
 ```text
 có trà cà gai leo sạ đen này là mấy anh mình cứ đi nhậu thoải mái luôn cả nhà.
