@@ -50,6 +50,7 @@ Dùng tên ở cột đầu của bảng dưới đây khi giao và nhận việ
 
 - Bám hoàn cảnh sử dụng cụ thể và chi tiết có căn cứ của từng sản phẩm. Dùng tình huống và hành động để dẫn vào điểm chính, chọn cách kể phù hợp với brief và kênh.
 - Khi được chọn góc kể, AI Kịch bản phác ít nhất ba hướng có lý do xem hoặc cách dẫn khác nhau, rồi so với các bài gần đây cùng sản phẩm hoặc loạt bài nếu có. Chọn theo nhu cầu người xem, dữ kiện sản phẩm và khả năng dựng. Clip mẫu cung cấp một cách kể để cân nhắc. [Hướng dẫn chọn góc kể và bài mẫu](quy-trinh/Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md)
+- Với kịch bản có nhân vật, AI Kịch bản xác định nhân vật muốn gì, nói và hành động ra sao, và lựa chọn nào làm câu chuyện đổi hướng. Ghi vóc dáng, trang phục và dấu hiệu nhận diện cần cho câu chuyện hoặc đã được người dùng chọn. Ghép các hành động theo nguyên nhân và hậu quả. AI Hình ảnh phát triển tạo hình và tạo ảnh theo brief. [Mẫu hồ sơ nhân vật và cách phát triển kịch bản](quy-trinh/Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#hồ-sơ-nhân-vật-phục-vụ-câu-chuyện)
 - Viết lời thoại theo nhịp nói rồi đọc thử trước khi canh chuyển cảnh. Dùng hình và âm thanh cho phần người xem có thể tự nhận ra. Khi có bản dựng, kiểm thao tác trên hình và đối chiếu lại khi nghe lời.
 - Khi giao nhiều phương án caption, mỗi phương án cần có góc tiếp cận riêng và khớp video, brief và lời kêu gọi hành động. Giữ các chuẩn về dữ kiện, định dạng và số lượng đầu ra theo vai trò.
 

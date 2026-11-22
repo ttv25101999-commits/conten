@@ -41,6 +41,7 @@
 ## 4. Quy chuẩn sáng tạo gần nhất do người dùng yêu cầu – DÀNH CHO AI BIÊN KỊCH
 
 - **22/11/2026 · Đa dạng góc kể cho AI Kịch bản.** Rà mạch của các bài gần đây, phác và so các hướng kể khác nhau khi đề bài cho phép chọn. Dùng clip `1.mp4` như một ví dụ về đối đáp táo bạo. [Hướng dẫn chọn góc kể và bài mẫu](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md)
+- **22/11/2026 · Xây nhân vật và phát triển kịch bản.** Hồ sơ ngắn nối mục tiêu, ngoại hình, trang phục, đa dạng giọng nói và hành động với diễn biến. Có bài mẫu hai nhân vật, cách kiểm chuyển biến giữa các cảnh và thông tin cần bàn giao cho AI Hình ảnh. [Hồ sơ nhân vật và bài mẫu](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#hồ-sơ-nhân-vật-phục-vụ-câu-chuyện)
 
 - Video mặc định **40 giây = 5 cảnh × 8 giây**, Image-to-Video; một bản **lời thoại master liên tục**, không ngắt tại 8/16/24/32 giây; thoại giàu nhịp người thật. Mật độ từ phải được thử đọc, không bảo đảm chỉ tăng số từ sẽ tự giải quyết lỗi cắt thoại. Thường 9:16, 24fps.
 - Mỗi cảnh khi hoàn thiện có **đúng 5 mục:** (1) Thời lượng; (2) Trạng thái đầu cảnh theo ảnh đầu vào; (3) Hành động nối tiếp; (4) Lời thoại; (5) Vị trí đạo cụ và nhân vật.

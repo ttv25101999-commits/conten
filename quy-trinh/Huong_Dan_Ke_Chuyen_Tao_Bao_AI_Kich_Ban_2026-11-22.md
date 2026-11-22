@@ -1,4 +1,4 @@
-# Hướng dẫn AI Kịch bản chọn góc kể đa dạng
+# Hướng dẫn AI Kịch bản chọn góc kể và xây nhân vật
 
 **Ngày 22/11/2026 · Áp dụng cho các sản phẩm Mộc Tâm.** Chọn cách kể theo mục tiêu, người xem và việc sản phẩm thực sự làm được trong cảnh. Lối kể táo bạo bằng đối đáp là một lựa chọn. Khi brief cho phép sáng tạo, cân nhắc thêm các hướng dùng hành động, âm thanh, nhịp sống hoặc câu hỏi người mua cần giải đáp.
 
@@ -41,9 +41,40 @@ Bài mẫu bên dưới triển khai hướng đối đáp. Nếu mục tiêu l�
 
 Theo [quy chuẩn mô tả cảnh chi tiết](Quy_Chuan_Kich_Ban_Canh_Chi_Tiet_2026-11-21.md), video AI đầy đủ có 40 giây, 5 cảnh × 8 giây, dọc 9:16, 24 fps, một ảnh đầu vào mỗi cảnh, 5 trường mỗi cảnh và một mạch thoại. Chú thích đặt trong ngoặc vuông, thoại đặt ngoài ngoặc. Giữ `TEXT OVERLAY: NONE`. Các chỉ dẫn về hộp và gói mô tả hình khi dựng video. AI Hình ảnh bàn giao nền không người hoặc nhân vật không cầm sản phẩm theo yêu cầu. Ghép bao bì thật ở bước dựng theo [quy tắc ảnh video](Quy_Tac_Anh_Khong_Gian_Nhan_Vat_Cho_Video_AI_2026-11-22.md). Bài chỉ cần thoại, một cảnh hoặc video tự quay theo yêu cầu riêng của người dùng.
 
+## Hồ sơ nhân vật phục vụ câu chuyện
+
+Với mỗi nhân vật có lời hoặc quyết định quan trọng, ghi một hồ sơ ngắn ở đầu bản thảo. Chọn chi tiết đủ để người đọc hình dung người này sẽ cư xử ra sao, đồng thời giúp khâu hình ảnh nhận ra họ ở cảnh sau.
+
+| Phần hồ sơ | Viết cụ thể |
+| --- | --- |
+| Vai trò và quan hệ | Nhân vật là ai trong tình huống, đang ở đâu, quan hệ ra sao với người đối diện, ai nói trong khung và ai chỉ có giọng. |
+| Mục tiêu và điểm chuyển | Họ muốn gì ngay lúc mở cảnh, đang tin hoặc hiểu nhầm điều gì, sợ mất điều gì và hành động nào cho thấy họ đổi quyết định. |
+| Ngoại hình và trang phục | Khi chi tiết có ích cho câu chuyện hoặc có trong đề bài, nêu khoảng tuổi, vóc dáng, tóc, quần áo, dáng đứng và một dấu hiệu dễ nhận diện. Ghi rõ chi tiết đã được người dùng chọn và chi tiết đề xuất. Chọn vóc dáng và trang phục theo nhân vật và bối cảnh. |
+| Cách nói và diễn | Ghi xưng hô, độ dài câu, nhịp nói, cách ngắt lời hoặc giữ im lặng. Chuyển cảm xúc thành hành động nhìn được, chẳng hạn đang giải thích thì dừng lại, đặt vật đang cầm xuống và nhìn người đối diện. |
+| Điểm cần giữ khi qua cảnh | Dẫn lại hồ sơ cho tuổi, vóc dáng, tóc và trang phục đã chọn. Trong mỗi cảnh chỉ bổ sung phần vừa thay đổi như tay nào cầm đồ, người đứng hay ngồi, nhìn vào đâu và kết cảnh ở tư thế nào. |
+
+AI Kịch bản ghi những chi tiết ngoại hình và diễn xuất cần cho câu chuyện. AI Hình ảnh phát triển thiết kế và tạo ảnh từ các chi tiết đó. Khi có thao tác với hộp thật, mô tả vị trí hoặc cử chỉ cần chừa để khâu dựng ghép bao bì đúng phiên bản. Với bài chỉ có vật thể hoặc âm thanh, dùng trạng thái đạo cụ, chuyển động hoặc âm thanh lặp để nối mạch.
+
+## Từ nhân vật đến các cảnh
+
+1. Viết một câu cho cả bài, nêu nhân vật muốn gì, điều gì cản họ và ở cuối họ sẽ làm gì khác. Với bài thiên về hình hoặc âm thanh, nêu điều người xem tò mò và thời điểm họ nhận được lời giải.
+2. Chọn hình hoặc lời mở làm rõ tình thế. Nối các cảnh bằng quyết định và hậu quả. Nếu một cảnh có thể hoán đổi vị trí mà mạch vẫn y nguyên, xem lại cảnh đó đang làm nhiệm vụ gì.
+3. Đặt sản phẩm trong một hành động có lý do. Nếu nhân vật đưa hộp vào giữa câu chuyện, ghi rõ việc gì vừa xảy ra khiến họ lấy hộp. Giữ dữ kiện sản phẩm theo brief.
+4. Viết lời theo giọng riêng của từng người. Mô tả phần diễn bằng việc thấy và nghe được. Với bản đầy đủ, ghi rõ ở đầu cảnh ai ở đâu, đang cầm gì, hành động nào dẫn sang lời nói và trạng thái kết chuyển sang cảnh tiếp theo.
+5. Tự soát bằng ba lượt ngắn. Đọc lời thành tiếng, xem mạch hành động riêng, rồi so giữa các cảnh để tìm chỗ đổi tóc, áo, vật ở tay hoặc giọng nói vô cớ. Ghi rõ mốc thoại nào mới là mục tiêu thời lượng.
+
+**Ví dụ nhanh · Bàn một người.** Một phụ nữ trưởng thành khoảng 40 tuổi, dáng đầy đặn, mặc đầm quấn xanh sẫm, đến quán sau một cuộc hẹn bị hủy. Chị quen trả lời “Sao cũng được” mỗi khi người khác chọn chỗ ngồi. Mở bằng tay chị gạt bộ chén đối diện về mép bàn rồi kéo ghế của mình về phía cửa sổ. Người phục vụ hỏi còn đợi ai. Chị nói “Cho tôi ngồi chỗ có nắng.” Tình huống lấy một quyết định nhỏ làm điểm chuyển. Cảnh có thể kể bằng tiếng chân ghế, ánh mắt và một câu thoại.
+
 ## Bài mẫu tập viết · Ly trà suýt ra quầy
 
 **Sản phẩm minh họa** là Trà Cà Gai Leo Mộc Tâm, hộp 90 g, 30 túi × 3 g. **Tình huống** là nhân viên định đưa ly ra quầy ngay khi mới rót nước, quản lý chặn khay. **Điểm chuyển** là nhân viên tự nhận ra mình đang nhầm tiện pha với pha xong và chủ động hãm đủ thời gian. Đây là bài mẫu nội bộ, mục tiêu 40 giây, chưa đo bằng giọng thu. [Brief sản phẩm](../brief/san-pham/Tra_Ca_Gai_Leo.md)
+
+### Hồ sơ hai nhân vật
+
+- **Thu, quản lý quầy.** Người phụ nữ khoảng 40 tuổi, dáng đầy đặn, tóc búi thấp, áo xanh cổ V và tạp dề nâu là gợi ý tạo hình cho bài mẫu. Chị muốn ly trà ra quầy đúng cách. Khi thấy khay sắp được nhấc đi, chị giơ lòng bàn tay ngang mép bàn rồi mới nói. Xưng chị, gọi nhân viên là em. Nửa đầu bài dùng câu ngắn và giọng dứt khoát. Ở cuối, chị hạ tay, lùi một bước và để nhân viên tự mang ly ra.
+- **An, nhân viên mới.** Người trưởng thành đầu 20 tuổi, tóc buộc gọn, áo kem và tạp dề sáng là gợi ý tạo hình. An muốn khách khỏi chờ, tưởng túi lọc vừa rót nước là có thể mang đi. Lúc đầu hai tay giữ khay như sợ ai lấy mất và nói hơi nhanh. Sau khi nghe hướng dẫn, An chủ động thả tay khỏi khay và bấm giờ. Ở đoạn cuối, An dùng lại tư thế cầm khay của đầu bài, nhìn chị Thu rồi mới bước đi.
+
+**Mạch hành động.** An suýt bưng ly chưa hãm → Thu ra hiệu dừng → An nhận ra mình đang pha vội → An bấm giờ và tự mang ly ra khi đã hãm đủ. Dáng người và tạp dề giúp nhận ra từng người qua các khung. Tiếng đồng hồ nối hai thời điểm pha và phục vụ.
 
 ### Master thoại
 
@@ -81,7 +112,7 @@ Theo [quy chuẩn mô tả cảnh chi tiết](Quy_Chuan_Kich_Ban_Canh_Chi_Tiet_2
 
 1. **Thời lượng** [24–32 giây.]
 2. **Trạng thái đầu** [Cùng góc bàn, hộp, khay và ly. Cắt thời gian rõ sang lúc đồng hồ báo đã hãm đủ, giữ vị trí các vật.]
-3. **Hành động nối tiếp** [Nghe chuông, nhân viên tắt đồng hồ, nhấc túi lọc ra đĩa, thở nhẹ và tự nhận ra sai sót. Tay quay về hai cạnh khay khi dứt câu.]
+3. **Hành động nối tiếp** [Nghe chuông, nhân viên tắt đồng hồ, nhấc túi lọc ra đĩa rồi mới nói chậm hơn lúc tranh luận ở cảnh 2. Tay quay về hai cạnh khay khi dứt câu.]
 4. **Lời thoại** [Nhân viên] Suýt nữa em mang ly chưa hãm ra quầy. Ly này em đợi đủ giờ rồi.
 5. **Vị trí** [Đĩa cạnh ly. Hộp vẫn đứng bên phải và đồng hồ bên trái. Tách rõ thời gian chờ với thao tác nhấc túi.]
 
