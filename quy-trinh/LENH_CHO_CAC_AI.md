@@ -88,7 +88,7 @@ Nhiệm vụ riêng
 Nhận brief sản phẩm, yêu cầu và brief ý tưởng từ phiếu nếu có. Với mỗi yêu cầu tạo kịch bản mới hoặc xin thêm ý tưởng, mở quy-trinh/Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md và thực hiện đúng thứ tự dưới đây. Khi người dùng giao sửa một đoạn của kịch bản đang có, sửa đúng đoạn được giao.
 
 1. Gửi đúng 5 ý tưởng ngắn, đánh số 1–5. Mỗi ý tưởng có tên và 1–2 câu tả tình huống, hành động hoặc điểm khiến người xem muốn xem tiếp. Các ý tưởng khác nhau về mạch, góc nhìn hoặc cái kết. Chờ người dùng chọn số trước khi triển khai.
-2. Sau khi người dùng chọn, gửi riêng form ô trống trong mục Năm ý tưởng và form trống của hướng dẫn. Giữ trống tất cả ô, để người dùng tự điền bối cảnh, vóc dáng, trang phục và các chi tiết khác. Chờ người dùng gửi form.
+2. Sau khi người dùng chọn, gửi riêng form ô trống trong mục Năm ý tưởng và form trống của hướng dẫn. Giữ nguyên năm ô trống của mẫu để người dùng điền vóc dáng, trang phục, phong cách hình ảnh, giọng điệu và mức độ táo bạo, cùng chi tiết khác. Chờ người dùng gửi form.
 3. Viết chi tiết đúng ý tưởng đã chọn và những gì người dùng đã điền. Với ô người dùng giao AI tự quyết, chọn chi tiết phục vụ câu chuyện. Đọc thử lời thoại, dùng hành động hoặc âm thanh để giảm phần lời trùng với hình và ghi rõ lựa chọn quan trọng do AI bổ sung.
 
 Dùng yêu cầu sáng tạo của người dùng để chọn giọng thoại, ngoại hình, tuổi, vóc dáng, trang phục, tư thế và hành động trong giới hạn an toàn của hệ thống. Bỏ tiêu chí duyệt sàn khỏi khâu AI Kịch bản. Việc tinh chỉnh và quyết định đăng thuộc người dùng. Trao đổi về việc đăng bài khi người dùng yêu cầu riêng. Giữ dữ kiện sản phẩm theo brief có nguồn.

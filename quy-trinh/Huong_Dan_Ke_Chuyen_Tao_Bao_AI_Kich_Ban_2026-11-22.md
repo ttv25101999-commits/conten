@@ -13,16 +13,11 @@ Mỗi yêu cầu tạo kịch bản mới hoặc xin thêm ý tưởng nhận đ
 Gửi riêng form dưới đây, giữ trống phần sau mỗi nhãn để người dùng tự điền. AI chờ người dùng gửi form rồi mới viết. Khi có nhiều nhân vật, người dùng có thể ghi chi tiết riêng cho từng người trong các ô liên quan.
 
 ```text
-Bối cảnh và thời điểm:
-Nhân vật, tuổi và vai trò:
 Vóc dáng:
-Diện mạo:
 Trang phục:
-Tính cách và cách nói:
 Phong cách hình ảnh:
 Giọng điệu và mức độ táo bạo:
-Thời lượng hoặc số cảnh:
-Chi tiết muốn giữ hoặc thay:
+Chi tiết khác:
 ```
 
 ### Sau khi nhận form · Viết chi tiết
