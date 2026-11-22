@@ -14,7 +14,7 @@
 
 | Ảnh | Mốc | Khung đầu / hành động cần hỗ trợ khi diễn hoạt | Điều cấm / liên tục |
 |---|---|---|---|
-| `canh-01` | 0–8s | Một người nam tại bàn ăn, hộp Mộc Tâm tiền cảnh phải, ly nước; tay chuẩn bị giơ ra dấu “không nên nhậu thoải mái” | Không dựng cảnh đang nhậu, bia/rượu; nhãn thật |
+| `canh-01` | 0–8s | Một người nam tại bàn ăn, hộp Mộc Tâm tiền cảnh phải, ly nước; người dẫn đọc **nguyên văn câu rao khẳng định** như trích dẫn trước camera, sau đó lắc đầu và bác bỏ ngay trong cảnh | Không dựng cảnh nhậu hay bia/rượu; không thể hiện câu rao như sự thật, không chữ overlay; nhãn thật |
 | `canh-02` | 8–16s | Cùng người nam, nét mặt nghiêm hơn, bàn tay mở về khán giả; hộp và ly nguyên chỗ | Không bác sĩ/bệnh nhân, đồ họa bệnh lý |
 | `canh-03` | 16–24s | Cùng người dẫn cầm hộp thật bằng tay trái, mặt nhãn thành phần hướng camera; tay phải sẵn để chỉ thành phần | Không che chữ thật, không hình gan “giải độc” |
 | `canh-04` | 24–32s | Cùng bàn, cốc chịu nhiệt trống, một túi lọc đúng nhãn, bình nước nóng; hộp đứng cạnh | Hãm 7–10 phút đúng, không trà đậm tức thời |
