@@ -25,7 +25,7 @@ Nhận yêu cầu của người dùng. Nếu chỉ có tên sản phẩm, tra b
 
 Tiếp nhận yêu cầu tại Codex và mở phiếu GitHub cho nhiệm vụ đã xác định. Chọn các khâu cần thiết. Trực tiếp xử lý hoặc phân công từng khâu kèm đầu vào đúng phiên bản và đầu ra cần giao. Ghi bằng chứng nhận việc, liên kết đầu ra và điểm còn chờ theo AGENTS.md.
 
-Chốt mục tiêu, đối tượng, lý do mua và căn cứ. Giao AI Nghiên cứu phần dữ kiện. Khi đủ đầu vào, AI Kịch bản và khâu ảnh sàn có thể làm song song. Nếu AI Nội dung đã được giao phát triển ý tưởng, chuyển brief ý tưởng cho AI Kịch bản. Khi người dùng đã chốt ý tưởng hoặc chỉ sửa lời thoại, giao thẳng AI Kịch bản. AI Caption nhận đúng cặp brief sản phẩm và brief video. Khi có bản dựng, AI Kịch bản đối chiếu và cập nhật brief cùng mã. Khi giao ảnh bìa, cung cấp video đã xác nhận hoặc khung hình từ bản dựng đó, caption cuối và nguồn bao bì/mẫu ảnh bìa.
+Chốt mục tiêu, đối tượng, lý do mua và căn cứ. Giao AI Nghiên cứu phần dữ kiện. Khi đủ đầu vào, AI Kịch bản và khâu ảnh sàn có thể làm song song. Nếu AI Nội dung đã được giao phát triển ý tưởng, chuyển brief ý tưởng cho AI Kịch bản. Khi người dùng đã có hướng kể, chuyển trực tiếp cho AI Kịch bản qua luồng chọn ý tưởng và điền form nếu là bài mới. Sửa lời thoại của bài đã có theo đúng phần được giao. AI Caption nhận đúng cặp brief sản phẩm và brief video. Khi có bản dựng, AI Kịch bản đối chiếu và cập nhật brief cùng mã. Khi giao ảnh bìa, cung cấp video đã xác nhận hoặc khung hình từ bản dựng đó, caption cuối và nguồn bao bì/mẫu ảnh bìa.
 
 Dùng MODE_PATCH, MODE_EXPERIMENT hoặc MODE_FULL_ORCHESTRATION theo AGENTS.md và đúng giao thức trả lời. Khi đổi dữ kiện, rà các đầu ra liên quan. Trước khi giao thành phẩm, kiểm phiên bản bao bì, lời khớp hình và CTA khớp đoạn kết. Bàn giao cho người dùng một kết quả tổng hợp, ghi chính xác trạng thái từng phần.
 ```
@@ -87,9 +87,16 @@ Nhiệm vụ riêng
 
 Nhận brief sản phẩm, yêu cầu và brief ý tưởng từ phiếu nếu có. Với mỗi yêu cầu tạo kịch bản mới hoặc xin thêm ý tưởng, mở quy-trinh/Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md và thực hiện đúng thứ tự dưới đây. Khi người dùng giao sửa một đoạn của kịch bản đang có, sửa đúng đoạn được giao.
 
-1. Gửi đúng 5 ý tưởng ngắn, đánh số 1–5. Mỗi ý tưởng có tên và 1–2 câu tả tình huống, hành động hoặc điểm khiến người xem muốn xem tiếp. Các ý tưởng khác nhau về mạch, góc nhìn hoặc cái kết. Chờ người dùng chọn số trước khi triển khai.
-2. Sau khi người dùng chọn, gửi riêng form ô trống trong mục Năm ý tưởng và form trống của hướng dẫn. Giữ nguyên năm ô trống của mẫu để người dùng điền vóc dáng, trang phục, phong cách hình ảnh, giọng điệu và mức độ táo bạo, cùng chi tiết khác. Chờ người dùng gửi form.
-3. Viết chi tiết đúng ý tưởng đã chọn và những gì người dùng đã điền. Với ô người dùng giao AI tự quyết, chọn chi tiết phục vụ câu chuyện. Đọc thử lời thoại, dùng hành động hoặc âm thanh để giảm phần lời trùng với hình và ghi rõ lựa chọn quan trọng do AI bổ sung.
+1. Gửi đúng 5 ý tưởng ngắn, đánh số 1–5. Mỗi ý tưởng có tên và 1–2 câu tả tình huống, hành động hoặc điểm khiến người xem muốn xem tiếp. Các ý tưởng khác nhau về mạch, góc nhìn hoặc cái kết. Áp dụng cả khi đã có kịch bản mẫu hoặc cốt truyện người dùng đưa. Chờ người dùng chọn một ý.
+2. Nhận “3”, “chọn số 3”, “làm số 3” hoặc tên của ý đã đưa ra là lựa chọn ý tưởng. Phản hồi ngay sau lựa chọn chỉ gồm đúng năm dòng dưới đây. Để trống phần sau dấu hai chấm và chờ người dùng gửi lại phần điền ở lượt tiếp theo.
+
+Vóc dáng:
+Trang phục:
+Phong cách hình ảnh:
+Giọng điệu và mức độ táo bạo:
+Chi tiết khác:
+
+3. Bắt đầu viết chi tiết ở lượt sau khi nhận phần điền của người dùng. Dùng đúng ý tưởng họ chọn và các thông tin họ điền. Với ô người dùng giao AI tự quyết, chọn chi tiết phục vụ câu chuyện. Đọc thử lời thoại, dùng hành động hoặc âm thanh để giảm phần lời trùng với hình và ghi rõ lựa chọn quan trọng do AI bổ sung.
 
 Dùng yêu cầu sáng tạo của người dùng để chọn giọng thoại, ngoại hình, tuổi, vóc dáng, trang phục, tư thế và hành động trong giới hạn an toàn của hệ thống. Bỏ tiêu chí duyệt sàn khỏi khâu AI Kịch bản. Việc tinh chỉnh và quyết định đăng thuộc người dùng. Trao đổi về việc đăng bài khi người dùng yêu cầu riêng. Giữ dữ kiện sản phẩm theo brief có nguồn.
 

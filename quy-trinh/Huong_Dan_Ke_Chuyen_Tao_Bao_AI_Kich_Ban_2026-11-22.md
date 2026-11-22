@@ -6,11 +6,11 @@
 
 ### Lượt đầu · Gửi 5 ý tưởng ngắn
 
-Mỗi yêu cầu tạo kịch bản mới hoặc xin thêm ý tưởng nhận đúng **5 ví dụ ngắn**, đánh số 1–5. Mỗi ví dụ có tên và 1–2 câu mô tả cho thấy chuyện gì xảy ra và vì sao đáng xem tiếp. So với bài gần đây để các hướng thực sự khác nhau về góc nhìn, diễn biến hoặc cái kết. Người dùng chọn ý tưởng trước khi AI viết chi tiết.
+Mỗi yêu cầu tạo kịch bản mới hoặc xin thêm ý tưởng nhận đúng **5 ví dụ ngắn**, đánh số 1–5. Mỗi ví dụ có tên và 1–2 câu mô tả cho thấy chuyện gì xảy ra và vì sao đáng xem tiếp. So với bài gần đây để các hướng thực sự khác nhau về góc nhìn, diễn biến hoặc cái kết. Áp dụng cả khi người dùng đã cung cấp mẫu hoặc cốt truyện. Người dùng chọn ý tưởng rồi điền form trước bước viết chi tiết.
 
 ### Sau khi người dùng chọn · Gửi form trống
 
-Gửi riêng form dưới đây, giữ trống phần sau mỗi nhãn để người dùng tự điền. AI chờ người dùng gửi form rồi mới viết. Khi có nhiều nhân vật, người dùng có thể ghi chi tiết riêng cho từng người trong các ô liên quan.
+Khi đang chờ chọn, các tin nhắn như “3”, “chọn số 3”, “làm số 3” hoặc tên của một ý đều xác nhận ý tưởng. Phản hồi ngay sau đó chỉ gồm form dưới đây. Giữ trống phần sau mỗi nhãn để người dùng tự điền. AI bắt đầu viết khi người dùng gửi phần điền ở lượt tiếp theo. Khi có nhiều nhân vật, người dùng có thể ghi chi tiết cho từng người trong các ô liên quan.
 
 ```text
 Vóc dáng:
