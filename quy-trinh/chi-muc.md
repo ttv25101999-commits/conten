@@ -40,6 +40,8 @@
 
 ## 4. Quy chuẩn sáng tạo gần nhất do người dùng yêu cầu – DÀNH CHO AI BIÊN KỊCH
 
+- **22/11/2026 · Lối kể táo bạo cho AI Kịch bản.** Người dùng chọn clip `1.mp4` làm mẫu. Hướng dẫn áp dụng cho brief phù hợp trên mọi sản phẩm, với cách bóc tách hook, nhịp đối đáp, điểm đổi hướng và lúc đưa sản phẩm vào, kèm một bài mẫu 5 cảnh. [Hướng dẫn và bài mẫu](Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md)
+
 - Video mặc định **40 giây = 5 cảnh × 8 giây**, Image-to-Video; một bản **lời thoại master liên tục**, không ngắt tại 8/16/24/32 giây; thoại giàu nhịp người thật. Mật độ từ phải được thử đọc, không bảo đảm chỉ tăng số từ sẽ tự giải quyết lỗi cắt thoại. Thường 9:16, 24fps.
 - Mỗi cảnh khi hoàn thiện có **đúng 5 mục:** (1) Thời lượng; (2) Trạng thái đầu cảnh theo ảnh đầu vào; (3) Hành động nối tiếp; (4) Lời thoại; (5) Vị trí đạo cụ và nhân vật.
 - Chú thích hành động bằng `[ngoặc vuông]`; `TEXT OVERLAY: NONE`; chỉ giữ chữ thật trên bao bì; khóa đúng nhân vật, trang phục, đạo cụ, trục máy và sản phẩm tham chiếu.
