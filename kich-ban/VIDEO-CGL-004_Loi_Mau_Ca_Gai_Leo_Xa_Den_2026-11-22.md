@@ -1,4 +1,4 @@
-# VIDEO-CGL-004 — CÓ TRÀ CÀ GAI LEO XẠ ĐEN LÀ NHẬU THOẢI MÁI?
+# VIDEO-CGL-004 — LỜI RAO “NHẬU THOẢI MÁI” VÀ SỰ THẬT
 
 **Ngày:** 22/11/2026 · **Issue:** [#20](https://github.com/ttv25101999-commits/conten/issues/20) · **Vai trò:** AI Kịch bản  
 **Trạng thái:** **Nháp / Chờ đối chiếu**; video mới, không sửa VIDEO-CGL-001/002/003. Chưa có file ảnh, thu âm hoặc video dựng.  
@@ -8,7 +8,7 @@
 
 ## Cơ chế chuyển thể từ mẫu người dùng
 
-Giữ **nhịp bán hàng khẩu ngữ**: “mấy anh”, “cô chú anh chị”, “cả nhà”, câu mở về đi nhậu, người quan tâm gan, bốn nguyên liệu, “hộp lớn ba mươi túi lọc nhỏ”, mô tả bỏ túi vào ly/rót nước/ủ 7–10 phút; không chép lại nguyên văn cả đoạn. **Một tình huống cụ thể:** người dẫn nam đứng trước bàn ăn gia đình, nói chuyện như livestream với người quen, cầm hộp thật rồi trực tiếp minh họa pha trà. Hook có sắc thái trêu vui sau đó đảo chiều trách nhiệm. **Chỉ một người hiện hình.**
+Giữ **nhịp bán hàng khẩu ngữ**: “mấy anh”, “cô chú anh chị”, “cả nhà”, câu mở về đi nhậu, người quan tâm gan, bốn nguyên liệu, “hộp lớn ba mươi túi lọc nhỏ”, mô tả bỏ túi vào ly/rót nước/ủ 7–10 phút; không chép lại nguyên văn cả đoạn. **Một tình huống cụ thể:** người dẫn nam đứng trước bàn ăn gia đình, nói chuyện như livestream với người quen, cầm hộp thật rồi trực tiếp minh họa pha trà. Hook mở bằng **nguyên văn câu khẳng định do người dùng cung cấp**, đọc như **trích dẫn lại một lời rao sai** (không đặt câu hỏi) rồi **bác bỏ ngay trong cùng cảnh** để không biến thành tuyên bố tác dụng của trà; sau đó chuyển sang giải thích trách nhiệm. **Chỉ một người hiện hình.**
 
 **Không biến lời đối thủ thành tác dụng sản phẩm:** “có trà là nhậu thoải mái”, “có men gan cao/gan nhiễm mỡ/viêm gan/xơ gan thì uống hằng ngày”, “giải độc gan”, “đào thải độc tố” là những câu trong mẫu **không có căn cứ trên thành phẩm Mộc Tâm** và có thể khiến người bệnh trì hoãn điều trị. Kịch bản **nói rõ không thay bác sĩ/thuốc**. Giữ nghiên cứu ở cấp nguyên liệu và “thanh nhiệt” ở cấp cách dùng dân gian. Không gắn cảnh quay bệnh gan hoặc kết quả xét nghiệm.
 
@@ -17,7 +17,7 @@ Giữ **nhịp bán hàng khẩu ngữ**: “mấy anh”, “cô chú anh chị
 ## MASTER THOẠI — liên tục 40 giây (chưa đo giọng thu)
 
 [Người dẫn nam nói trực tiếp]
-Mấy anh tưởng có trà cà gai leo xạ đen là nhậu thoải mái? Không có chuyện đó đâu nha cả nhà!
+có trà cà gai leo sạ đen này là mấy anh mình cứ đi nhậu thoải mái luôn cả nhà. Câu này sai nha cả nhà!
 
 [Người dẫn nam nói trực tiếp]
 Cô chú anh chị men gan cao, gan nhiễm mỡ, viêm gan hay xơ gan thì nhớ theo bác sĩ, không lấy trà thay thuốc.
@@ -35,14 +35,14 @@ Xem giỏ hàng nha!
 
 ## 5 cảnh chi tiết cho AI tạo prompt và AI Hình ảnh
 
-### Cảnh 1 — Hook: “Nhậu thoải mái” ư? Đừng hiểu sai! (ảnh 1)
+### Cảnh 1 — Trích dẫn thẳng lời rao “nhậu thoải mái”, sau đó bác bỏ (ảnh 1)
 
 1. **Thời lượng:** [00:00–00:08, 8 giây; nhịp 0–2s/2–5s/5–8s trong trường hành động. Bắt đầu lời ngay 0–0,5s.]
 2. **Trạng thái đầu cảnh:** [Một người dẫn nam Việt Nam trưởng thành mặc áo polo giản dị đứng ở bàn ăn gia đình sạch sẽ, ánh sáng chiều ấm; chỉ một người trên hình. Trên bàn có ly nước lọc, vài đĩa ăn đã dọn gọn và hộp Trà Cà Gai Leo Mộc Tâm đúng phiên bản ở phía trước bên phải; tuyệt đối không có chai bia/rượu hoặc nhân vật say. Người dẫn hơi nghiêng về camera như bắt đầu nói với bạn bè, tay phải đặt cạnh chiếc ly, tay trái ở mép bàn.]
-3. **Hành động nối tiếp:** [0–2s: Vừa nói “Mấy anh tưởng…”, người dẫn hơi nhướng mày, đưa lòng bàn tay ra về phía máy như trêu vui, ánh mắt trực diện. 2–5s: Khi tới “nhậu thoải mái?”, anh dừng động tác đưa tay, nghiêng đầu một chút, biểu cảm chuyển từ tếu táo sang nghiêm túc; camera đẩy nhẹ vào nửa người trên, không zoom cắt sản phẩm. 5–8s: Anh lắc đầu rõ ràng, nhấn “Không có chuyện đó” rồi cười thân thiện ở “cả nhà”. Nhân vật phát lời trực tiếp và đồng bộ khẩu hình, không có người đáp lại. Điểm nối: tay phải rời cốc và nâng nhẹ lên chuẩn bị giải thích ở cảnh 2, mắt vẫn hướng camera.]
+3. **Hành động nối tiếp:** [0–2s: Người dẫn nhìn thẳng camera và bắt đầu đọc NGUYÊN VĂN câu rao do người dùng đưa, ở hình thức **trích dẫn lại một lời quảng cáo truyền miệng chưa đúng**, không trình bày đó là sự thật. Giọng ban đầu có chút cường điệu kiểu người bán hàng, tay phải đưa lên như đang nhại lại lời rao. 2–6s: Nói tiếp đủ câu “có trà cà gai leo sạ đen này là mấy anh mình cứ đi nhậu thoải mái luôn cả nhà.”; không đặt câu hỏi, không sửa chữ của câu mẫu. 6–8s: Ngay khi kết thúc dấu chấm, người dẫn đổi nét mặt thành nghiêm túc, lắc đầu, nhấn rõ “Câu này sai nha cả nhà!” và hạ tay. Không dừng tiếng giữa trích dẫn và phản bác. Nhân vật nói tất cả, lip-sync theo từng câu; camera giữ trung cảnh, không thêm đồ họa nhậu. Điểm nối: người dẫn tiếp tục giải thích vấn đề gan ở cảnh 2. **Phải thử thu giọng thực để kiểm 8 giây, không tăng tốc tới mức khó nghe.**]
 4. **Lời thoại:**
    [Người dẫn nam nói trực tiếp]
-   Mấy anh tưởng có trà cà gai leo xạ đen là nhậu thoải mái? Không có chuyện đó đâu nha cả nhà!
+   có trà cà gai leo sạ đen này là mấy anh mình cứ đi nhậu thoải mái luôn cả nhà. Câu này sai nha cả nhà!
 5. **Vị trí đạo cụ và nhân vật:** [Một người dẫn ở giữa lệch trái; hộp thật tiền cảnh phải, ly nước bên trái, đĩa ăn hậu cảnh. Chỉ một nhân vật, không người thứ hai trong gương/kính, không chai rượu, không hình minh họa tác dụng giải rượu, không overlay. Bố cục cụ thể và diện mạo do AI Hình ảnh chốt trong phạm vi kịch bản.]
 
 ### Cảnh 2 — Người có bệnh gan cần theo bác sĩ (ảnh 2)
