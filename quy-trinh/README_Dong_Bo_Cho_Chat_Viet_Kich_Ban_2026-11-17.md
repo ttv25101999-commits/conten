@@ -20,4 +20,4 @@ Ngày lập: 17/11/2026 (giờ Việt Nam). Mục đích: chuyển dữ liệu n
 
 ## Khi nhận việc và khi giao bài từ 19/11/2026
 
-Chỉ mục điều phối dự án nằm tại `quy-trinh/chi-muc.md`, mục 8. Mở brief sản phẩm hiện hành và bản chuyển giao mới nhất liên quan đến yêu cầu. Với video tự quay, bám cảnh và thời lượng thực tế. Với video AI, dùng chuẩn sản xuất tại mục 4 của chỉ mục. Khi hoàn thành, cập nhật một brief tại `brief/video/` theo đúng mã, ghi hook, điểm bán được minh họa, CTA và trạng thái thành phẩm.
+Chỉ mục điều phối dự án nằm tại `quy-trinh/chi-muc.md`, mục 8. Mở brief sản phẩm hiện hành và bản chuyển giao mới nhất liên quan đến yêu cầu. Với video tự quay, bám cảnh và thời lượng thực tế. Với yêu cầu tạo kịch bản mới, dùng [luồng 5 ý tưởng, form trống và viết chi tiết](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#năm-ý-tưởng-và-form-trống). Dùng chuẩn sản xuất ở bước viết chi tiết. Khi hoàn thành, cập nhật một brief tại `brief/video/` theo đúng mã, ghi hook, điểm bán được minh họa, CTA và trạng thái thành phẩm.
