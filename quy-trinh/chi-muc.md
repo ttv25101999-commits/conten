@@ -40,14 +40,14 @@
 
 ## 4. Quy chuẩn sáng tạo gần nhất do người dùng yêu cầu – DÀNH CHO AI BIÊN KỊCH
 
-- **22/11/2026 · Đa dạng góc kể cho AI Kịch bản.** Rà mạch của các bài gần đây, phác và so các hướng kể khác nhau khi đề bài cho phép chọn. Dùng clip `1.mp4` như một ví dụ về đối đáp táo bạo. [Hướng dẫn chọn góc kể và bài mẫu](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md)
+- **Luồng tạo kịch bản mới.** AI Kịch bản đưa đúng 5 ý tưởng ngắn, chờ người dùng chọn, gửi form ô trống để người dùng điền, rồi viết chi tiết sau khi nhận form. Người dùng tự quyết định tinh chỉnh và đăng bài. [Năm ý tưởng và form trống](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#năm-ý-tưởng-và-form-trống)
 - **22/11/2026 · Xây nhân vật và phát triển kịch bản.** Hồ sơ ngắn nối mục tiêu, ngoại hình, trang phục, đa dạng giọng nói và hành động với diễn biến. Có bài mẫu hai nhân vật, cách kiểm chuyển biến giữa các cảnh và thông tin cần bàn giao cho AI Hình ảnh. [Hồ sơ nhân vật và bài mẫu](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#hồ-sơ-nhân-vật-phục-vụ-câu-chuyện)
 
 - Video mặc định **40 giây = 5 cảnh × 8 giây**, Image-to-Video; một bản **lời thoại master liên tục**, không ngắt tại 8/16/24/32 giây; thoại giàu nhịp người thật. Mật độ từ phải được thử đọc, không bảo đảm chỉ tăng số từ sẽ tự giải quyết lỗi cắt thoại. Thường 9:16, 24fps.
 - Mỗi cảnh khi hoàn thiện có **đúng 5 mục:** (1) Thời lượng; (2) Trạng thái đầu cảnh theo ảnh đầu vào; (3) Hành động nối tiếp; (4) Lời thoại; (5) Vị trí đạo cụ và nhân vật.
 - Chú thích hành động bằng `[ngoặc vuông]`; `TEXT OVERLAY: NONE`; chỉ giữ chữ thật trên bao bì; khóa đúng nhân vật, trang phục, đạo cụ, trục máy và sản phẩm tham chiếu.
 - **Phản hồi quan trọng ngày 18/11:** Các bài Ezim trước còn **đơn điệu, thiếu sinh động**, không lặp máy móc “cầm hộp → xé gói → rót nước → CTA”. Tăng độ sắc hook 1–3 giây, tạo một tình huống thật, đối lập/nghi vấn/hài nhẹ, điểm ngoặt cảm xúc và hành động, nhịp khẩu ngữ tự nhiên, chuyển động có mục đích; không sao chép dài lời thoại đối thủ.
-- **Nhóm nữ quan tâm vóc dáng:** Được khai thác **mối quan tâm, phản ứng trước quảng cáo, nhu cầu hiểu thành phần và lựa chọn có thông tin**. Không gán cho Ezim khả năng giảm cân, thon eo, giảm mỡ, giảm thèm ăn, thay đổi vóc dáng khi thiếu bằng chứng cho chính thành phẩm; không dùng trước/sau hoặc hình ngụ ý hiệu quả.
+- **Dữ kiện sản phẩm.** Có thể kể về nhân vật quan tâm vóc dáng. Mọi khẳng định về tác dụng của Ezim Coffee lên cân nặng, số đo hoặc cơ thể, kể cả thể hiện qua hình trước và sau, cần có căn cứ cho chính thành phẩm.
 - Khi user yêu cầu *chỉ lời thoại*, xuất các mẫu thoại sáng tạo, không tự thêm năm cảnh chi tiết. Khi user yêu cầu bản đầy đủ, viết một master + năm cảnh đủ mục; rồi tạo/cập nhật đúng brief video tại `brief/video/`.
 
 ## 5. Phân quyền, độ tin cậy và cơ chế đồng bộ
@@ -74,8 +74,8 @@
 1. Mở và phân tích đúng tệp video mà người dùng cung cấp, quan sát các cảnh theo thứ tự thực tế: mặt trước/sau hộp, bảng thành phần, hướng dẫn dùng, mở gói, pha/thao tác, thành phẩm. Nếu có âm thanh và phương tiện đáng tin để nghe/phiên âm, xác minh trước khi mô tả; nếu chưa nghe được, ghi rõ không có bản thoại xác thực. Không bịa câu thoại trong video.
 2. Xác định tên, thương hiệu, phiên bản bao bì, thành phần, quy cách, cách dùng **chỉ từ thông tin nhìn/đọc được, do người dùng trực tiếp xác nhận hoặc tài liệu sản phẩm có nguồn**. Nêu chính xác phần chưa đọc được/chưa xác minh; không tự thêm công dụng người bán hoặc đối thủ tuyên bố. Khi dữ liệu trong video trái với brief, **đánh dấu cần đối chiếu**, không tự ghi đè brief do AI nghiên cứu quản lý.
 3. Viết lời giới thiệu bán hàng sinh động khớp **hình ảnh, thao tác, thứ tự cảnh và thời lượng thực tế** của video tự quay. Ưu tiên hook gây tò mò trong 1–3 giây, lời nói khẩu ngữ, một tình huống/nỗi đau trung tâm, chuyển biến cảm xúc, CTA phù hợp; không dùng trình tự máy móc “hộp → gói → pha → CTA” nếu video cho phép sáng tạo hơn. Giữ hình/đạo cụ đúng clip thực tế, không bịa cảnh đã quay.
-4. Nếu người dùng yêu cầu chuyển video tự quay thành **kịch bản AI video 40 giây**, áp dụng chuẩn 5 cảnh × 8 giây, một lời thoại master liên tục, mỗi cảnh đủ 5 trường (thời lượng, trạng thái đầu cảnh, hành động nối tiếp, lời thoại, vị trí đạo cụ/nhân vật); còn khi chỉ yêu cầu **lời giới thiệu/voice-over trên footage đã có**, ưu tiên khớp thời lượng và cảnh quay thật, không tự ép thành năm cảnh nếu không được yêu cầu.
-5. Chỉ giới thiệu các **tính năng/công dụng có căn cứ đối với đúng sản phẩm**, tách rõ sự quan tâm của khách hàng với hiệu quả thành phẩm. Riêng Ezim Coffee có thể khai thác nhu cầu ngoại hình/vóc dáng của nữ giới nhưng **không được khẳng định** giảm cân, đốt mỡ, thon eo hoặc cải thiện vóc dáng khi không có bằng chứng trên chính sản phẩm; không coi việc “bỏ qua TikTok” là giấy phép tạo thông tin sai.
+4. Khi người dùng muốn chuyển video tự quay thành kịch bản mới, đi qua [5 ý tưởng và form trống](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#năm-ý-tưởng-và-form-trống) trước khi viết chi tiết. Với nhiệm vụ chỉ dựng lời giới thiệu trên video đã quay, bám cảnh quay và thời lượng thực tế.
+5. Chỉ giới thiệu các **tính năng và công dụng có căn cứ đối với đúng sản phẩm**. Mối quan tâm của người xem có thể làm chất liệu kể chuyện. Kết quả sức khỏe hoặc thay đổi vóc dáng cần chứng cứ về chính thành phẩm khi được trình bày như công dụng.
 6. Sau khi hoàn thiện một **kịch bản/video cụ thể**, AI biên kịch tạo/cập nhật **một brief video ngắn** ở `brief/video/` gồm: mã và tên sản phẩm, hook, tóm tắt cảnh đã quay/hay chỉ dự kiến, nhu cầu, điểm bán hàng được minh họa, CTA, từ khóa, ngày/nguồn/mức xác minh. Không chuyển cả master thoại, prompt quay, nhân vật, bối cảnh hoặc toàn bộ SOP cho AI Caption. Nếu mới chỉ nhận yêu cầu đồng bộ, **không tạo brief video giả**.
 
 **Quy tắc phân loại tư liệu:** Video do người dùng chủ động quay để được giới thiệu sản phẩm được xem là **video sản phẩm do người dùng cung cấp**, không tự gắn nhãn đối thủ. Chỉ khi được đưa vào **luồng nghiên cứu đối thủ** thì áp dụng `Quy_Uoc_Phan_Loai_Doi_Thu_2026-11-17.md`. Không suy đoán chủ sở hữu của video/kênh khác.
@@ -91,7 +91,7 @@ Codex là đầu mối nhận mục tiêu, sản phẩm và tư liệu từ ngư
 | Điều phối | Yêu cầu mới nhất, chỉ mục này, brief liên quan | Ghi sản phẩm/phiên bản, mục tiêu, kênh, người phụ trách, đầu ra và trạng thái. Đối chiếu câu chữ, hình ảnh và CTA trước khi giao. |
 | Nghiên cứu | Nhãn, hồ sơ sản phẩm, tư liệu thị trường có nguồn | Cập nhật brief sản phẩm tại brief/san-pham. Chuyển kỹ thuật kể chuyện và nguồn cho biên kịch qua 03_Chuyen_Giao_AI_Bien_Kich. |
 | Nội dung | Mục tiêu và brief sản phẩm đã đối chiếu | Brief ý tưởng trên phiếu khi cần phát triển góc kể. |
-| Kịch bản | Brief sản phẩm, bản chuyển giao phù hợp, video thật nếu có | Kịch bản hoặc lời giới thiệu theo yêu cầu. Cập nhật brief theo cùng mã. Khi đối chiếu bản dựng, ghi phiên bản, cảnh, lời và CTA đã kiểm tra trong brief trước khi giao Caption. |
+| Kịch bản | Brief sản phẩm, bản chuyển giao phù hợp, video thật nếu có | 5 ý tưởng ngắn, chọn ý tưởng, form trống rồi kịch bản chi tiết đối với yêu cầu tạo mới. Lời giới thiệu theo phạm vi đã giao. Cập nhật brief theo cùng mã. Khi đối chiếu bản dựng, ghi phiên bản, cảnh, lời và CTA đã kiểm tra trong brief trước khi giao Caption. |
 | Caption | Hai brief của đúng sản phẩm và mã video | Mặc định ít nhất 3 phương án, mỗi phương án mở bằng câu khẳng định chạm nhu cầu, có CTA trực tiếp và 3–5 hashtag. Ghi Nháp khi mới có kịch bản. Gắn vị trí bản đã chốt và phiên bản trên phiếu. |
 | Hình ảnh | Brief sản phẩm, ảnh bao bì đúng phiên bản, mẫu nền và ưu đãi đã xác nhận. Với ảnh bìa, thêm bản video hoàn thiện hoặc khung hình đã xác nhận từ bản đó, caption cuối và mẫu bìa người dùng chọn. | Bộ 9 ảnh sàn vuông và 3 ảnh combo đúng 2, 3 và 5 hộp khi được giao. Soát tên, chữ, khoảng trống logo, số lượng và ưu đãi. Với việc ảnh bìa, bàn giao một ảnh riêng theo [quy trình ảnh bìa](./Quy_Trinh_Anh_Bia_Video_2026-11-19.md). |
 
@@ -122,7 +122,7 @@ Chỉ kích hoạt các khâu liên quan.
 | Khâu | Dữ liệu vào | Đầu ra bắt buộc |
 | --- | --- | --- |
 | [STAGE_RESEARCH] | Nhãn, hồ sơ, nguồn thị trường | Brief sản phẩm chính thức và góc kể chuyện cho biên kịch. Tách [Dữ kiện sản phẩm], [Lời đối thủ], [Giả thuyết khách hàng]. |
-| [STAGE_SCRIPT] | Brief sản phẩm, góc kể, định dạng và thời lượng | Kịch bản/lời giới thiệu và brief video có mã riêng. Video AI 40 giây, 5 cảnh, thoại liên tục. Video tự quay khớp hình và thời lượng thực tế. |
+| [STAGE_SCRIPT] | Brief sản phẩm, yêu cầu, ý tưởng người dùng chọn và form người dùng điền ở bước viết chi tiết | 5 ý tưởng ngắn trước, gửi form trống sau khi người dùng chọn, rồi viết chi tiết và brief video đúng mã. Xem [luồng kịch bản](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#năm-ý-tưởng-và-form-trống). |
 | [STAGE_CAPTION] | Brief sản phẩm và brief đúng mã video | Mặc định ít nhất 3 phương án, mỗi phương án mở bằng câu khẳng định chạm nhu cầu, có CTA trực tiếp và 3–5 hashtag. Chỉ dẫn đến bản sản phẩm tổng hợp cũ khi người dùng yêu cầu riêng. |
 | [STAGE_VISUAL] | Brief sản phẩm, ảnh bao bì đúng phiên bản và mẫu người dùng chọn. Ảnh bìa cần bản video hoàn thiện hoặc khung hình đã xác nhận từ bản đó, cùng caption cuối. | Đặc tả/bộ ảnh sàn gồm 9 ảnh riêng và 3 ảnh combo, kèm kết quả đối chiếu quy cách, chữ và ưu đãi. Với việc ảnh bìa, giao một ảnh riêng theo [quy trình ảnh bìa](./Quy_Trinh_Anh_Bia_Video_2026-11-19.md). |
 
@@ -167,7 +167,7 @@ Phân biệt dữ kiện đã xác thực/có trong hồ sơ, đề xuất/giả
 
 Tra brief và hồ sơ sản phẩm trong kho, gồm cả tên viết khác, thương hiệu và phiên bản nếu có. Một lần nhắc tên trong báo cáo thị trường hoặc tài liệu đối thủ chưa đủ để xác định sản phẩm đã có hồ sơ. Nếu có nhiều kết quả và chưa xác định được sản phẩm, hỏi một câu làm rõ trước khi phân loại.
 
-- **Sản phẩm mới:** tự điều phối toàn bộ quy trình. Nghiên cứu và lập brief sản phẩm, viết kịch bản video AI 40 giây và brief video, viết caption khớp kịch bản, thiết kế 9 ảnh sàn riêng và 3 ảnh combo, rồi kiểm tra và bàn giao. Nếu thiếu dữ kiện hoặc ảnh bao bì, ghi [CẦN XÁC MINH], chỉ hỏi đầu vào cần thiết và tiếp tục phần đủ căn cứ.
+- **Sản phẩm mới:** tự điều phối toàn bộ quy trình. Nghiên cứu và lập brief sản phẩm, qua bước chọn ý tưởng và điền form rồi viết kịch bản và brief video, viết caption khớp kịch bản, thiết kế 9 ảnh sàn riêng và 3 ảnh combo, rồi kiểm tra và bàn giao. Nếu thiếu dữ kiện hoặc ảnh bao bì, ghi [CẦN XÁC MINH], chỉ hỏi đầu vào cần thiết và tiếp tục phần đủ căn cứ.
 - **Sản phẩm đã có hồ sơ:** hỏi “Bạn muốn làm gì với sản phẩm này?” và chờ câu trả lời trước khi giao việc. Nếu người dùng đã nêu nhiệm vụ cùng tên sản phẩm, thực hiện đúng phạm vi họ yêu cầu.
 
 ### Nhiệm vụ ảnh bìa video – chốt ngày 19/11/2026

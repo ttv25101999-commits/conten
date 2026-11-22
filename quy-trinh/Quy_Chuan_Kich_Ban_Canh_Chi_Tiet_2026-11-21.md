@@ -1,7 +1,7 @@
 # QUY CHUẨN KỊCH BẢN VIDEO AI: MÔ TẢ CẢNH CHI TIẾT, CÓ THỂ DỰNG NGAY
 
 **Chốt theo phản hồi người dùng:** 21/11/2026 · **Phiếu #18:** https://github.com/ttv25101999-commits/conten/issues/18  
-**Áp dụng:** Mặc định cho **các kịch bản AI video mới về sau** của dự án Mộc Tâm, khi người dùng không yêu cầu bản ngắn/chỉ lời thoại. Không bắt buộc sửa ngược kịch bản cũ, không thay luật chuyên biệt của từng video.
+**Áp dụng:** Dùng khi viết chi tiết kịch bản AI video, sau khi người dùng chọn ý tưởng và gửi [form thông tin](./Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#năm-ý-tưởng-và-form-trống) cho bài mới. Với bài đã có, áp dụng cho phần người dùng giao sửa.
 
 ## 1. Mốc chất lượng
 

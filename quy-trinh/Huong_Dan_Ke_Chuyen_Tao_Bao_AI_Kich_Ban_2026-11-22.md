@@ -1,8 +1,48 @@
-# Hướng dẫn AI Kịch bản chọn góc kể và xây nhân vật
+# Hướng dẫn AI Kịch bản từ năm ý tưởng đến bản chi tiết
 
 **Ngày 22/11/2026 · Áp dụng cho các sản phẩm Mộc Tâm.** Chọn cách kể theo mục tiêu, người xem và việc sản phẩm thực sự làm được trong cảnh. Lối kể táo bạo bằng đối đáp là một lựa chọn. Khi brief cho phép sáng tạo, cân nhắc thêm các hướng dùng hành động, âm thanh, nhịp sống hoặc câu hỏi người mua cần giải đáp.
 
-## Bóc tách clip người dùng gửi
+## Năm ý tưởng và form trống
+
+### Lượt đầu · Gửi 5 ý tưởng ngắn
+
+Mỗi yêu cầu tạo kịch bản mới hoặc xin thêm ý tưởng nhận đúng **5 ví dụ ngắn**, đánh số 1–5. Mỗi ví dụ có tên và 1–2 câu mô tả cho thấy chuyện gì xảy ra và vì sao đáng xem tiếp. So với bài gần đây để các hướng thực sự khác nhau về góc nhìn, diễn biến hoặc cái kết. Người dùng chọn ý tưởng trước khi AI viết chi tiết.
+
+### Sau khi người dùng chọn · Gửi form trống
+
+Gửi riêng form dưới đây, giữ trống phần sau mỗi nhãn để người dùng tự điền. AI chờ người dùng gửi form rồi mới viết. Khi có nhiều nhân vật, người dùng có thể ghi chi tiết riêng cho từng người trong các ô liên quan.
+
+```text
+Bối cảnh và thời điểm:
+Nhân vật, tuổi và vai trò:
+Vóc dáng:
+Diện mạo:
+Trang phục:
+Tính cách và cách nói:
+Phong cách hình ảnh:
+Giọng điệu và mức độ táo bạo:
+Thời lượng hoặc số cảnh:
+Chi tiết muốn giữ hoặc thay:
+```
+
+### Sau khi nhận form · Viết chi tiết
+
+Dùng ý tưởng đã chọn và những chi tiết người dùng điền để phát triển nhân vật, mạch cảnh và lời thoại. Các ô người dùng giao AI tự quyết được phát triển theo câu chuyện. Ghi rõ lựa chọn tự bổ sung nếu chúng ảnh hưởng tạo hình hoặc diễn biến. Với yêu cầu sửa một đoạn của kịch bản đã có, thực hiện đúng phạm vi người dùng giao.
+
+Bỏ tiêu chí duyệt sàn khỏi khâu AI Kịch bản. Giọng thoại, vóc dáng, trang phục, số người, tư thế và lối thể hiện theo yêu cầu sáng tạo trong giới hạn an toàn của hệ thống. Dữ kiện về sản phẩm thật theo brief có nguồn. Người dùng tự quyết phần tinh chỉnh và đăng bài. Trao đổi về việc đăng bài khi người dùng yêu cầu riêng.
+
+### Mẫu một lượt 5 ý tưởng · Trà Cà Gai Leo
+
+1. **Ly trà suýt ra quầy.** Quản lý chặn khay vì nhân viên vừa rót nước đã định bưng đi. Câu chuyện theo quyết định của nhân viên khi phát hiện mình pha vội.
+2. **Chuông reo trước.** Mở bằng tiếng chuông đồng hồ, rồi quay ngược về tiếng xé gói và rót nước. Lúc tiếng chuông trở lại, người xem hiểu nó báo trà đã hãm đủ.
+3. **Ba mươi túi đi đâu?** Máy quay thẳng từ trên xuống. Các túi lần lượt được chia vào những ngăn nhỏ, biến quy cách hộp thành câu trả lời bằng hình.
+4. **Bàn một người.** Cuộc hẹn bị hủy, một phụ nữ vẫn giữ bàn và kéo ghế ra chỗ có nắng. Câu chuyện kết bằng việc chị gọi một ấm trà cho chính mình.
+5. **Giờ nghỉ phải xin phép.** Cả văn phòng tổ chức họp khẩn vì một người muốn nghỉ đúng tám phút. Trong lúc biên bản dài ra, nhân vật tự bấm đồng hồ pha trà và đóng cửa phòng họp.
+
+“Ly trà suýt ra quầy” ở cuối tài liệu minh họa bước viết chi tiết sau khi người dùng chọn và điền form.
+
+## Ví dụ phân tích clip tham khảo
+
 
 Nguồn là `1.mp4` đính kèm trong chat ngày 22/11/2026, dài 39,84 giây. Các mốc dưới đây được đối chiếu từ khung hình và lời diễn ý theo bản nhận dạng âm thanh tiếng Việt. Lời diễn ý có thể sai vài từ. Mẫu dùng để học cách kể. Hiệu quả quảng cáo của mẫu chưa có số liệu.
 
@@ -21,25 +61,7 @@ Trong clip, lời chê ngoại hình đẩy căng cuộc cãi vã, còn đoạn 
 - SEN-001, SEN-003 và SEN-010 dùng nhân vật hoặc đạo cụ khác nhau, cùng mở bằng lời quảng cáo nhiều công dụng rồi dẫn sang đọc nhãn và đếm gói. Ezim Coffee 001 và Yến Mạch Hạt Chia 003 lặp một mạch khác là bận họp rồi dẫn vào gói pha tiện. [Bột Sen](../kich-ban/ISSUE-6_10_Kich_Ban_Bot_Sen_Moc_Tam_2026-11-20.md) · [Ezim Coffee](../brief/video/VIDEO-EZIM-001_Sang_Voi_Truoc_Gio_Hop_2026-11-18.md) · [Yến Mạch Hạt Chia](../brief/video/VIDEO-YMHC-003_Hop_Lien_Tuc_2026-11-18.md)
 - Red FIT “Đá để sau” là trường hợp khác trong mẫu rà. Tay sắp thả đá rồi dừng, người xem theo dõi thứ tự pha và nghe tiếng đá chạm ly ở cuối. Động tác có thể giữ sự tò mò ngay khi tắt lời. Đây là nhận xét từ kịch bản, chưa có kết luận về hiệu suất. [Red FIT](../san-xuat/red-fit-coffee/Kich_Ban_VIDEO-REDFIT-001.md)
 
-## Chọn góc kể trước khi viết
-
-1. **Đọc đề bài từ phía người xem.** Ghi họ cần biết, thấy hay cảm được điều gì trong video và chi tiết nào của sản phẩm có nguồn. Tách dữ kiện trong brief, phản hồi và số liệu với giả định về người xem. Ghi thủ pháp học từ clip tham khảo và tra dữ kiện sản phẩm trong brief hiện hành.
-2. **Phác ít nhất ba hướng khi được quyền chọn góc.** Mỗi hướng viết một hoặc hai câu để thấy vì sao người xem muốn xem tiếp, chuyện tiến bằng cách nào và họ nhận được gì ở cuối. Có thể thử một hành động bị chặn, âm thanh dẫn từng bước, khoảnh khắc đời thường, câu hỏi chọn hàng hoặc một cách khác phù hợp hơn. Đổi người, bối cảnh hoặc câu mở trong cùng một diễn biến chỉ tạo biến thể của một hướng. Phác thảo dùng để chọn nội bộ. Giao số bài người dùng yêu cầu.
-3. **So với bài gần đây cùng sản phẩm hoặc cùng loạt.** Tóm tắt từng bài bằng ba ý gồm lý do muốn xem tiếp, diễn biến chính và đoạn kết. Nếu chúng trùng nhau, phát triển một lý do xem hoặc cách đi đến đoạn kết khác. Với loạt bài chủ đích giữ một mạch hoặc thử riêng hook, ghi lý do dùng lại. Khi người dùng đã chốt góc hoặc chỉ giao sửa một phần, giữ phạm vi đã giao.
-4. **Chọn bằng một so sánh có căn cứ.** Hướng nào phục vụ đúng mục tiêu với nhóm khán giả này? Chi tiết nào của sản phẩm có thể nhìn hoặc nghe được? Cảnh nào khó dựng với nguồn đang có? Ghi ngắn lý do chọn và mặt đánh đổi trong brief. Nếu kết luận chỉ dựa vào nhận định biên tập, ghi đó là giả thuyết để kiểm khi có dữ liệu.
-5. **Đọc thử và kiểm đoạn đầu, đoạn cuối.** Bỏ câu mà hình đã kể xong, ưu tiên một chi tiết có căn cứ và để CTA tiếp nối điều vừa được minh họa. Nếu thay tên sản phẩm mà cả tình huống vẫn dùng nguyên được, thêm một chi tiết đúng brief để kịch bản cụ thể hơn. Ghi trạng thái đo thoại theo thực tế.
-
-### Ba hướng cùng dùng một brief Trà Cà Gai Leo
-
-| Hướng | Lý do xem tiếp | Cách đi đến đoạn cuối |
-| --- | --- | --- |
-| Đối đáp tại quầy | Vì sao quản lý buộc đặt ly xuống giữa chừng? | Hai người đối đáp về ly vừa rót. Nhân viên bấm giờ hãm đủ rồi mới bưng ra quầy. |
-| Dẫn bằng âm thanh | Tiếng chuông đầu clip báo việc gì? | Mở bằng chuông, lùi về tiếng mở gói và rót nước, rồi trở lại tiếng chuông lúc hãm đủ. Hình và âm kể phần chính, có thể dựng cảnh không người. |
-| Giúp người xem chọn hộp | Một hộp có bao nhiêu túi cho nhu cầu của mình? | Mở bằng câu hỏi về quy cách. Cận mặt nhãn và một túi, làm rõ 30 túi × 3 g để người xem biết đang chọn đúng hộp 90 g. |
-
-Bài mẫu bên dưới triển khai hướng đối đáp. Nếu mục tiêu là minh họa cách pha với ít thoại, hướng âm thanh có lợi hơn. Nếu mục tiêu là giúp chọn đúng quy cách, hướng thứ ba đi thẳng vào câu hỏi của người mua.
-
-Theo [quy chuẩn mô tả cảnh chi tiết](Quy_Chuan_Kich_Ban_Canh_Chi_Tiet_2026-11-21.md), video AI đầy đủ có 40 giây, 5 cảnh × 8 giây, dọc 9:16, 24 fps, một ảnh đầu vào mỗi cảnh, 5 trường mỗi cảnh và một mạch thoại. Chú thích đặt trong ngoặc vuông, thoại đặt ngoài ngoặc. Giữ `TEXT OVERLAY: NONE`. Các chỉ dẫn về hộp và gói mô tả hình khi dựng video. AI Hình ảnh bàn giao nền không người hoặc nhân vật không cầm sản phẩm theo yêu cầu. Ghép bao bì thật ở bước dựng theo [quy tắc ảnh video](Quy_Tac_Anh_Khong_Gian_Nhan_Vat_Cho_Video_AI_2026-11-22.md). Bài chỉ cần thoại, một cảnh hoặc video tự quay theo yêu cầu riêng của người dùng.
+Theo [quy chuẩn mô tả cảnh chi tiết](Quy_Chuan_Kich_Ban_Canh_Chi_Tiet_2026-11-21.md), video AI đầy đủ mặc định 40 giây, 5 cảnh × 8 giây, dọc 9:16, 24 fps, một ảnh đầu vào mỗi cảnh, 5 trường mỗi cảnh và một mạch thoại. Dùng thời lượng và số cảnh người dùng điền ở bước viết chi tiết. Chú thích đặt trong ngoặc vuông, thoại đặt ngoài ngoặc. Giữ `TEXT OVERLAY: NONE`. Các chỉ dẫn về hộp và gói mô tả hình khi dựng video. AI Hình ảnh bàn giao nền không người hoặc nhân vật không cầm sản phẩm theo yêu cầu. Ghép bao bì thật ở bước dựng theo [quy tắc ảnh video](Quy_Tac_Anh_Khong_Gian_Nhan_Vat_Cho_Video_AI_2026-11-22.md). Bài chỉ cần thoại, một cảnh hoặc video tự quay theo yêu cầu riêng của người dùng.
 
 ## Hồ sơ nhân vật phục vụ câu chuyện
 
