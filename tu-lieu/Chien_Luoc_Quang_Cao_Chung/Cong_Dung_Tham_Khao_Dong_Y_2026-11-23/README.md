@@ -25,7 +25,6 @@
 | Trà Dây Thìa Canh Mộc Tâm | Chưa có brief thành phần chi tiết/nhãn chính thức | [Mở hồ sơ](../../Tra_Day_Thia_Canh/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) | [CẦN XÁC MINH] |
 | Trà Phan Tả Diệp Mộc Tâm | Chưa có brief thành phần chi tiết/nhãn chính thức | [Mở hồ sơ](../../Tra_Phan_Ta_Diep/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) | [CẦN XÁC MINH] |
 | Trà Đinh Lăng Mộc Tâm | Chưa có brief thành phần chi tiết/nhãn chính thức | [Mở hồ sơ](../../Tra_Dinh_Lang/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) | [CẦN XÁC MINH] |
-
 | Trà Ngũ Hắc Premium Mộc Tâm / Sunrise Beauty | Hộp 100g/20×5g; PDF khác chủ thể/số TCB | [Hồ sơ công dụng](../../Tra_Ngu_Hac/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) | [Brief](../../../brief/san-pham/Tra_Ngu_Hac.md) |
 
 ## Từ điển chung
