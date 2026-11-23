@@ -10,7 +10,7 @@
 
 **BÀ 2:** Ngày xưa eo thon dáng đẹp, giờ chẳng biết có chịu giữ dáng không!
 
-**HÀ:** Hai bác nói nhỏ thôi, cả ngõ nghe hết rồi! Cháu tăng cân chứ có nhờ hai bác cân hộ đâu!
+**HÀ:** Hai bác nói nhỏ thôi, cả ngõ nghe hết rồi! Rảnh ghê!
 
 **BÀ 1:** Ơ, Hà! Bác lo cho cháu thôi. Thế cháu định làm gì?
 
