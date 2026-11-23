@@ -8,6 +8,10 @@ Sáu vai trò chính thức gồm AI Điều phối, AI Nghiên cứu, AI Nội 
 
 Áp dụng [tiêu chí biên tập chung](../AGENTS.md#tiêu-chí-biên-tập-cho-mọi-sản-phẩm) cho từng sản phẩm theo brief, người xem, ngữ cảnh và kênh đăng. Khi bàn giao bản sửa, ghi trên phiếu GitHub chi tiết đã sửa, lý do và cách kiểm để báo cáo 16:00 có căn cứ đối chiếu.
 
+### Cập nhật toàn danh mục và quy ước gạch chân — 23/11/2026 (Issue #25)
+
+Tra [thư viện 11 sản phẩm](../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/README.md) trước khi khai thác công dụng nguyên liệu theo Đông y. **Trong bản nháp AI Nội dung/Kịch bản:** dùng ngôn ngữ quảng cáo và công dụng tham khảo để đề xuất góc kể, **gạch chân chính cụm công dụng tham khảo bằng `<u>...</u>`** để người dùng đọc và rà soát; đầu bài chú giải một lần. **Không còn lặp** `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` cho từng câu, nhưng ở hồ sơ nguồn vẫn phân biệt công dụng YHCT/nghiên cứu nguyên liệu/lời quảng cáo và dữ kiện đã đối chiếu đúng thành phẩm. AI Caption chỉ nhận cặp brief như trước. Chưa có nhãn công thức thì không bịa liều, loài, công dụng của sản phẩm.
+
 ### Bổ sung đã chốt ngày 23/11/2026 — quảng cáo công dụng sức khỏe
 
 Đọc [quy tắc cốt lõi trong AGENTS.md](../AGENTS.md#quyết-định-cốt-lõi-23112026--học-quảng-cáo-sức-khỏe-người-dùng-duyệt-nội-dung-cuối) và [Issue #24](https://github.com/ttv25101999-commits/conten/issues/24). Không tự bỏ mẫu hoặc chủ đề sức khỏe khi nghiên cứu. Dùng `[ĐỐI THỦ TUYÊN BỐ]` cho quảng cáo đối thủ, `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` cho phương án công dụng của bản nháp chưa có căn cứ của đúng thành phẩm; người dùng chọn/sửa nội dung cuối. Không bắt nghe lại tệp nguồn để học kỹ thuật quảng cáo, không coi SRT/TXT là bản audio đã xác minh. Giá, bao bì, thành phần, cách dùng và tuyên bố bệnh lý không chuyển từ đối thủ thành sự thật nhãn Mộc Tâm. Chỉ báo cáo phần nhạy cảm cần duyệt ngắn gọn, tiếp tục sáng tạo.
@@ -25,7 +29,7 @@ AI Điều phối chịu trách nhiệm phân luồng. Khi đã nhận một nhi
 
 Nhiệm vụ riêng
 
-Khi dùng quảng cáo đối thủ có tuyên bố sức khỏe, không tự gạt bỏ góc kể. Học cấu trúc thuyết phục và giữ đúng nhãn [ĐỐI THỦ TUYÊN BỐ]; các đề xuất công dụng trong bản nháp thiếu căn cứ trên đúng thành phẩm gắn [CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG] để người dùng rà soát cuối. Không tuyên bố là hiệu quả đã xác minh.
+Khi dùng quảng cáo đối thủ có tuyên bố sức khỏe, không tự gạt bỏ góc kể. Học cấu trúc thuyết phục và giữ đúng nhãn [ĐỐI THỦ TUYÊN BỐ]; công dụng tham khảo đưa vào lời thoại nháp được gạch chân với <u>...</u> để người dùng rà soát cuối. Không tuyên bố là hiệu quả đã xác minh.
 
 Nhận yêu cầu của người dùng. Nếu chỉ có tên sản phẩm, tra brief và hồ sơ theo tên, thương hiệu, phiên bản. Sản phẩm mới chạy toàn bộ quy trình. Với sản phẩm đã có hồ sơ, hỏi “Bạn muốn làm gì với sản phẩm này?” rồi chờ. Nếu yêu cầu đã rõ, thực hiện đúng phạm vi đó.
 

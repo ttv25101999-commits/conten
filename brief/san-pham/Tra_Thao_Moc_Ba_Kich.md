@@ -30,3 +30,7 @@ Trà thảo mộc ba kích; trà ba kích; trà túi lọc; trà thảo mộc; b
 - Nguồn gốc: dữ liệu người dùng gửi 13–17/11/2026 và hồ sơ `/Kien_Thuc_San_Pham_Va_Doi_Thu/Tra_Thao_Moc_Ba_Kich/01_Thong_Tin_San_Pham/Thong_Tin_San_Pham_2026-11-17.md`.
 - Ảnh/video người dùng cung cấp: `bakich4.mp4`; **không lấy lời quảng cáo đối thủ làm công dụng**.
 - Cần kiểm tra nhãn thực tế, số lượng túi, định lượng, giá và chương trình ưu đãi ngay trước xuất bản.
+
+## Phụ lục nghiên cứu công dụng theo Đông y — 23/11/2026
+
+Nguồn [công dụng tham khảo của từng thành phần](../../tu-lieu/Tra_Thao_Moc_Ba_Kich/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) và [từ điển có dẫn nguồn](../../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/01_Tu_Dien_Thanh_Phan.md) dành cho AI Nội dung/AI Kịch bản. **Không thay đổi** dữ kiện nhãn, công thức và giới hạn chứng cứ trong brief gốc; người dùng trực tiếp rà soát nội dung kịch bản cuối. Với câu công dụng tham khảo đưa vào bản nháp, **gạch chân cụm công dụng** bằng `<u>…</u>` thay cho việc lặp nhãn `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` từng câu. Không đồng nhất Đông y về nguyên liệu với hiệu quả được chứng minh ở gói/hộp thành phẩm.

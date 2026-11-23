@@ -25,3 +25,7 @@
 
 - PDF người dùng cung cấp, `hs trà cà gai leo sửa 14.12.pdf`. Trang 2–3 là bản tự công bố. Trang 4–8 là TCCS 68:2025/MT ban hành ngày 15/11/2025. Trang 9 là mẫu nhãn đính kèm. [Bản scan trang 9 trên GitHub](../../tu-lieu/anh-bao-bi/tra-ca-gai-leo/nhan-trong-ho-so-trang-09.jpg)
 - Bộ ảnh trong chat gồm mặt trước hộp thật, hai mặt cạnh, ảnh đóng thùng, poster và mẫu dựng. Ảnh chụp gốc đang chờ tải lên. [Danh mục ảnh bao bì Mộc Tâm](../../tu-lieu/anh-bao-bi/README.md)
+
+## Phụ lục nghiên cứu công dụng theo Đông y — 23/11/2026
+
+Nguồn [công dụng tham khảo của từng thành phần](../../tu-lieu/Tra_Ca_Gai_Leo/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) và [từ điển có dẫn nguồn](../../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/01_Tu_Dien_Thanh_Phan.md) dành cho AI Nội dung/AI Kịch bản. **Không thay đổi** dữ kiện nhãn, công thức và giới hạn chứng cứ trong brief gốc; người dùng trực tiếp rà soát nội dung kịch bản cuối. Với câu công dụng tham khảo đưa vào bản nháp, **gạch chân cụm công dụng** bằng `<u>…</u>` thay cho việc lặp nhãn `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` từng câu. Không đồng nhất Đông y về nguyên liệu với hiệu quả được chứng minh ở gói/hộp thành phẩm.

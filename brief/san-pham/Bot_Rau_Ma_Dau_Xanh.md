@@ -28,3 +28,7 @@ Bột rau má đậu xanh; rau má đậu xanh; bột rau má; bột đậu xanh
 ## 7. Nguồn, đối chiếu và thông tin chưa xác minh
 - Ảnh hộp `dauxanhrauma3d(3).jpg`, dữ liệu người dùng và hồ sơ `/Kien_Thuc_San_Pham_Va_Doi_Thu/Bot_Rau_Ma_Dau_Xanh/01_Thong_Tin_San_Pham/Thong_Tin_San_Pham_2026-11-17.md`.
 - Chưa xác nhận giá/ưu đãi đang áp dụng hoặc công dụng sức khỏe của thành phẩm bằng nguồn độc lập.
+
+## Phụ lục nghiên cứu công dụng theo Đông y — 23/11/2026
+
+Nguồn [công dụng tham khảo của từng thành phần](../../tu-lieu/Bot_Rau_Ma_Dau_Xanh/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) và [từ điển có dẫn nguồn](../../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/01_Tu_Dien_Thanh_Phan.md) dành cho AI Nội dung/AI Kịch bản. **Không thay đổi** dữ kiện nhãn, công thức và giới hạn chứng cứ trong brief gốc; người dùng trực tiếp rà soát nội dung kịch bản cuối. Với câu công dụng tham khảo đưa vào bản nháp, **gạch chân cụm công dụng** bằng `<u>…</u>` thay cho việc lặp nhãn `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` từng câu. Không đồng nhất Đông y về nguyên liệu với hiệu quả được chứng minh ở gói/hộp thành phẩm.

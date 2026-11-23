@@ -32,3 +32,7 @@ Phiên bản dùng trong bản thử là hộp tối màu **120 g, 12 gói × 10
 - Tệp người dùng cung cấp `hs cà phê redfit coffee sửa 29.10-trang.pdf`, hồ sơ tự công bố 11/MỘC TÂM/2025, ký 25/09/2025. Trang 2–3 mô tả hồ sơ, trang 7 ghi cách dùng, trang 8–9 là mẫu nhãn và trang 10–12 là kết quả của mẫu thử.
 - Ảnh do người dùng gửi gồm mặt trước hộp 120 g, cạnh có thành phần và cách dùng, stick thật và một bản dựng 150 g.
 - Tra thêm [ghi chép đối chiếu và chuyển giao](../../tu-lieu/Ca_Phe_Red_FIT_Coffee/03_Chuyen_Giao_AI_Bien_Kich/Nghien_Cuu_Va_Ban_Giao_2026-11-19.md).
+
+## Phụ lục nghiên cứu công dụng theo Đông y — 23/11/2026
+
+Nguồn [công dụng tham khảo của từng thành phần](../../tu-lieu/Ca_Phe_Red_FIT_Coffee/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) và [từ điển có dẫn nguồn](../../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/01_Tu_Dien_Thanh_Phan.md) dành cho AI Nội dung/AI Kịch bản. **Không thay đổi** dữ kiện nhãn, công thức và giới hạn chứng cứ trong brief gốc; người dùng trực tiếp rà soát nội dung kịch bản cuối. Với câu công dụng tham khảo đưa vào bản nháp, **gạch chân cụm công dụng** bằng `<u>…</u>` thay cho việc lặp nhãn `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` từng câu. Không đồng nhất Đông y về nguyên liệu với hiệu quả được chứng minh ở gói/hộp thành phẩm.
