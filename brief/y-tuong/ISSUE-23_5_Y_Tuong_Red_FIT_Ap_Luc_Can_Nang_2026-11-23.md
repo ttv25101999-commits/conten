@@ -29,3 +29,11 @@ Giọng điệu và mức độ táo bạo:
 Chi tiết khác:
 ```
 Chỉ viết bản 5 cảnh×8s và master thoại sau khi nhận form. Không giao sản xuất ảnh/video ở bước này.
+
+## Đồng bộ nghiên cứu đối thủ — 23/11/2026, Issue #26
+
+**Đã đối chiếu thêm trước khi tiếp tục:** [Báo cáo theo dõi 11 sản phẩm](../../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Dong_Bo_Theo_Doi_Quang_Cao_Doi_Thu_2026-11-23.md) · [Red FIT Facebook mirror](../../tu-lieu/Ca_Phe_Red_FIT_Coffee/02_Nghien_Cuu_Doi_Thu/REDFIT-FB-MIRROR-20261122-01.md) · [Insight bàn giao AI Kịch bản](../../tu-lieu/Ca_Phe_Red_FIT_Coffee/03_Chuyen_Giao_AI_Bien_Kich/REDFIT-FB-MIRROR-20261122-01-Insight.md) · [Hồ sơ công dụng tham khảo Red FIT](../../tu-lieu/Ca_Phe_Red_FIT_Coffee/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md).
+
+- **Nguồn quan sát:** bản sao bài Facebook mang tên HT Slim - Bí Kíp Giữ Dáng, hiển thị 23/04/2026, đã ghi hồ sơ 22/11; **chưa xác minh bài Facebook gốc, âm thanh, video**, chưa có kết quả Shopee trực tiếp đáng tin từ lượt 10:00 23/11. Chỉ học cơ chế đặt áp lực kết quả nhanh, mốc thời gian, ưu đãi và CTA, không xem lời hứa giảm cân/giảm thèm ăn là công dụng xác nhận của Mộc Tâm.
+- **Quy tắc mới 23/11 (Issue #24/#25):** trong **lời thoại nháp sau khi người dùng chọn và điền form**, có thể học góc sức khỏe/quảng cáo đối thủ; những **cụm công dụng tham khảo** được đề xuất phải gạch chân `<u>...</u>` và giải thích một lần ở đầu bài. Người dùng tự rà soát và chốt; không biến lời hứa giảm Xkg hay hiệu quả điều trị béo phì thành sự thật.
+- **Không thay 5 ý tưởng đang chờ chọn.** Bước tiếp theo vẫn là người dùng chọn một số, nhận form 5 ô trống và điền form, sau đó mới có bản đầy đủ. Không tự gửi bản nghiên cứu thô cho AI Caption hay tạo ảnh/video.
