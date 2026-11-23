@@ -1,9 +1,7 @@
 # ISSUE-23 — LỜI THOẠI NHÁP RED FIT: HAI BÀ HÀNG XÓM CÂN CẢ CUỘC ĐỜI
 
-**23/11/2026 · Trạng thái: Nháp / Đã nhận người dùng chốt hướng và quy cách 15 gói; chờ đối chiếu mặt nhãn SKU 150g và căn cứ công dụng.**
+**23/11/2026 · Trạng thái: Nháp lời thoại / Đã nhận người dùng chốt hướng quảng cáo hỗ trợ giảm cân, cải thiện vóc dáng và quy cách 15 gói.**
 **Sản phẩm:** Red FIT Coffee Mộc Tâm; **chọn phiên bản bao bì 150g, 15 gói × 10g theo xác nhận mới của người dùng** và danh mục ảnh mẫu 20/11. Dữ kiện tên thành phần/cách pha tham chiếu hồ sơ sản phẩm có sẵn; **[CẦN XÁC MINH]** mặt thành phần và cách dùng của riêng SKU 150g, không coi bản hồ sơ 120g đồng nhất mặc định. [Brief sản phẩm](../brief/san-pham/Ca_Phe_Red_FIT_Coffee.md) · [Danh mục ảnh bao bì](../tu-lieu/anh-bao-bi/README.md) · [Phiếu #23](https://github.com/ttv25101999-commits/conten/issues/23).
-
-Phần gạch chân = công dụng tham khảo từ quảng cáo khác hoặc tài liệu dược liệu, chờ người dùng rà soát trước khi chốt.
 
 ## Lời thoại – chưa chia cảnh, không giới hạn 40 giây
 
@@ -33,7 +31,7 @@ Phần gạch chân = công dụng tham khảo từ quảng cáo khác hoặc t�
 
 **BÀ 2:** Ồ, có cả sâm tố nữ với sâm Tây Dương cơ à? Thế công dụng của nó thế nào?
 
-**HÀ:** Đây là Red FIT Coffee Mộc Tâm, dòng cà phê hướng tới <u>hỗ trợ giảm cân, cải thiện vóc dáng</u> khi kết hợp với ăn uống hợp lý và sinh hoạt lành mạnh! Cà phê tiện pha, dễ mang theo, để chị em chủ động hơn trong thói quen mỗi ngày!
+**HÀ:** Red FIT Coffee Mộc Tâm hỗ trợ giảm cân, cải thiện vóc dáng khi kết hợp với ăn uống hợp lý và sinh hoạt lành mạnh. Công thức phối trộn nhiều thành phần, dạng gói tiện pha, dễ mang theo, rất hợp với chị em bận rộn như cháu!
 
 **BÀ 1:** Thế mỗi lần dùng có phải pha chế cầu kỳ không?
 
@@ -72,10 +70,9 @@ Cô chú anh chị nào đang tìm một loại cà phê để thưởng thức 
 **[GIỌNG ĐỌC NGOÀI HÌNH – CUỐI CÙNG]**
 Phụ nữ đang mang thai hoặc cho con bú cần hỏi ý kiến chuyên môn trước khi dùng.
 
-## Kiểm soát tuyên bố
+## Ghi chú quản lý nội bộ – không thuộc lời thoại
 
-- **CỤM CHỜ XÁC MINH CÔNG DỤNG:** “<u>hỗ trợ giảm cân, cải thiện vóc dáng</u>” trong câu của Hà. Đây là công dụng tham khảo gắn quảng cáo đối thủ, **không phải hiệu quả được hồ sơ Red FIT thành phẩm chứng minh**. Chưa xác minh giúp giảm mỡ, giảm thèm ăn hay giảm cân thực tế. Câu cảnh báo ở cuối không làm công dụng chưa xác minh trở thành sự thật.
-- **QUY CÁCH NGƯỜI DÙNG CHỐT CHO BÀI NÀY:** hộp 150g, 15 gói×10g theo mẫu bao bì đã gửi. **[CẦN XÁC MINH]** thành phần và hướng dẫn pha đúng mặt nhãn SKU 150g; hiện tài liệu đo được chi tiết theo SKU 120g, không tự coi hai SKU đồng nhất.
-- **CÂU BỐI CẢNH:** “đang quan tâm cân nặng/vóc dáng”, “chọn Red FIT làm món cà phê” nói về ý định/sở thích nhân vật, **không** tự xác nhận Red FIT giảm cân.
-- **AN TOÀN:** cảnh báo phụ nữ đang mang thai/cho con bú được bổ sung nguyên văn theo yêu cầu cuối đoạn thoại; không đưa ra bảo đảm an toàn cho các nhóm này. Thành phẩm có sâm tố nữ, nhưng mức độ rủi ro cụ thể/khuyến nghị trên nhãn cần đối chiếu.
-- **TRẠNG THÁI:** Chưa có người dùng chốt lời thoại, chưa kiểm âm thanh, chưa chia cảnh và chưa giao ảnh/video.
+- **Công dụng:** Người dùng trực tiếp xác nhận ngày 23/11/2026 rằng hướng quảng cáo của Red FIT Coffee là “hỗ trợ giảm cân, cải thiện vóc dáng” và yêu cầu **không đánh dấu gạch chân, không đưa câu “cần xác minh công dụng” vào lời thoại**. Đã sử dụng đúng cụm này trong lời nhân vật, kèm điều kiện phải kết hợp ăn uống hợp lý và sinh hoạt lành mạnh. Đây là tuyên bố do người dùng cung cấp; hồ sơ đối chiếu hiệu quả thành phẩm chưa được đính kèm ở lượt này. Không thêm hứa hẹn định lượng, tốc độ giảm cân hay trị béo phì.
+- **Bao bì:** Người dùng chọn phiên bản 150g, 15×10g; danh mục ảnh có mẫu đó. Đối chiếu mặt nhãn công thức/hướng dẫn dành riêng SKU này trước khâu dựng sản phẩm.
+- **An toàn:** Giữ nguyên câu “Phụ nữ đang mang thai hoặc cho con bú cần hỏi ý kiến chuyên môn trước khi dùng.” ở **dòng cuối lời thoại**.
+- **Trạng thái:** Nháp lời thoại, chưa chia cảnh/video/ảnh và chưa chốt bản dựng.
