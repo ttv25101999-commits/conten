@@ -17,4 +17,4 @@
 
 **Quy tắc mới:** Khi viết bản nháp, **có thể sử dụng thông điệp tham khảo** để xây nỗi đau, hook, lập luận và CTA, nhưng cụm công dụng dùng từ quảng cáo khác hoặc tài liệu dược liệu phải <u>gạch chân như thế này</u> để người dùng rà soát. Không thêm nhãn dài trên từng câu; định nghĩa gạch chân một lần ở đầu bài. Thông tin Đông y về nguyên liệu không mặc nhiên là hiệu quả điều trị của thành phẩm. Đề xuất không thay đổi brief chính thức hoặc quyết định đăng.
 
-**Đầu vào cho AI:** [Từ điển chung](../../../Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/01_Tu_Dien_Thanh_Phan.md) · [Quy tắc giao AI Kịch bản](../../../Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/02_Chuyen_Giao_AI_Kich_Ban.md).
+**Đầu vào cho AI:** [Từ điển chung](../../Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/01_Tu_Dien_Thanh_Phan.md) · [Quy tắc giao AI Kịch bản](../../Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/02_Chuyen_Giao_AI_Kich_Ban.md).

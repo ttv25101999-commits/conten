@@ -28,6 +28,6 @@
 
 ## Từ điển chung
 
-- [31 nguyên liệu/chất liệu, công năng truyền thống, dinh dưỡng và nguồn web](01_Tu_Dien_Thanh_Phan.md)
+- [34 nguyên liệu/chất liệu, công năng truyền thống, dinh dưỡng và nguồn web](01_Tu_Dien_Thanh_Phan.md)
 - [Mẫu gạch chân + bản giao AI Nội dung/Kịch bản](02_Chuyen_Giao_AI_Kich_Ban.md)
 - Các hồ sơ theo sản phẩm giữ nguồn riêng và nối tới danh mục quảng cáo cũ trên GitHub; **không ghi đè brief sản phẩm**, không thay lời quảng cáo thành sự thật của nhãn.

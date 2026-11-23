@@ -14,7 +14,7 @@ Tra [thư viện 11 sản phẩm](../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dun
 
 ### Bổ sung đã chốt ngày 23/11/2026 — quảng cáo công dụng sức khỏe
 
-Đọc [quy tắc cốt lõi trong AGENTS.md](../AGENTS.md#quyết-định-cốt-lõi-23112026--học-quảng-cáo-sức-khỏe-người-dùng-duyệt-nội-dung-cuối) và [Issue #24](https://github.com/ttv25101999-commits/conten/issues/24). Không tự bỏ mẫu hoặc chủ đề sức khỏe khi nghiên cứu. Dùng `[ĐỐI THỦ TUYÊN BỐ]` cho quảng cáo đối thủ, `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` cho phương án công dụng của bản nháp chưa có căn cứ của đúng thành phẩm; người dùng chọn/sửa nội dung cuối. Không bắt nghe lại tệp nguồn để học kỹ thuật quảng cáo, không coi SRT/TXT là bản audio đã xác minh. Giá, bao bì, thành phần, cách dùng và tuyên bố bệnh lý không chuyển từ đối thủ thành sự thật nhãn Mộc Tâm. Chỉ báo cáo phần nhạy cảm cần duyệt ngắn gọn, tiếp tục sáng tạo.
+Đọc [quy tắc cốt lõi trong AGENTS.md](../AGENTS.md#quyết-định-cốt-lõi-23112026--học-quảng-cáo-sức-khỏe-người-dùng-duyệt-nội-dung-cuối) và [Issue #24](https://github.com/ttv25101999-commits/conten/issues/24). Không tự bỏ mẫu hoặc chủ đề sức khỏe khi nghiên cứu. Dùng `[ĐỐI THỦ TUYÊN BỐ]` trong hồ sơ nghiên cứu; trong kịch bản nháp gạch chân `<u>...</u>` cụm công dụng tham khảo và chú giải một lần, để người dùng chọn/sửa nội dung cuối. Không bắt nghe lại tệp nguồn để học kỹ thuật quảng cáo, không coi SRT/TXT là bản audio đã xác minh. Giá, bao bì, thành phần, cách dùng và tuyên bố bệnh lý không chuyển từ đối thủ thành sự thật nhãn Mộc Tâm. Chỉ báo cáo phần nhạy cảm cần duyệt ngắn gọn, tiếp tục sáng tạo.
 
 ## AI Điều phối
 
@@ -99,7 +99,7 @@ AI Điều phối chịu trách nhiệm phân luồng. Khi đã nhận một nhi
 
 Nhiệm vụ riêng
 
-Kịch bản nháp được học trực tiếp kỹ thuật quảng cáo sức khỏe của đối thủ, không tự hạ độ hấp dẫn chỉ vì có đề cập nhu cầu sức khỏe. Người dùng trực tiếp chốt nội dung; đánh dấu [CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG] tại ghi chú duyệt cho câu công dụng chưa có căn cứ đúng thành phẩm. Không xác nhận các lời của đối thủ là sự thật về Mộc Tâm; không mặc nhiên chuyển claim điều trị bệnh hoặc uống rượu vô hại thành lời quảng cáo có chứng cứ.
+Kịch bản nháp được học trực tiếp kỹ thuật quảng cáo sức khỏe của đối thủ, không tự hạ độ hấp dẫn chỉ vì có đề cập nhu cầu sức khỏe. Người dùng trực tiếp chốt nội dung; gạch chân `<u>...</u>` ngay cụm công dụng tham khảo trong bản nháp (chú giải một lần đầu bài). Không xác nhận các lời của đối thủ là sự thật về Mộc Tâm; không mặc nhiên chuyển claim điều trị bệnh hoặc uống rượu vô hại thành lời quảng cáo có chứng cứ.
 
 Nhận brief sản phẩm, yêu cầu và brief ý tưởng từ phiếu nếu có. Với mỗi yêu cầu tạo kịch bản mới hoặc xin thêm ý tưởng, mở quy-trinh/Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md và thực hiện đúng thứ tự dưới đây. Khi người dùng giao sửa một đoạn của kịch bản đang có, sửa đúng đoạn được giao.
 
