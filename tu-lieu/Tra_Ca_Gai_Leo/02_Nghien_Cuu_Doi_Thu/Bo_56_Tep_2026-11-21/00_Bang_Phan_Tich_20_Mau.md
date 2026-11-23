@@ -8,6 +8,8 @@ Nguồn: **20 tệp phương tiện (19 MP4, 1 MP3)**, **18 SRT + 18 TXT**; khô
 
 **Quy tắc đọc 23/11:** AI Nội dung và AI Kịch bản có thể dùng ngay cách kể, cảm xúc và nhịp nói mô tả trong bảng; không cần người dùng duyệt lại từng tệp. Không coi nội dung phụ đề là transcript đã xác minh hoặc nguồn chứng thực hiệu quả sức khỏe. Xem [hướng dẫn sử dụng](README.md#quyết-định-sử-dụng-ngay--23112026).**
 
+**HƯỚNG DẪN MỚI 23/11 — [Issue #24](https://github.com/ttv25101999-commits/conten/issues/24):** Không bỏ mẫu/hook/cơ chế thuyết phục về sức khỏe khỏi nghiên cứu; giữ [ĐỐI THỦ TUYÊN BỐ], phân tích tính hấp dẫn của lời hứa, phản đối và cảm xúc, đề xuất cách kể phù hợp. Người dùng tự tổng hợp duyệt bản cuối. Nếu đề xuất công dụng cho Mộc Tâm chưa có căn cứ sản phẩm, gắn [CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]; không khẳng định đã được chứng minh. Các lời SRT vẫn là nguồn người dùng cung cấp, chưa nghe kiểm audio.
+
 ## Ma trận 20 mẫu
 
 | Mã / phương tiện | Thời lượng | Nhãn nhìn thấy | Hook/nhu cầu từ SRT (chưa xác thực âm thanh) | [QUAN SÁT] hành động trên khung trích | Kiểu kể & CTA | Cảnh báo |

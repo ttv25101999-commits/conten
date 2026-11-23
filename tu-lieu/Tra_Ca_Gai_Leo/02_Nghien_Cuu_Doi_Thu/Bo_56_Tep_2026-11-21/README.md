@@ -4,6 +4,10 @@
 
 Đây là **kho tri thức có thể đọc trên GitHub** để AI Nội dung và AI Kịch bản tra cứu, **không phải việc đã huấn luyện lại mô hình AI**.
 
+## QUYẾT ĐỊNH CỐT LÕI BỔ SUNG — 23/11/2026
+
+Theo [Issue #24](https://github.com/ttv25101999-commits/conten/issues/24): người dùng là người duyệt tổng hợp và chỉnh các tuyên bố công dụng ở bản kịch bản cuối. **Các mẫu có lời quảng cáo sức khỏe vẫn là nguồn học có giá trị**, không tự loại khỏi danh sách vì có tuyên bố sức khỏe mạnh; AI Nội dung và AI Kịch bản học cách xây nỗi lo, chứng minh/giải thích, cảm xúc và CTA. Công dụng đối thủ ghi [ĐỐI THỦ TUYÊN BỐ]; nếu đưa đề xuất vào bản nháp Mộc Tâm mà chưa có căn cứ đúng thành phẩm, ghi [CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]. Không yêu cầu người dùng đối chiếu từng audio; không tự coi lời quảng cáo là chứng cứ thành phẩm.
+
 ## QUYẾT ĐỊNH SỬ DỤNG NGAY — 23/11/2026
 
 **Người dùng đã xác nhận:** Không cần kiểm duyệt lại từng tệp, không phải nghe xác minh lời SRT với âm thanh trước khi AI khác khai thác. **Trạng thái vận hành: SẴN SÀNG THAM KHẢO**, cho AI Nội dung và AI Kịch bản sử dụng ngay hồ sơ và các mẫu KB/CG đã lưu trên `main`. Đây là quyết định về **quy trình duyệt nguồn tham khảo**, **không** phải xác nhận phụ đề chính xác với tiếng nói, không biến lời trong video thành sự thật về thành phẩm và không phải kết quả huấn luyện lại mô hình.

@@ -48,6 +48,19 @@ Dùng tên ở cột đầu của bảng dưới đây khi giao và nhận việ
 
 ## Tiêu chí biên tập cho mọi sản phẩm
 
+### Quyết định cốt lõi 23/11/2026 — học quảng cáo sức khỏe, người dùng duyệt nội dung cuối
+
+Chỉ đạo đã được người dùng chốt tại [Issue #24](https://github.com/ttv25101999-commits/conten/issues/24); áp dụng cho toàn bộ kho và các khâu nghiên cứu, ý tưởng, kịch bản, điều phối khi khai thác quảng cáo tham khảo.
+
+1. **Không loại bỏ nguồn hoặc góc kể chỉ vì quảng cáo đề cập sức khỏe.** Nghiên cứu giữ đầy đủ tuyên bố công dụng, nỗi đau, nhu cầu, phản đối, nhịp thuyết phục, hình ảnh, hook, chuyển cảm xúc và CTA từ mẫu; phân tích vì sao cách quảng cáo đó thu hút. Với nguồn người dùng cung cấp, SRT/TXT được dùng ngay để **học cách viết/quảng cáo**, kể cả khi chưa nghe đối chiếu, nhưng phải ghi tình trạng nguồn rõ ràng.
+2. **Công dụng trong quảng cáo đối thủ là `[ĐỐI THỦ TUYÊN BỐ]`**, không tự đánh giá là vô căn cứ chỉ vì do đối thủ nói, cũng **không tự coi là chứng cứ khoa học cho thành phẩm Mộc Tâm**. Có thể phân tích và đề xuất áp dụng *cơ chế lập luận/góc tiếp cận*; không đưa giá, thành phần, liều dùng, chứng nhận, hiệu quả điều trị của sản phẩm khác thành dữ kiện xác nhận của Mộc Tâm.
+3. **Ở bản ý tưởng/kịch bản nháp**, AI có thể khai thác trực diện mối quan tâm sức khỏe và trình bày **phương án công dụng đề xuất để người dùng lựa chọn hoặc chỉnh sửa**. Phần nào chưa có căn cứ tương ứng trên brief của đúng thành phẩm phải ghi `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` ở ghi chú duyệt/bàn giao; không gọi là “đã xác minh”. Không biến tác dụng chữa bệnh, phòng bệnh hoặc khả năng tránh tác hại rượu bia thành sự thật được khẳng định nếu thiếu căn cứ.
+4. **Người dùng trực tiếp tổng hợp, rà soát và quyết định sửa/chốt kịch bản cuối trước khi công bố.** AI không yêu cầu người dùng nghe lại toàn bộ video hay tự duyệt từng mẫu. Chỉ đưa cho người dùng danh sách ngắn các câu công dụng cần quyết định, có nguồn tham chiếu và phương án diễn đạt; tiếp tục làm phần sáng tạo đủ dữ kiện, không tự dừng toàn bộ công việc vì thiếu xác minh một tuyên bố.
+5. **Đầu ra và quyền truy cập giữ nguyên:** AI Nội dung/AI Kịch bản đọc kho nghiên cứu và bản chuyển giao; AI Caption mặc định chỉ nhận cặp brief sản phẩm/video, không trộn nguyên văn quảng cáo đối thủ vào brief tối thiểu. Mẫu tham khảo/đề xuất không tự trở thành sản phẩm đã công bố hay nội dung được phép đăng; chỉ ghi “Đã chốt” sau khi có quyết định tương ứng.
+
+**Tác động:** thay cách *khai thác tư liệu và duyệt bản nháp*, không thay thông số sản phẩm đã đối chiếu, không miễn giới hạn an toàn, không đồng nghĩa mọi công dụng sức khỏe ngoài thị trường đã được kiểm nghiệm cho cùng công thức.
+
+
 - Bám hoàn cảnh sử dụng cụ thể và chi tiết có căn cứ của từng sản phẩm. Dùng tình huống và hành động để dẫn vào điểm chính, chọn cách kể phù hợp với brief và kênh.
 - **Yêu cầu tạo kịch bản mới.** AI Kịch bản đưa đúng 5 ý tưởng ngắn, chờ người dùng chọn, gửi form ô trống để người dùng điền, rồi viết chi tiết sau khi nhận form. Mỗi ý tưởng có tên và 1–2 câu mô tả. Với bài mới, dùng luồng này cả khi người dùng đã gửi mẫu hoặc cốt truyện. Câu “làm số 3” xác nhận ý tưởng. Lượt trả lời ngay sau lựa chọn chỉ có form 5 ô trống. Chờ người dùng gửi phần điền rồi mới viết. [Luồng 5 ý tưởng và form trống](quy-trinh/Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md#năm-ý-tưởng-và-form-trống)
 - **Phạm vi viết sáng tạo.** Bỏ tiêu chí duyệt sàn khỏi khâu AI Kịch bản. Người dùng tự quyết định tinh chỉnh và đăng bài. Nhân vật, vóc dáng, trang phục và giọng thoại theo yêu cầu sáng tạo, trong giới hạn an toàn của hệ thống. Dữ kiện về sản phẩm thật theo brief có nguồn.
