@@ -39,6 +39,12 @@ Nguồn: tra cứu trực tiếp các trang YHCT, bệnh viện, SKĐS và các 
 | **Maltodextrin** | Phụ liệu | Carbohydrate dùng tạo nền và hỗ trợ công nghệ phối trộn. | Không mặc định sản phẩm không đường/giảm cân. | Nguồn về công năng Đông y riêng: chưa ghi nhận; chỉ mô tả vai trò thành phần theo nhãn. |
 | **Bột kem không sữa (non-dairy creamer)** | Phụ liệu | Tạo vị béo và cảm giác miệng của đồ uống hòa tan. | Non-dairy creamer không đồng nghĩa không có thành phần gây dị ứng; đọc nhãn thực tế. | Nguồn về công năng Đông y riêng: chưa ghi nhận; chỉ mô tả vai trò thành phần theo nhãn. |
 
+| **Gạo lứt đen** | Ngũ cốc nghiên cứu dinh dưỡng | Anthocyanin, polyphenol trong gạo đen; câu chuyện hạt rang. | Không đánh đồng nếp cẩm/gạo nếp đen; chưa định lượng chất chiết trong nước pha. | [Nghiên cứu anthocyanin hạt đen](https://pmc.ncbi.nlm.nih.gov/articles/PMC11283079/) |
+| **Đậu đen** | Thực phẩm / YHCT | Theo YHCT: thanh nhiệt, bổ can thận, bổ huyết. | “Bổ thận” truyền thống không phải trị bệnh thận; không suy hiệu quả từ một túi trà. | [SKĐS – đậu đen](https://suckhoedoisong.vn/5-cach-dung-dau-den-thanh-nhiet-giai-doc-169260718194748561.htm) |
+| **Mè đen / vừng đen** | Thực phẩm / YHCT | Theo YHCT: bổ can thận, dưỡng huyết, nhuận tràng; sesamin/sesamolin trong hạt mè. | Không có chứng cứ nước trà giúp đảo ngược bạc tóc hoặc đủ liều của bài thuốc. | [SKĐS – mè đen](https://suckhoedoisong.vn/vung-den-bo-than-huyet-nhuan-trang-169142461.htm); [PMC – lignan mè](https://pmc.ncbi.nlm.nih.gov/articles/PMC7914952/) |
+| **Hắc kỷ tử** | Thảo mộc / nghiên cứu nguyên liệu | Thường nghiên cứu ở loài Lycium ruthenicum với anthocyanin; nhà bán liên hệ dưỡng nhan. | Chưa xác thực loài và lượng chiết đúng gói, không đồng nhất kỷ tử đỏ. | [PMC – tổng quan hắc kỷ tử](https://pmc.ncbi.nlm.nih.gov/articles/PMC11550641/) |
+| **Dâu tằm (tang thầm)** | Quả / YHCT | Theo YHCT: bổ can thận, dưỡng huyết, sinh tân, nhuận tràng. | Không suy kết quả mọc tóc/đen tóc ở thành phẩm. | [Vinmec – Tang thầm](https://www.vinmec.com/vie/bai-viet/vi-thuoc-tang-tham-nhung-dieu-can-biet-vi) |
+
 ## Bản chất công dụng và dùng bản nháp
 
 **Ví dụ định dạng:** “Rau má, đậu xanh được nhắc tới trong Đông y với cách nói <u>thanh nhiệt</u>.” Đây là **góc truyền thông từ nguyên liệu**, không phải chứng minh uống một gói thành phẩm sẽ thay thế điều trị hoặc chữa bệnh. Cụm gạch chân chỉ để **người dùng rà soát**, không phải kết luận đúng/sai tuyệt đối.

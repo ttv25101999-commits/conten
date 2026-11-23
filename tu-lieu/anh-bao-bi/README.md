@@ -16,8 +16,12 @@
 | Bột Sen | 12 gói × 15 g, 180 g | Hộp ngang nền kem, hình lá sen, củ sen và hạt sen. | Chờ tệp tải lên |
 | Trà Cà Gai Leo Mộc Tâm | 30 gói × 3 g, 90 g | Hộp nâu vàng viền cam. Có ảnh hộp thật, mặt thành phần và mặt mã vạch. [Brief và nguồn đối chiếu](../../brief/san-pham/Tra_Ca_Gai_Leo.md) | [Mẫu nhãn từ hồ sơ tự công bố, trang 9](tra-ca-gai-leo/nhan-trong-ho-so-trang-09.jpg). Ảnh chụp gốc chờ tải lên |
 
+| Trà Ngũ Hắc Premium | **20 gói × 5g, 100g** | Hộp đen ánh vàng, logo Mộc Tâm. Nhãn hộp Sunrise Beauty **02/SUNRISE/2025**, PDF Mộc Tâm **11/MỘC TÂM/2026** khác phiên bản. [Brief](../../brief/san-pham/Tra_Ngu_Hac.md) | [Danh mục 12 ảnh/PDF](tra-ngu-hac/DANH_MUC_NGUON_ANH_2026-11-23.md); bản nhị phân chưa sao lưu GitHub |
+
 ## Đối chiếu khi sử dụng
 
 - Tra đúng tên và quy cách. Những mặt nhãn hoặc chữ không đọc rõ trên ảnh cần ảnh cận bổ sung khi nhiệm vụ phụ thuộc vào chúng.
 - **Red FIT 150 g và 120 g.** Ảnh gửi đợt này ghi 15 gói × 10 g. Hồ sơ bản thử `VIDEO-REDFIT-001` dùng 12 gói × 10 g theo ảnh hộp thật và hồ sơ đã đối chiếu. Ảnh hộp 120 g dùng trong bộ ảnh đã bàn giao có thể mở tại [danh mục ảnh sàn Red FIT](../../san-xuat/red-fit-coffee/anh-san/DANH_MUC_ANH.md).
 - Dùng ảnh để đối chiếu phiên bản nhìn thấy. Với thông tin phụ thuộc vào hàng đang bán, đối chiếu ảnh nhãn hiện hành và brief trước khi chốt dữ kiện.
+
+- **Ngũ Hắc:** phải phân biệt TCB **02/SUNRISE/2025** trong ảnh và **11/MỘC TÂM/2026** ở PDF; không chuyển tỷ lệ 85/5/4/3/3 sang hộp thực tế nếu chưa xác nhận. [Đối chiếu](../Tra_Ngu_Hac/01_Thong_Tin_San_Pham/Doi_Chieu_Nguon_Anh_PDF_2026-11-23.md).

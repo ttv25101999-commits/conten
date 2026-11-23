@@ -10,7 +10,7 @@ Sáu vai trò chính thức gồm AI Điều phối, AI Nghiên cứu, AI Nội 
 
 ### Cập nhật toàn danh mục và quy ước gạch chân — 23/11/2026 (Issue #25)
 
-Tra [thư viện 11 sản phẩm](../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/README.md) trước khi khai thác công dụng nguyên liệu theo Đông y. **Trong bản nháp AI Nội dung/Kịch bản:** dùng ngôn ngữ quảng cáo và công dụng tham khảo để đề xuất góc kể, **gạch chân chính cụm công dụng tham khảo bằng `<u>...</u>`** để người dùng đọc và rà soát; đầu bài chú giải một lần. **Không còn lặp** `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` cho từng câu, nhưng ở hồ sơ nguồn vẫn phân biệt công dụng YHCT/nghiên cứu nguyên liệu/lời quảng cáo và dữ kiện đã đối chiếu đúng thành phẩm. AI Caption chỉ nhận cặp brief như trước. Chưa có nhãn công thức thì không bịa liều, loài, công dụng của sản phẩm.
+Tra [thư viện 12 sản phẩm](../tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/README.md) trước khi khai thác công dụng nguyên liệu theo Đông y. **Trong bản nháp AI Nội dung/Kịch bản:** dùng ngôn ngữ quảng cáo và công dụng tham khảo để đề xuất góc kể, **gạch chân chính cụm công dụng tham khảo bằng `<u>...</u>`** để người dùng đọc và rà soát; đầu bài chú giải một lần. **Không còn lặp** `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` cho từng câu, nhưng ở hồ sơ nguồn vẫn phân biệt công dụng YHCT/nghiên cứu nguyên liệu/lời quảng cáo và dữ kiện đã đối chiếu đúng thành phẩm. AI Caption chỉ nhận cặp brief như trước. Chưa có nhãn công thức thì không bịa liều, loài, công dụng của sản phẩm.
 
 ### Bổ sung đã chốt ngày 23/11/2026 — quảng cáo công dụng sức khỏe
 

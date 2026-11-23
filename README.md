@@ -34,3 +34,7 @@ GitHub là nơi cập nhật chính. Sửa đúng file theo vai trò, ghi rõ ng
 
 
 Bắt đầu bằng [AGENTS.md](AGENTS.md) và [lệnh của từng AI](quy-trinh/LENH_CHO_CAC_AI.md). Xem [quy tắc bàn giao](AGENTS.md#phiếu-giao-việc-và-brief-ý-tưởng) và [mẫu phiếu GitHub](.github/ISSUE_TEMPLATE/giao-viec.md).
+
+## Bổ sung sản phẩm 23/11/2026
+
+- **Trà Ngũ Hắc Premium:** [brief hộp 100g/20×5g](brief/san-pham/Tra_Ngu_Hac.md), [hồ sơ thành phần, quảng cáo và bàn giao](tu-lieu/Tra_Ngu_Hac/README.md). Ảnh hộp thực tế mang TCB 02/SUNRISE/2025, PDF Mộc Tâm mang TCB 11/MỘC TÂM/2026. Đã đưa vào tác vụ theo dõi quảng cáo hàng giờ. Thư viện công dụng hiện có **12 nhóm sản phẩm**.

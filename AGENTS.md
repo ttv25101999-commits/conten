@@ -48,9 +48,9 @@ Dùng tên ở cột đầu của bảng dưới đây khi giao và nhận việ
 
 ## Tiêu chí biên tập cho mọi sản phẩm
 
-### Quy ước 23/11/2026 — 11 sản phẩm, gạch chân công dụng tham khảo (Issue #25)
+### Quy ước 23/11/2026 — toàn danh mục, gạch chân công dụng tham khảo (Issue #25, bổ sung #27)
 
-**Thay quy trình ghi nhãn ở bản nháp:** áp dụng **tất cả sản phẩm Mộc Tâm** (không chỉ Trà Cà Gai Leo). AI Nghiên cứu tổng hợp công năng từng thành phần từ Đông y, dinh dưỡng, nghiên cứu hiện đại **và quảng cáo tham khảo**, gắn nguồn ở [thư viện công dụng](tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/README.md). Không tự mặc định y học cổ truyền trên vị thuốc là hiệu quả của thành phẩm phối trộn; nếu thiếu thành phần/loài/bộ phận dùng, không điền thay.
+**Thay quy trình ghi nhãn ở bản nháp:** áp dụng **tất cả sản phẩm Mộc Tâm**, gồm [Trà Ngũ Hắc Premium](brief/san-pham/Tra_Ngu_Hac.md) (không chỉ Trà Cà Gai Leo). AI Nghiên cứu tổng hợp công năng từng thành phần từ Đông y, dinh dưỡng, nghiên cứu hiện đại **và quảng cáo tham khảo**, gắn nguồn ở [thư viện công dụng](tu-lieu/Chien_Luoc_Quang_Cao_Chung/Cong_Dung_Tham_Khao_Dong_Y_2026-11-23/README.md). Không tự mặc định y học cổ truyền trên vị thuốc là hiệu quả của thành phẩm phối trộn; nếu thiếu thành phần/loài/bộ phận dùng, không điền thay.
 
 - **AI Nội dung, AI Kịch bản:** được tham khảo và đề xuất các **công dụng tham khảo từ nhà quảng cáo khác** làm góc sáng tạo trong bản nháp để người dùng trực tiếp rà soát. **Bất cứ cụm công dụng tham khảo nào đưa vào lời thoại bản nháp thì gạch chân nguyên cụm với `<u>nội dung</u>`.** Trên đầu bản nháp ghi 1 dòng duy nhất: “Phần gạch chân = công dụng tham khảo từ quảng cáo khác hoặc tài liệu dược liệu, chờ người dùng rà soát trước khi chốt”. Không lặp nhãn dài `[CẦN NGƯỜI DÙNG DUYỆT CÔNG DỤNG]` cho từng câu nữa. **Đây là quy ước hiển thị, không phải xác nhận bằng chứng.**
 - **Dữ kiện có nguồn:** khi đã là tuyên bố công dụng được phép và có bằng chứng cho đúng thành phẩm, không tự gạch chân như loại “tham khảo”. Nếu là lời đối thủ/dân gian thì trong **hồ sơ nghiên cứu** vẫn lưu nguồn và phân biệt loại bằng chứng; trong **kịch bản nháp** chỉ cần gạch chân để giảm chữ kiểm duyệt.

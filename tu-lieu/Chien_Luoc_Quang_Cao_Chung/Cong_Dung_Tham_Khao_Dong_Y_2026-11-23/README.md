@@ -1,4 +1,4 @@
-# THƯ VIỆN CÔNG DỤNG THAM KHẢO — 11 SẢN PHẨM MỘC TÂM
+# THƯ VIỆN CÔNG DỤNG THAM KHẢO — 12 SẢN PHẨM MỘC TÂM
 
 **23/11/2026 · Phiếu [#25](https://github.com/ttv25101999-commits/conten/issues/25) · Trạng thái:** Đã lập bản nghiên cứu và sẵn sàng làm tư liệu sáng tạo; dữ kiện nhãn phải lấy từ brief hiện hành, những sản phẩm chưa có brief không được suy công thức.
 
@@ -26,8 +26,10 @@
 | Trà Phan Tả Diệp Mộc Tâm | Chưa có brief thành phần chi tiết/nhãn chính thức | [Mở hồ sơ](../../Tra_Phan_Ta_Diep/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) | [CẦN XÁC MINH] |
 | Trà Đinh Lăng Mộc Tâm | Chưa có brief thành phần chi tiết/nhãn chính thức | [Mở hồ sơ](../../Tra_Dinh_Lang/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) | [CẦN XÁC MINH] |
 
+| Trà Ngũ Hắc Premium Mộc Tâm / Sunrise Beauty | Hộp 100g/20×5g; PDF khác chủ thể/số TCB | [Hồ sơ công dụng](../../Tra_Ngu_Hac/01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) | [Brief](../../../brief/san-pham/Tra_Ngu_Hac.md) |
+
 ## Từ điển chung
 
-- [34 nguyên liệu/chất liệu, công năng truyền thống, dinh dưỡng và nguồn web](01_Tu_Dien_Thanh_Phan.md)
+- [39 nguyên liệu/chất liệu, công năng truyền thống, dinh dưỡng và nguồn web](01_Tu_Dien_Thanh_Phan.md)
 - [Mẫu gạch chân + bản giao AI Nội dung/Kịch bản](02_Chuyen_Giao_AI_Kich_Ban.md)
 - Các hồ sơ theo sản phẩm giữ nguồn riêng và nối tới danh mục quảng cáo cũ trên GitHub; **không ghi đè brief sản phẩm**, không thay lời quảng cáo thành sự thật của nhãn.
