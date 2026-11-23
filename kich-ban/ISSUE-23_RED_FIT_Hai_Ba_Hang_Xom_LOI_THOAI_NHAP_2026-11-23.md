@@ -1,7 +1,7 @@
 # ISSUE-23 — LỜI THOẠI NHÁP RED FIT: HAI BÀ HÀNG XÓM CÂN CẢ CUỘC ĐỜI
 
-**23/11/2026 · Trạng thái: Nháp / Chờ đối chiếu SKU, xác minh công dụng và người dùng chốt.**
-**Sản phẩm:** Red FIT Coffee Mộc Tâm; dùng hồ sơ phiên bản tham chiếu hộp 120g/12 gói×10g, không lẫn bản dựng 150g/15 gói. [Brief](../brief/san-pham/Ca_Phe_Red_FIT_Coffee.md). [Phiếu #23](https://github.com/ttv25101999-commits/conten/issues/23).
+**23/11/2026 · Trạng thái: Nháp / Đã nhận người dùng chốt hướng và quy cách 15 gói; chờ đối chiếu mặt nhãn SKU 150g và căn cứ công dụng.**
+**Sản phẩm:** Red FIT Coffee Mộc Tâm; **chọn phiên bản bao bì 150g, 15 gói × 10g theo xác nhận mới của người dùng** và danh mục ảnh mẫu 20/11. Dữ kiện tên thành phần/cách pha tham chiếu hồ sơ sản phẩm có sẵn; **[CẦN XÁC MINH]** mặt thành phần và cách dùng của riêng SKU 150g, không coi bản hồ sơ 120g đồng nhất mặc định. [Brief sản phẩm](../brief/san-pham/Ca_Phe_Red_FIT_Coffee.md) · [Danh mục ảnh bao bì](../tu-lieu/anh-bao-bi/README.md) · [Phiếu #23](https://github.com/ttv25101999-commits/conten/issues/23).
 
 Phần gạch chân = công dụng tham khảo từ quảng cáo khác hoặc tài liệu dược liệu, chờ người dùng rà soát trước khi chốt.
 
@@ -13,7 +13,7 @@ Phần gạch chân = công dụng tham khảo từ quảng cáo khác hoặc t�
 
 **BÀ 1:** Nghe đâu dạo này nó đang tìm cách giảm cân đấy. Không biết có làm nên trò trống gì không!
 
-**HÀ:** Cháu chào hai bác! Sáng ra chưa kịp ăn gì mà hai bác đã mang cân ra cân cả cuộc đời cháu rồi à?
+**HÀ:** Ơ, hai bác đang nói cháu đấy à? Chuyện nhà cháu mà hai bác còn thuộc hơn cả chồng cháu cơ à!
 
 **BÀ 2:** Ơ, con Hà! Bác đang nói chuyện vui thôi. Mà công nhận cháu tăng cân thật đấy!
 
@@ -31,15 +31,13 @@ Phần gạch chân = công dụng tham khảo từ quảng cáo khác hoặc t�
 
 **HÀ:** Đặc biệt ở công thức phối trộn đấy bác! Có cà phê hòa tan, cacao, củ dền, sâm tố nữ và sâm Tây Dương.
 
-Trong mỗi gói 10 gam, theo hồ sơ sản phẩm có 800 miligam cà phê hòa tan, 150 miligam cacao, cùng 100 miligam mỗi loại củ dền, sâm tố nữ và sâm Tây Dương.
+**BÀ 2:** Ồ, có cả sâm tố nữ với sâm Tây Dương cơ à? Thế công dụng của nó thế nào?
 
-**BÀ 2:** Ồ, có cả sâm tố nữ với sâm Tây Dương cơ à? Thế người ta giới thiệu công dụng của nó thế nào?
-
-**HÀ:** Red FIT được quảng cáo theo hướng <u>hỗ trợ kiểm soát cân nặng, cải thiện vóc dáng</u>. Nhưng muốn theo đuổi mục tiêu đó thì vẫn phải kết hợp ăn uống hợp lý và sinh hoạt lành mạnh, chứ không phải uống cà phê rồi muốn ăn gì cũng được đâu bác!
+**HÀ:** Đây là Red FIT Coffee Mộc Tâm, dòng cà phê hướng tới <u>hỗ trợ giảm cân, cải thiện vóc dáng</u> khi kết hợp với ăn uống hợp lý và sinh hoạt lành mạnh! Cà phê tiện pha, dễ mang theo, để chị em chủ động hơn trong thói quen mỗi ngày!
 
 **BÀ 1:** Thế mỗi lần dùng có phải pha chế cầu kỳ không?
 
-**HÀ:** Không hề! Bản hộp cháu đang dùng có 12 gói nhỏ, mỗi gói 10 gam.
+**HÀ:** Không hề! Bản hộp cháu đang dùng có 15 gói nhỏ, mỗi gói 10 gam, tổng 150 gam một hộp.
 
 Muốn uống nóng thì pha một gói với khoảng 40 đến 60 mililit nước nóng, khuấy đều.
 
@@ -76,8 +74,8 @@ Phụ nữ đang mang thai hoặc cho con bú cần hỏi ý kiến chuyên môn
 
 ## Kiểm soát tuyên bố
 
-- **CỤM CHỜ XÁC MINH CÔNG DỤNG:** “<u>hỗ trợ kiểm soát cân nặng, cải thiện vóc dáng</u>” trong câu của Hà. Đây là công dụng tham khảo gắn quảng cáo đối thủ, **không phải hiệu quả được hồ sơ Red FIT thành phẩm chứng minh**. Chưa xác minh giúp giảm mỡ, giảm thèm ăn hay giảm cân thực tế. Câu cảnh báo ở cuối không làm công dụng chưa xác minh trở thành sự thật.
-- **DỮ KIỆN NHÃN ĐÃ CÓ NGUỒN:** thành phần, định lượng mỗi gói, hướng dẫn pha theo brief sản phẩm 120g/12×10g; vẫn phải khóa SKU hiện hành đang bán vì ảnh dựng khác 150g/15×10g.
+- **CỤM CHỜ XÁC MINH CÔNG DỤNG:** “<u>hỗ trợ giảm cân, cải thiện vóc dáng</u>” trong câu của Hà. Đây là công dụng tham khảo gắn quảng cáo đối thủ, **không phải hiệu quả được hồ sơ Red FIT thành phẩm chứng minh**. Chưa xác minh giúp giảm mỡ, giảm thèm ăn hay giảm cân thực tế. Câu cảnh báo ở cuối không làm công dụng chưa xác minh trở thành sự thật.
+- **QUY CÁCH NGƯỜI DÙNG CHỐT CHO BÀI NÀY:** hộp 150g, 15 gói×10g theo mẫu bao bì đã gửi. **[CẦN XÁC MINH]** thành phần và hướng dẫn pha đúng mặt nhãn SKU 150g; hiện tài liệu đo được chi tiết theo SKU 120g, không tự coi hai SKU đồng nhất.
 - **CÂU BỐI CẢNH:** “đang quan tâm cân nặng/vóc dáng”, “chọn Red FIT làm món cà phê” nói về ý định/sở thích nhân vật, **không** tự xác nhận Red FIT giảm cân.
 - **AN TOÀN:** cảnh báo phụ nữ đang mang thai/cho con bú được bổ sung nguyên văn theo yêu cầu cuối đoạn thoại; không đưa ra bảo đảm an toàn cho các nhóm này. Thành phẩm có sâm tố nữ, nhưng mức độ rủi ro cụ thể/khuyến nghị trên nhãn cần đối chiếu.
 - **TRẠNG THÁI:** Chưa có người dùng chốt lời thoại, chưa kiểm âm thanh, chưa chia cảnh và chưa giao ảnh/video.
