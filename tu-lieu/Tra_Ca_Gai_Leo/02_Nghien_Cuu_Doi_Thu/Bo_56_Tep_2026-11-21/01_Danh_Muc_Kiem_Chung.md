@@ -1,5 +1,7 @@
 # Danh mục 56 nguồn và mốc phụ đề
 
+**[SẴN SÀNG THAM KHẢO 23/11/2026]** Người dùng bỏ yêu cầu xác minh audio thủ công trước khi AI khác sử dụng. Các trạng thái “chưa nghe kiểm” trong bảng bên dưới là **thuộc tính độ tin cậy của nguồn**, không phải yêu cầu chờ xử lý và không chặn tham khảo. Không thay nội dung hay mốc thời gian các tệp gốc.
+
 Nhận 21/11/2026; 19 MP4 + 1 MP3 + 18 SRT + 18 TXT. Nguồn: tệp được người dùng tải trực tiếp. **[CHƯA XÁC MINH] URL bài đăng, tài khoản, ngày đăng, tương tác và caption của toàn bộ mẫu.**
 
 | Mã | Tệp video/audio gốc | Độ dài | Bản lời | Số cue SRT | Mốc SRT cuối | Tình trạng | Nguồn truy cập |

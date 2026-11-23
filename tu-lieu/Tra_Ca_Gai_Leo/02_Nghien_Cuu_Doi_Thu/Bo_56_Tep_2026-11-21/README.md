@@ -1,8 +1,18 @@
 # Kho 56 tệp mẫu – Trà Cà Gai Leo (21/11/2026)
 
-**Issue:** [#13](https://github.com/ttv25101999-commits/conten/issues/13) · **Người giao:** người dùng trực tiếp tải lên 56 tệp · **Vai trò:** AI Nghiên cứu · **Trạng thái:** Chờ đối chiếu âm thanh/nguồn xuất bản.
+**Issue:** [#13](https://github.com/ttv25101999-commits/conten/issues/13) · **Người giao:** người dùng trực tiếp tải lên 56 tệp · **Vai trò:** AI Nghiên cứu · **Trạng thái:** **SẴN SÀNG THAM KHẢO theo chỉ đạo 23/11/2026**; chi tiết xác minh âm thanh/nguồn xuất bản vẫn được ghi riêng, không chặn khai thác.
 
 Đây là **kho tri thức có thể đọc trên GitHub** để AI Nội dung và AI Kịch bản tra cứu, **không phải việc đã huấn luyện lại mô hình AI**.
+
+## QUYẾT ĐỊNH SỬ DỤNG NGAY — 23/11/2026
+
+**Người dùng đã xác nhận:** Không cần kiểm duyệt lại từng tệp, không phải nghe xác minh lời SRT với âm thanh trước khi AI khác khai thác. **Trạng thái vận hành: SẴN SÀNG THAM KHẢO**, cho AI Nội dung và AI Kịch bản sử dụng ngay hồ sơ và các mẫu KB/CG đã lưu trên `main`. Đây là quyết định về **quy trình duyệt nguồn tham khảo**, **không** phải xác nhận phụ đề chính xác với tiếng nói, không biến lời trong video thành sự thật về thành phẩm và không phải kết quả huấn luyện lại mô hình.
+
+- **Dùng ngay:** bảng 20 mẫu (hook/phong cách/kịch tính/dẫn chuyện/demo/CTA), 18 cặp SRT+TXT để tham khảo nhịp và câu văn, hình quan sát đã phân tích. **Không cần gửi lại cho người dùng để kiểm tra.**
+- **Dùng có giới hạn:** SRT/TXT là lời được người dùng cung cấp, *chưa nghe đối chiếu*; lỗi tự động nhận dạng, thiếu phụ đề hoặc khác nhãn vẫn giữ nhãn như cũ. CG-02/CG-19 chưa có transcript: chỉ khai thác phần thực sự quan sát được; CG-05/06/20 phụ đề không phủ toàn clip.
+- **Dữ kiện sản phẩm:** chỉ dùng [brief chính thức Trà Cà Gai Leo 90g](../../../../brief/san-pham/Tra_Ca_Gai_Leo.md) cho thành phần, khối lượng, cách pha; giá/ưu đãi hiện hành và công dụng trị bệnh không suy ra từ mẫu. [Bảng rủi ro](02_Kiem_Soat_Rui_Ro.md) vẫn áp dụng.
+- **Bàn giao:** [bản dành cho AI Kịch bản](../../03_Chuyen_Giao_AI_Bien_Kich/Bo_56_Tep_2026-11-21.md) là tài liệu vào đầu tiên. AI Nội dung/AI Kịch bản có thể tự chọn mẫu từ đó theo việc được giao, không chờ phiên âm hoặc người dùng duyệt từng clip. AI Caption chỉ nhận đúng brief sản phẩm và brief video đã viết, không đọc dữ liệu đối thủ thô theo mặc định.
+- **Để sau, không chặn:** nếu sau này cần dẫn nguyên văn lời thoại từ một video cụ thể, làm khớp khẩu hình/thời gian chính xác, xác nhận nguồn xuất bản hoặc sao lưu MP4/MP3 trực tiếp trên GitHub, thực hiện riêng khi phát sinh yêu cầu. **Không có yêu cầu bắt buộc** người dùng quay lại xem 56 file.
 
 ## Tài liệu
 - [Bảng phân tích 20 mẫu và cảnh báo](00_Bang_Phan_Tich_20_Mau.md).

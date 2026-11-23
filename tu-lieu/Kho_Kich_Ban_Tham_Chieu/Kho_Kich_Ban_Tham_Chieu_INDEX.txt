@@ -27,4 +27,4 @@ Trạng thái: chờ đối chiếu văn bản với từng video/audio; không 
 BỔ SUNG 21/11/2026 — TRÀ CÀ GAI LEO MỘC TÂM / 56 FILE NGƯỜI DÙNG TẢI LÊN
 CG-01…CG-20 | 19 MP4 + 1 MP3 + 18 SRT + 18 TXT | Phân tích 20 mẫu, 36 bản SRT/TXT nguyên văn; MP4/MP3 gốc chưa upload GitHub | tu-lieu/Tra_Ca_Gai_Leo/02_Nghien_Cuu_Doi_Thu/Bo_56_Tep_2026-11-21/README.md
 Bản chuyển giao sàng lọc: tu-lieu/Tra_Ca_Gai_Leo/03_Chuyen_Giao_AI_Bien_Kich/Bo_56_Tep_2026-11-21.md
-Phiếu: https://github.com/ttv25101999-commits/conten/issues/13 | Chờ đối chiếu audio với SRT, nguồn bài đăng, giá và claim; dùng brief 90g chính thức.
+Phiếu: https://github.com/ttv25101999-commits/conten/issues/13 | 23/11/2026: SẴN SÀNG CHO AI NỘI DUNG/KỊCH BẢN học phong cách, không phải nghe duyệt từng clip; SRT chưa xác minh audio, nguồn bài đăng/giá/claim không coi là dữ kiện. Dùng brief 90g chính thức.

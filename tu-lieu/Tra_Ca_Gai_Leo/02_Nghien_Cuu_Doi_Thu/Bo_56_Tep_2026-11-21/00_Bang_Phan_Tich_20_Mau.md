@@ -1,10 +1,12 @@
 # Bảng bóc tách 20 mẫu Trà Cà Gai Leo — 56 tệp người dùng gửi
 
-**Ngày 21/11/2026 · Issue [#13](https://github.com/ttv25101999-commits/conten/issues/13) · Trạng thái: Chờ đối chiếu âm thanh gốc.**
+**Ngày 21/11/2026 · Issue [#13](https://github.com/ttv25101999-commits/conten/issues/13) · Trạng thái khai thác: **SẴN SÀNG THAM KHẢO theo chỉ đạo 23/11/2026**; lời SRT vẫn chưa đối chiếu audio.**
 
 Nguồn: **20 tệp phương tiện (19 MP4, 1 MP3)**, **18 SRT + 18 TXT**; không có liên kết bài đăng/tài khoản/ngày đăng nên **không xác nhận nguồn xuất bản**. Các nhận xét hình là [QUAN SÁT] trên **4 khung ảnh trích lần lượt ~13%, 39%, 65%, 89%** của từng video, không phải kiểm tra mọi khung. SRT là văn bản **người dùng giao**, có mốc thời gian nhưng **chưa nghe đối chiếu** với từng giọng nói. Do đó câu mở trong bảng là *diễn ý từ SRT*, không phải trích dẫn âm thanh đã chứng thực.
 
 **Đích đúng phiên bản:** [Brief Trà Cà Gai Leo Mộc Tâm 90g, 30×3g](../../../../brief/san-pham/Tra_Ca_Gai_Leo.md) — thành phần cà gai leo/an xoa/xạ đen/cỏ ngọt 33/33/33/1, pha 200–250mL ở 95–100°C trong 7–10 phút. Các video khác nhãn/dạng không được dùng làm hình bao bì hay bằng chứng thành phẩm.
+
+**Quy tắc đọc 23/11:** AI Nội dung và AI Kịch bản có thể dùng ngay cách kể, cảm xúc và nhịp nói mô tả trong bảng; không cần người dùng duyệt lại từng tệp. Không coi nội dung phụ đề là transcript đã xác minh hoặc nguồn chứng thực hiệu quả sức khỏe. Xem [hướng dẫn sử dụng](README.md#quyết-định-sử-dụng-ngay--23112026).**
 
 ## Ma trận 20 mẫu
 
