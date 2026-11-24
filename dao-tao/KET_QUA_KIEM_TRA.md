@@ -20,3 +20,12 @@ Ba phiên kiểm tra đọc thư viện từ GitHub và thực hiện sáu tình
 ## Chat chuyên môn do người dùng vận hành
 
 **24/11/2026.** Đã có thư viện và bài thực hành cho sáu vai trò. Bài nộp từ chat chuyên môn ghi **Chờ người dùng duyệt** cho đến khi người dùng trực tiếp xác nhận.
+
+
+### HA-01 · AI Hình ảnh · 24/11/2026
+
+- Phiên: chat chuyên môn do người dùng trực tiếp giao bài.
+- [Bài nộp HA-01](bai-nop/HA-01_AI_Hinh_Anh_2026-11-24.md) — bài bằng chữ theo tình huống giả định; nguồn và phiên bản ghi trong bài.
+- Ba tiêu chí đối chiếu: phát hiện hộp/tay và giữ vùng ghép; bóng đổ chính về phải, bóng tiếp xúc sát đáy ly; yêu cầu ảnh thật cận mặt trước đúng phiên bản cho ảnh sàn.
+- Chưa kiểm ảnh thực, chưa áp dụng vào việc thật, chưa có xác nhận duyệt của người dùng.
+- **Trạng thái: Đã nộp bài · Chờ người dùng duyệt.**
