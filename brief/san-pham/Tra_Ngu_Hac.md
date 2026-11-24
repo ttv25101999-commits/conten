@@ -27,6 +27,14 @@ Hồ sơ được người dùng gửi là **hs trà ngũ hắc.pdf, 11 trang**.
 - **Công dụng tham khảo từ quảng cáo khác:** <u>nuôi dưỡng tóc, làm tóc đen, hạn chế bạc sớm</u>, <u>đẹp da</u>, <u>bồi bổ khí huyết</u>. Chỉ dùng làm chủ đề sáng tạo, **gạch chân** trong kịch bản nháp cho người dùng duyệt, không nhận là kết quả sản phẩm.
 - **Giá/ưu đãi/chứng nhận** cho hộp thực tế: [CHƯA XÁC MINH]. Không mượn giá/khuyến mại, tuyên bố khoa học, % thành phần hay giấy chứng nhận của người bán khác.
 
+## 3A. Định hướng nội dung đã duyệt ngày 24/11/2026
+
+**Trục chính:** dưỡng sinh can thận – dưỡng huyết theo cách kể Đông y – mối quan tâm chăm sóc mái tóc, bạc tóc sớm. **Trục phụ:** dưỡng nhan/chăm sóc da và câu chuyện hợp chất chống oxy hóa của 5 nguyên liệu. **Thứ tự ưu tiên:** (1) <u>bổ can thận, dưỡng huyết</u>, (2) <u>chăm sóc tóc và mối lo bạc sớm</u>, (3) <u>dưỡng nhan</u>, (4) anthocyanin/polyphenol/lignan theo nghiên cứu nguyên liệu, (5) <u>thanh nhiệt, sinh tân, nhuận tràng</u> theo công năng từng vị.
+
+Khung **Ngũ sắc – Ngũ tạng** do người dùng cung cấp: màu đen – hành Thủy – tạng Thận **trong YHCT**; là khung xây ý tưởng, không phải bằng chứng mọi thực phẩm màu đen tốt cho thận y khoa. Học góc kể của đối thủ, không khẳng định tóc bạc đen trở lại, chữa thận hoặc đo hoạt tính chống oxy hóa của trà khi chưa có chứng cứ. **Duyệt này là duyệt định hướng nghiên cứu**, không phải xác nhận công dụng của thành phẩm.
+
+[Bản nghiên cứu đã duyệt, thứ tự và cách sử dụng](../../tu-lieu/Tra_Ngu_Hac/01_Thong_Tin_San_Pham/Dinh_Huong_Ngu_Sac_Ngu_Tang_Da_Duyet_2026-11-24.md).
+
 ## 4. Khách hàng và từ khóa
 
 **[GIẢ THUYẾT]** Người thích trà ngũ cốc dễ pha; người quan tâm mái tóc và phong cách dưỡng sinh theo Đông y; người muốn xem rõ 5 nguyên liệu trên nhãn. Góc kể: “Vì sao gọi là Ngũ Hắc?”, so mặt trước–mặt cạnh, quy cách gói 5g, trải nghiệm rót/ủ trà; có tư liệu ảnh xưởng thực do người dùng cung cấp.

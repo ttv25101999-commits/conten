@@ -10,6 +10,8 @@
 | Hắc kỷ tử | Nghiên cứu về *Lycium ruthenicum* nhấn vào anthocyanin và polyphenol; quảng cáo tham khảo thường nói <u>dưỡng nhan</u> | [Tổng quan hắc kỷ tử](https://pmc.ncbi.nlm.nih.gov/articles/PMC11550641/); chưa có định danh loài trong hộp và hàm lượng chiết |
 | Dâu tằm | Quả chín (tang thầm) theo YHCT: <u>bổ can ích thận, dưỡng huyết, sinh tân dịch, nhuận tràng</u> | [Vinmec tang thầm](https://www.vinmec.com/vie/bai-viet/vi-thuoc-tang-tham-nhung-dieu-can-biet-vi); không suy ra đảo ngược tóc bạc từ sản phẩm |
 
+**ĐỊNH HƯỚNG ĐÃ DUYỆT 24/11/2026:** Trục chính <u>bổ can thận, dưỡng huyết</u> (YHCT của từng nguyên liệu) và mối quan tâm <u>chăm sóc mái tóc, bạc tóc sớm</u> (góc quảng cáo tham khảo); trục phụ <u>dưỡng nhan</u>, nghiên cứu anthocyanin/polyphenol/lignan. Ưu tiên giải thích từ thành phần, không lấy học thuyết màu sắc làm minh chứng tác dụng thành phẩm. [Xem toàn bộ định hướng đã duyệt](Dinh_Huong_Ngu_Sac_Ngu_Tang_Da_Duyet_2026-11-24.md).
+
 **Góc quảng cáo đối thủ:** lời hứa <u>chăm sóc tóc, giảm tóc bạc sớm, nuôi dưỡng tóc bóng khỏe</u>, <u>đẹp da, bồi bổ khí huyết</u> có trong các mô tả của nơi bán khác; lưu làm **cơ chế quảng cáo tham khảo**, không phải bằng chứng thành phẩm.
 
 **Lưu ý phiên bản:** PDF 11/MỘC TÂM/2026 có tỷ lệ 85/5/4/3/3; hộp ảnh 02/SUNRISE/2025 chưa có tài liệu tỷ lệ. Không tự công bố số % cho hộp đang chụp.

@@ -4,6 +4,7 @@
 
 - [Brief hộp thực tế 100g, 20×5g](../../brief/san-pham/Tra_Ngu_Hac.md)
 - [Đối chiếu 12 ảnh thực tế với PDF 11 trang](01_Thong_Tin_San_Pham/Doi_Chieu_Nguon_Anh_PDF_2026-11-23.md)
+- **[Định hướng Ngũ sắc – Ngũ tạng đã duyệt 24/11/2026](01_Thong_Tin_San_Pham/Dinh_Huong_Ngu_Sac_Ngu_Tang_Da_Duyet_2026-11-24.md)**
 - [Đông y/dinh dưỡng theo 5 thành phần](01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md)
 - [8 nguồn quảng cáo tham khảo](02_Nghien_Cuu_Doi_Thu/Nguon_Quang_Cao_2026-11-23.md)
 - [Bản giao AI Kịch bản](03_Chuyen_Giao_AI_Bien_Kich/Ban_Giao_Ngu_Hac_2026-11-23.md)
