@@ -201,3 +201,8 @@ Theo [Issue #25](https://github.com/ttv25101999-commits/conten/issues/25), lấy
 ### Trà Ngũ Hắc Premium — bổ sung sản phẩm thứ 12 ngày 23/11/2026 (Issue #27)
 
 Người dùng đã gửi 12 JPEG bao bì/xưởng và PDF 11 trang. **Hộp Sunrise Beauty 100g/20×5g** ghi 02/SUNRISE/2025; **PDF Mộc Tâm 2026** ghi 11/MỘC TÂM/2026 và 85/5/4/3/3. Chưa ghép hai công bố thành cùng một phiên bản. [Brief](../brief/san-pham/Tra_Ngu_Hac.md); [đối chiếu nguồn](../tu-lieu/Tra_Ngu_Hac/01_Thong_Tin_San_Pham/Doi_Chieu_Nguon_Anh_PDF_2026-11-23.md); [8 nguồn quảng cáo](../tu-lieu/Tra_Ngu_Hac/02_Nghien_Cuu_Doi_Thu/Nguon_Quang_Cao_2026-11-23.md); [bàn giao Kịch bản](../tu-lieu/Tra_Ngu_Hac/03_Chuyen_Giao_AI_Bien_Kich/Ban_Giao_Ngu_Hac_2026-11-23.md). Tác vụ theo dõi đối thủ đã bổ sung Trà Ngũ Hắc, vẫn chạy hằng giờ và bắt buộc tìm riêng Facebook/Shopee. Công dụng tham khảo được gạch chân cho người dùng duyệt; kho công dụng nay **12 sản phẩm, 39 nguyên liệu/phụ liệu**.
+
+
+### 24/11/2026 — Quy trình ảnh sàn Mộc Tâm V3 (đã được người dùng duyệt)
+
+[Quy trình ảnh sàn V3](./Quy_Trinh_Anh_San_Moc_Tam_V3_2026-11-24.md) là nguồn chuyên môn hiện hành cho bộ 9+3: khóa bao bì, toàn bộ bố cục/khung chữ, thứ tự 9 ảnh (ảnh 5 công dụng từng vị, ảnh 9 công dụng tổng quát), combo 2/3/mua 4 tặng 1, duyệt mẫu và bộ 1 trước khi nhân rộng, tối đa 4 MB/ảnh. Ghi chú kiểm duyệt ở hồ sơ nội bộ/chat; công dụng thiếu căn cứ báo người dùng bổ sung. Không thay đổi luồng ảnh video hay ảnh bìa.
