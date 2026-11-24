@@ -1,6 +1,6 @@
 # LƯỢT TÌM QUẢNG CÁO TRÀ NGŨ HẮC — 23/11/2026
 
-**Phiếu #27 · SKU ảnh người dùng:** Trà Ngũ Hắc Premium Mộc Tâm/Sunrise Beauty 100g, 20×5g. **Tác vụ theo dõi quảng cáo hàng giờ** đã thêm từ khóa Trà Ngũ Hắc, vẫn tìm riêng Facebook và Shopee mỗi lượt, xoay vòng 12 nhóm.
+**Phiếu #27 · SKU ảnh người dùng:** Trà Ngũ Hắc Premium Mộc Tâm 100g, 20×5g. **Tác vụ theo dõi quảng cáo hàng giờ** đã thêm từ khóa Trà Ngũ Hắc, vẫn tìm riêng Facebook và Shopee mỗi lượt, xoay vòng 12 nhóm.
 
 **Tổng hợp thực kiểm:** **8 nguồn/URL** ghi nhận; **2 trang có thể mở trực tiếp nội dung chữ (Thảo Mộc Quán và danh mục Shopee)**, **6 nguồn còn lại ở mức chỉ mục tìm kiếm/tiêu đề**. Không có video được xác minh hình/âm thanh, không có transcript, không có caption video được xác minh. TikTok Notes là bài viết được lập chỉ mục, KHÔNG phải video. Không có ngày đăng hay tương tác xác minh cho các video.
 

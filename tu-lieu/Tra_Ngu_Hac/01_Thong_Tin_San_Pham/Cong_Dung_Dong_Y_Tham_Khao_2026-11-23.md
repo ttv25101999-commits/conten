@@ -1,6 +1,6 @@
 # CÔNG DỤNG THAM KHẢO 5 THÀNH PHẦN — TRÀ NGŨ HẮC
 
-23/11/2026 · Phiếu #27 · theo ảnh hộp thực tế Sunrise Beauty/Mộc Tâm 100g. Áp dụng quy tắc **gạch chân cụm công dụng tham khảo** ở lời thoại nháp cho người dùng duyệt. Không đồng nhất công năng nguyên liệu/bài thuốc với hiệu quả của một túi trà 5g.
+23/11/2026 · Phiếu #27 · theo ảnh hộp thực tế Mộc Tâm 100g. Áp dụng quy tắc **gạch chân cụm công dụng tham khảo** ở lời thoại nháp cho người dùng duyệt. Không đồng nhất công năng nguyên liệu/bài thuốc với hiệu quả của một túi trà 5g.
 
 | Thành phần | Công năng YHCT / nội dung dinh dưỡng để tham khảo | Chứng cứ và giới hạn |
 |---|---|---|

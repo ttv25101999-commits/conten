@@ -9,4 +9,4 @@
 - [Bản giao AI Kịch bản](03_Chuyen_Giao_AI_Bien_Kich/Ban_Giao_Ngu_Hac_2026-11-23.md)
 - [Chỉ mục ảnh nguồn](../anh-bao-bi/tra-ngu-hac/DANH_MUC_NGUON_ANH_2026-11-23.md)
 
-**Hai TCB không được đánh đồng:** hộp thật Sunrise Beauty số 02/SUNRISE/2025 và hồ sơ Mộc Tâm số 11/MỘC TÂM/2026. Tỷ lệ 85/5/4/3/3 chỉ xuất hiện trong PDF, không xác minh riêng cho hộp Sunrise. JPG/PDF gốc chưa được đưa lên GitHub.
+**Hai TCB không được đánh đồng:** hộp thật số 02/SUNRISE/2025 và hồ sơ Mộc Tâm số 11/MỘC TÂM/2026. Tỷ lệ 85/5/4/3/3 chỉ xuất hiện trong PDF, không xác minh riêng cho hộp thực tế. JPG/PDF gốc chưa được đưa lên GitHub.
