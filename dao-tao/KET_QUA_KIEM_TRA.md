@@ -29,3 +29,12 @@ Ba phiên kiểm tra đọc thư viện từ GitHub và thực hiện sáu tình
 - Ba tiêu chí đối chiếu: phát hiện hộp/tay và giữ vùng ghép; bóng đổ chính về phải, bóng tiếp xúc sát đáy ly; yêu cầu ảnh thật cận mặt trước đúng phiên bản cho ảnh sàn.
 - Người dùng trực tiếp xác nhận bài viết HA-01: “được rồi duyệt” ngày 24/11/2026, 09:43 giờ Việt Nam. **Trạng thái bài viết HA-01: Đạt bài.**
 - Kiểm ứng dụng thực tế ngay sau đó: người dùng kết luận “không đạt” ba ảnh mẫu Trà Ngũ Hắc vì AI tự vẽ lại bao bì. **Ứng dụng vào việc thật: Không đạt**, không được ghi đã áp dụng thành công. Xem [ghi nhận tại phiếu #28](https://github.com/ttv25101999-commits/conten/issues/28#issuecomment-7120584071). Phạm vi duyệt bài viết không đồng nghĩa duyệt ảnh sản xuất.
+
+
+### KB-TRAIN-20261124-01 · AI Kịch bản · 24/11/2026
+
+- Phiên: chat AI Kịch bản do người dùng trực tiếp giao bài thực hành KB-01 đến KB-07 theo giáo trình nâng cao.
+- [Bài nộp đã được duyệt phiên bản](bai-nop/KB-TRAIN-20261124-01_AI_Kich_Ban_2026-11-24.md) — gồm bảy bài mô phỏng và ghi chú nguồn, phiên bản hộp Trà Ngũ Hắc Premium 100g.
+- Người dùng xác nhận **“duyệt”** ngày 24/11/2026 đối với bản bài nộp đã trình trong chat. Đã lưu lên GitHub tại commit [2841d3de8561](https://github.com/ttv25101999-commits/conten/commit/2841d3de8561fd308a92d70009d5df870f821bfe).
+- **Trạng thái:** Đã duyệt bản nộp để lưu; **chờ AI Training chấm riêng theo ba tiêu chí từng bài KB-01 đến KB-07**. Chưa có bằng chứng người dùng hoặc AI Training xác nhận kết quả **Đạt bài** cho bộ này.
+- Giới hạn: tình huống mô phỏng bằng văn bản; chưa có đo thời lượng audio thực, video thành phẩm hoặc kết quả thử nghiệm hiệu suất.
