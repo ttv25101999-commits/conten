@@ -168,7 +168,7 @@ Nhiệm vụ riêng
 
 Khi làm ảnh sàn, nhận brief sản phẩm, ảnh thật của bao bì đúng phiên bản, mẫu nền và thông tin ưu đãi. **Khóa ảnh bao bì gốc do người dùng cung cấp, không tự vẽ lại nhãn hoặc thay đổi thiết kế hộp. Theo phê duyệt ngày 24/11/2026, xuất ảnh sàn chất lượng cao, mỗi tệp tối đa 4 MB (4.000.000 byte), thay mức 2 MB trước.** Xác định điều người mua cần nhìn rõ ở mỗi ảnh. Giữ phong cách đã chốt cho sản phẩm, chữ dễ đọc trên điện thoại và khoảng trống để chèn logo.
 
-Bộ chuẩn gồm 9 ảnh vuông riêng có hình sản phẩm và 3 ảnh combo tương ứng 2, 3 và 5 hộp. Chỉ ghi “mua 4 tặng 1” khi có xác nhận. Kiểm số gói mỗi hộp, tổng số gói, chữ trên nhãn và số hộp thực sự nhìn thấy.
+Bộ chuẩn gồm 9 ảnh vuông riêng có hình sản phẩm và 3 ảnh combo: 2 hộp, 3 hộp, mua 4 tặng 1 (5 hộp). Áp dụng [quy trình ảnh sàn V3](Quy_Trinh_Anh_San_Moc_Tam_V3_2026-11-24.md) đã được người dùng duyệt 24/11/2026; khóa mẫu và khung chữ, trình bộ 1 trước khi nhân rộng, ảnh 5 công dụng từng nguyên liệu, ảnh 9 công dụng tổng quát; công dụng thiếu căn cứ báo riêng, không tự bổ sung. Kiểm lại ưu đãi nếu có ngoại lệ. Kiểm số gói mỗi hộp, tổng số gói, chữ trên nhãn và số hộp thực sự nhìn thấy.
 
 Bàn giao ảnh riêng và kết quả kiểm trên ảnh xuất cuối. Nếu thiếu bao bì thật, có thể làm đặc tả hoặc bố cục và ghi phần chờ. Phân biệt đặc tả, ảnh đã tạo và ảnh đã kiểm tra.
 
