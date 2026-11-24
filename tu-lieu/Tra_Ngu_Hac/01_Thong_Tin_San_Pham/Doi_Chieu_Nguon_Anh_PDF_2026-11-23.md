@@ -9,11 +9,13 @@
 | Nhà sản xuất | Mộc Tâm | Mộc Tâm |
 | Số tự công bố | **02/SUNRISE/2025** | **11/MỘC TÂM/2026** |
 | Thành phần | Năm tên: gạo lứt đen, mè đen, đậu đen, dâu tằm, hắc kỷ tử; không thấy tỷ lệ | Trang 2: gạo lứt đen 85%, đậu đen 5%, mè đen 4%, hắc kỷ tử 3%, dâu tằm 3% |
-| Cách hãm | 200–250ml, 95–100°C, 7–10 phút | TCCS trang 8 ghi tương tự |
+| Cách hãm | **250–300 ml**, 95–100°C, 7–10 phút | **200–250 ml**, 95–100°C, 7–10 phút (TCCS trang 8) |
 | Bao bì | Hộp đen ánh vàng hình 5 loại hạt, PREMIUM | Nhãn trang 9 là hình in đen trắng **thiết kế khác** |
 | Lô và kiểm nghiệm | Lô ảnh 14102025, NSX 14/10/2025, HSD 14/10/2027 | Mẫu thử 300g, kết quả 10/01/2026 |
 
 **Kết luận:** Hai bộ nguồn có thông tin cùng nhóm sản phẩm, nhưng **khác số tự công bố**. Chưa có văn bản khẳng định hai hồ sơ đại diện cùng một SKU. Không áp tỷ lệ % và kết quả kiểm nghiệm PDF cho lô trên ảnh thực tế. Không có cơ sở kết luận hồ sơ nào không hợp lệ.
+
+Ngày 24/11/2026, người dùng chốt cách hãm ở cột **Ảnh hộp thật** cho hộp 100 g.
 
 ## Danh mục ảnh đã đọc
 

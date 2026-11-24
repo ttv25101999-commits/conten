@@ -7,7 +7,7 @@
 - **Tên ghi trên mặt trước:** TRÀ NGŨ HẮC PREMIUM; logo Mộc Tâm (bông sen).
 - **Dạng và quy cách:** trà túi lọc **100g/hộp = 20 gói × 5g** (nhìn rõ mặt trước).
 - **Năm nguyên liệu ghi trên hộp:** gạo lứt đen, mè đen, đậu đen, dâu tằm, hắc kỷ tử. Không thấy % của từng thành phần trên nhãn hộp ảnh.
-- **Pha:** hãm một túi lọc trong **200–250ml nước nóng 95–100°C**, ủ **7–10 phút** (mặt cạnh hộp, cũng trùng hướng dẫn PDF trang 8).
+- **Pha theo nhãn hộp 100 g:** Hãm 1 túi lọc trong **250–300 ml nước nóng ở 95–100°C** trong **7–10 phút**. Người dùng chốt dùng hướng dẫn trên hộp ngày 24/11/2026.
 - **Bảo quản:** khô ráo, thoáng mát, tránh nắng; không dùng nếu hết hạn/ẩm mốc/hư hỏng hoặc mẫn cảm thành phần (mặt cạnh).
 - **Sản xuất tại:** Công ty TNHH Sản xuất và Dịch vụ Mộc Tâm, Cụm công nghiệp Biên Hòa, phường Kim Bảng, tỉnh Ninh Bình.
 - **Số TCB trên hộp ảnh:** **02/SUNRISE/2025**; mã vạch nhìn thấy **8936234422207**.
@@ -16,7 +16,7 @@
 
 ## 2. TÀI LIỆU PDF KHÁC SỐ CÔNG BỐ — CHƯA GHÉP CÙNG SKU
 
-Hồ sơ được người dùng gửi là **hs trà ngũ hắc.pdf, 11 trang**. **Trang 1–3** ghi bản tự công bố số **11/MỘC TÂM/2026**, Công ty TNHH Sản xuất và Dịch vụ Mộc Tâm. **Trang 2** ghi công thức **gạo lứt đen 85%, đậu đen 5%, mè đen 4%, hắc kỷ tử 3%, dâu tằm 3%**; thời hạn dùng 24 tháng; nhiều quy cách cho túi lọc/hộp. **Trang 4–8** là TCCS 11:2026/MT ban hành 17/01/2026, trang 8 ghi cách hãm. **Trang 9** có nhãn thiết kế khác mặt hộp thật. **Trang 10–11** là kiểm nghiệm mẫu ghi 300g/hộp, không phải phiếu kiểm trực tiếp cho lô 100g trên ảnh.
+Hồ sơ được người dùng gửi là **hs trà ngũ hắc.pdf, 11 trang**. **Trang 1–3** ghi bản tự công bố số **11/MỘC TÂM/2026**, Công ty TNHH Sản xuất và Dịch vụ Mộc Tâm. **Trang 2** ghi công thức **gạo lứt đen 85%, đậu đen 5%, mè đen 4%, hắc kỷ tử 3%, dâu tằm 3%**; thời hạn dùng 24 tháng; nhiều quy cách cho túi lọc/hộp. **Trang 4–8** là TCCS 11:2026/MT ban hành 17/01/2026. Trang 8 của PDF ghi **200–250 ml nước ở 95–100°C, 7–10 phút** cho hồ sơ này. **Trang 9** có nhãn thiết kế khác mặt hộp thật. **Trang 10–11** là kiểm nghiệm mẫu ghi 300g/hộp, không phải phiếu kiểm trực tiếp cho lô 100g trên ảnh.
 
 **QUY TẮC:** Chỉ dùng tỷ lệ **85/5/4/3/3** khi nêu rõ đó là công thức trong PDF **11/MỘC TÂM/2026**; **không tự gán các tỷ lệ này** cho hộp đang chụp số **02/SUNRISE/2025**. Cần bản tài liệu tương ứng với số công bố trên hộp hoặc văn bản nối hai công bố để khóa phiên bản pháp lý. Không tự tuyên bố hồ sơ nào sai.
 

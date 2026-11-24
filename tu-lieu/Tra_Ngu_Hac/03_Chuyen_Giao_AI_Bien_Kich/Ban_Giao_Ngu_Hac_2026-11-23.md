@@ -2,7 +2,7 @@
 
 **Issue #27 · 23/11/2026 · Chỉ là bàn giao nghiên cứu, chưa phải lệnh viết kịch bản.**
 
-**Dữ kiện khóa theo hộp thật:** 100g = 20 gói ×5g; gạo lứt đen, mè đen, đậu đen, dâu tằm, hắc kỷ tử; 200–250ml nước 95–100°C, 7–10 phút. Mặt hộp đen ánh kim, logo Mộc Tâm. **Số công bố trên hộp thực tế là 02/SUNRISE/2025, khác số 11/MỘC TÂM/2026 trong PDF**. Không tự gán các tỷ lệ % 85/5/4/3/3 của PDF lên SKU ảnh chưa được đối chiếu.
+**Dữ kiện khóa theo hộp thật:** 100g = 20 gói ×5g; gạo lứt đen, mè đen, đậu đen, dâu tằm, hắc kỷ tử; hãm 1 túi lọc trong **250–300 ml nước nóng ở 95–100°C, trong 7–10 phút**, theo chỉ dẫn trên hộp người dùng chốt ngày 24/11/2026. Mặt hộp đen ánh kim, logo Mộc Tâm. **Số công bố trên hộp thực tế là 02/SUNRISE/2025, khác số 11/MỘC TÂM/2026 trong PDF**. Không tự gán các tỷ lệ % 85/5/4/3/3 của PDF lên SKU ảnh chưa được đối chiếu.
 
 **Tài liệu vào:** [brief](../../../brief/san-pham/Tra_Ngu_Hac.md) · [công năng nguyên liệu](../01_Thong_Tin_San_Pham/Cong_Dung_Dong_Y_Tham_Khao_2026-11-23.md) · [8 nguồn quảng cáo, mức truy cập](../02_Nghien_Cuu_Doi_Thu/Nguon_Quang_Cao_2026-11-23.md).
 

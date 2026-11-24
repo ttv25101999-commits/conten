@@ -7,7 +7,7 @@ Người dùng tải trực tiếp 12 ảnh JPEG và PDF hs trà ngũ hắc.pdf 
 | 1 | Mặt trước cầm tay hộp 100g, 20×5g |
 | 2–4 | Hộp xếp trong thùng và trên bàn |
 | 5–8 | Dãy hộp/xưởng đóng gói và túi bạc, cảnh người thao tác |
-| 9 | Mặt cạnh ghi 5 thành phần, hướng dẫn hãm 200–250ml, 95–100°C, 7–10 phút, bảo quản/cảnh báo |
+| 9 | Mặt cạnh ghi 5 thành phần, hướng dẫn hãm 250–300 ml, 95–100°C, 7–10 phút, bảo quản/cảnh báo |
 | 10 | Mặt trước hộp cận |
 | 11 | Mặt cạnh thể hiện nhà sản xuất Mộc Tâm, 02/SUNRISE/2025, mã vạch 8936234422207 và lô ảnh |
 | 12 | Ảnh dựng hộp trên nền kem; không thay ảnh nhãn thật |

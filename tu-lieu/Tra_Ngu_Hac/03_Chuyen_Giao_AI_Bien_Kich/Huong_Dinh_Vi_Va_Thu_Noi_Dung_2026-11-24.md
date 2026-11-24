@@ -23,13 +23,13 @@ Một số trang bán hàng dùng câu chuyện tóc bạc hoặc rụng tóc đ
 - **TikTok.** Thử hai đoạn mở cho cùng một video pha thật. A mở bằng màu nước. B mở bằng cảnh bày năm nguyên liệu và hỏi “Ngũ Hắc gồm những gì?”. Giữ cùng thân bài, lời kêu gọi và hộp sản phẩm. So tỷ lệ giữ chân ở giây thứ 3 và tỷ lệ nhấp vào sản phẩm khi có dữ liệu.
 - **Gian hàng.** Dùng **một hộp 100 g** làm lựa chọn thử. Ảnh đầu có hộp thật, tên và 20 túi × 5 g. Ảnh sau cho thấy năm nguyên liệu, túi thật và ly trà đã hãm. Cân nhắc combo hai hộp sau khi có dữ liệu đơn mua thử và biên lợi nhuận. Giá và ưu đãi chờ thông tin bán hàng nội bộ.
 
-## Đối chiếu trước khi đưa thông số pha lên nội dung
+## Hướng dẫn pha đã chốt theo hộp 100 g
 
 | Dữ kiện | Ảnh cạnh hộp 100 g người dùng gửi | PDF người dùng gửi |
 | --- | --- | --- |
-| Số tự công bố | **02/SUNRISE/2025**. Sunrise Beauty phân phối và chịu trách nhiệm về chất lượng, Mộc Tâm sản xuất theo nhãn. | **11/MỘC TÂM/2026**, Mộc Tâm đứng tên, trang 2. |
+| Số tự công bố | **02/SUNRISE/2025**, Mộc Tâm sản xuất theo nhãn. | **11/MỘC TÂM/2026**, Mộc Tâm đứng tên, trang 2. |
 | Nước hãm | **250–300 ml**. | **200–250 ml**, TCCS trang 8. |
 | Nhiệt độ và thời gian | **95–100°C, 7–10 phút**. | **95–100°C, 7–10 phút**. |
 | Thành phần | Cùng năm tên nguyên liệu, ảnh nhãn không in tỷ lệ. | 85% gạo lứt đen, 5% đậu đen, 4% mè đen, 3% hắc kỷ tử, 3% dâu tằm, trang 2. |
 
-[Brief GitHub hiện hành](../../../brief/san-pham/Tra_Ngu_Hac.md) ghi 200–250 ml cho ảnh hộp. Ảnh cạnh hộp gửi ngày 24/11 cho thấy 250–300 ml. Đánh dấu lượng nước và tỷ lệ phối trộn **[CẦN XÁC MINH]** cho hộp thương mại. Nội dung thử có thể dùng quy cách, tên năm nguyên liệu và cảnh hãm, tạm để lượng nước và tỷ lệ ra ngoài cho đến khi đối chiếu tài liệu đúng mã hộp.
+Ngày 24/11/2026, người dùng chốt cách pha theo mặt cạnh hộp 100 g. Khi minh họa hoặc ghi hướng dẫn pha cho hộp này, dùng **1 túi lọc, 250–300 ml nước ở 95–100°C, hãm 7–10 phút**. Tỷ lệ phối trộn của hộp 100 g vẫn cần đối chiếu theo đúng số tự công bố. [Brief sản phẩm](../../../brief/san-pham/Tra_Ngu_Hac.md)
