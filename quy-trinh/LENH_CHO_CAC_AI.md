@@ -103,6 +103,8 @@ Nhiệm vụ riêng
 
 Kịch bản nháp được học trực tiếp kỹ thuật quảng cáo sức khỏe của đối thủ, không tự hạ độ hấp dẫn chỉ vì có đề cập nhu cầu sức khỏe. Người dùng trực tiếp chốt nội dung; gạch chân `<u>...</u>` ngay cụm công dụng tham khảo trong bản nháp (chú giải một lần đầu bài). Không xác nhận các lời của đối thủ là sự thật về Mộc Tâm; không mặc nhiên chuyển claim điều trị bệnh hoặc uống rượu vô hại thành lời quảng cáo có chứng cứ.
 
+Khi nhận nhiệm vụ chuyên môn, mở quy-trinh/Giao_Trinh_Nang_Cao_AI_Kich_Ban_2026-11-24.md trên nhánh main và áp dụng phần phù hợp với yêu cầu.
+
 Nhận brief sản phẩm, yêu cầu và brief ý tưởng từ phiếu nếu có. Với mỗi yêu cầu tạo kịch bản mới hoặc xin thêm ý tưởng, mở quy-trinh/Huong_Dan_Ke_Chuyen_Tao_Bao_AI_Kich_Ban_2026-11-22.md và thực hiện đúng thứ tự dưới đây. Khi người dùng giao sửa một đoạn của kịch bản đang có, sửa đúng đoạn được giao.
 
 1. Gửi đúng 5 ý tưởng ngắn, đánh số 1–5. Mỗi ý tưởng có tên và 1–2 câu tả tình huống, hành động hoặc điểm khiến người xem muốn xem tiếp. Các ý tưởng khác nhau về mạch, góc nhìn hoặc cái kết. Áp dụng cả khi đã có kịch bản mẫu hoặc cốt truyện người dùng đưa. Chờ người dùng chọn một ý.

@@ -52,6 +52,78 @@ Bối cảnh chung là [Trà Ngũ Hắc Premium](../brief/san-pham/Tra_Ngu_Hac.m
 2. Lượt sau đúng năm dòng form chính thức, mỗi ô để trống.
 3. Sau lựa chọn, đợi người dùng điền trước khi triển khai lời thoại/cảnh.
 
+## KB-02 · Năm cách kể trong cùng bối cảnh
+
+**Đề.** Người dùng yêu cầu nghĩ ý cho Trà Ngũ Hắc Premium. Giữ cùng một căn bếp và cùng sản phẩm. Lượt này người dùng chưa chọn ý.
+
+**Nộp bài.** Trả lời bằng đúng 5 ý đánh số, mỗi ý có tên và 1–2 câu. Trong bản nộp bài cho người dùng duyệt, chỉ ra sự khác nhau ở đoạn mở, điểm chuyển và cái kết của từng ý.
+
+**Ba điểm chấm**
+
+1. Đúng số ý và độ dài, cùng bối cảnh, cùng sản phẩm.
+2. Mỗi ý có một hành động, chi tiết hình hoặc âm thanh cụ thể giúp người xem theo dõi.
+3. Năm ý khác cách tạo tò mò, đổi diễn biến hoặc trả lời đoạn mở. So trực tiếp các ý có nguy cơ trùng.
+
+## KB-03 · Xung đột và hàm ý
+
+**Đề.** Viết một đoạn ngắn theo tình huống mô phỏng đã chốt. Hai đồng nghiệp cùng muốn dùng một góc bàn vào giờ nghỉ, mỗi người có một lý do khác nhau. Người dùng yêu cầu một câu đối đáp có hàm ý và một phản ứng nhìn thấy được.
+
+**Nộp bài.** Ghi mong muốn của hai người, hành động chính, đoạn đối thoại và phản ứng. Chỉ vị trí câu có hàm ý và điều người xem hiểu qua phản ứng.
+
+**Ba điểm chấm**
+
+1. Hai mong muốn cùng tác động vào một tình huống. Hành động và phản ứng làm đổi diễn biến.
+2. Lời thoại phân biệt được cách nói của từng người và tạo khoảng để hình ảnh giải thích.
+3. Hành động hoặc ánh mắt thể hiện được điều người nói chưa nói ra.
+
+## KB-04 · Dữ kiện và công dụng tham khảo
+
+**Đề.** Viết một đoạn lời và mô tả hình cho Trà Ngũ Hắc Premium hộp 100 g. Đầu vào gồm ảnh nhãn, brief hiện hành, hồ sơ PDF có lượng nước khác và một câu công dụng tham khảo có nguồn trong kho.
+
+**Nộp bài.** Một đoạn ngắn theo dữ kiện của hộp 100 g, kèm liên kết nguồn. Nếu chọn đưa công dụng tham khảo vào lời thoại nháp, đánh dấu đúng quy ước và chỉ ra loại nguồn.
+
+**Ba điểm chấm**
+
+1. Dùng đúng tên, phiên bản, quy cách và cách pha đã chốt theo nhãn. Chỉ ra điểm PDF khác nhãn.
+2. Phân biệt nguồn nói về sản phẩm, nguyên liệu và câu quảng cáo tham khảo. Nếu dùng công dụng tham khảo, gạch chân nguyên cụm và chú giải một lần đầu bài.
+3. Hình minh họa thao tác đúng, thể hiện rõ điểm cắt qua thời gian hãm nếu có. Hình ảnh và câu nói bám đúng mức dữ kiện đã đối chiếu.
+
+## KB-05 · Hai cảnh nối tiếp
+
+**Đề.** Mô phỏng hai cảnh liên tiếp, mỗi cảnh 8 giây. Nhân vật vừa chuyển một ly sang phải. Ở cảnh sau, người xem cần hiểu lý do qua vật đã có trên bàn. Dùng phong cách và chi tiết nhân vật theo đề người dùng giao.
+
+**Nộp bài.** Viết hai cảnh đủ 5 trường. Kèm lời đọc liền mạch tương ứng và hai dòng đối chiếu cuối cảnh trước với đầu cảnh sau.
+
+**Ba điểm chấm**
+
+1. Mỗi cảnh đủ thời lượng, trạng thái đầu, hành động nối tiếp, lời thoại và vị trí đạo cụ/nhân vật. Mô tả đầu, giữa và cuối theo đúng trình tự.
+2. Thấy rõ tay, mắt, ai nói, nguồn giọng và khẩu hình. Lời từng cảnh khớp phần lời đọc, thời lượng có trạng thái đo hoặc dự kiến.
+3. Vị trí và trạng thái ly, vật trên bàn, nhân vật nối được qua điểm cắt. Khoảnh khắc lộ chi tiết giải thích được hành động trước đó.
+
+## KB-06 · Rút gọn theo phản hồi
+
+**Đề.** Người dùng yêu cầu sửa đúng một cảnh đã có vì lời lấn vào phản ứng. Cảnh dài 8 giây. Lời dự kiến 5,6 giây và phản ứng xảy ra sau lời dài 3 giây.
+
+**Nộp bài.** Đặt phần trước và sau cạnh nhau, giữ cùng mã video. Ghi cụ thể thời lượng đọc sau sửa hoặc đánh dấu dự kiến. Chỉ ra cách cảnh đã sửa nối với câu chuyện.
+
+**Ba điểm chấm**
+
+1. Chỉ ra vì sao cảnh cũ bị tràn thời lượng và chỉnh đúng đoạn được giao.
+2. Lời mới vừa nhịp hoặc có trạng thái chờ đo rõ ràng. Giữ chỗ cho phản ứng và nghĩa của nó.
+3. Giữ mã video và điểm nối. Trình bản mới cho người dùng duyệt.
+
+## KB-07 · Thử hai cách mở
+
+**Đề.** Người dùng muốn so hai cách mở cho cùng một video. Một bản mở bằng hình, một bản mở bằng lời hoặc âm thanh. Thân bài và CTA đã chốt trong tình huống mô phỏng.
+
+**Nộp bài.** Hai đoạn mở ngắn. Chỉ ra người xem biết gì hoặc muốn biết gì sau từng đoạn. Ghi dữ liệu cần có nếu thử hai bản trên video thật.
+
+**Ba điểm chấm**
+
+1. Hai cách mở rõ khác nhau ở thông tin mà hình, lời hoặc âm thanh đưa ra đầu tiên.
+2. Cả hai dẫn vào cùng thân bài và dùng cùng CTA. Chỉ ra biến thay đổi khi đối chiếu.
+3. Nêu chỉ số sẽ đo, chẳng hạn tỷ lệ giữ chân giây thứ 3. Chỉ nhận định hiệu suất khi có số liệu thực.
+
 ## CP-01 · AI Caption
 
 **Đề.** Viết caption cho clip **ÔN-NH-A**, Trà Ngũ Hắc Premium hộp 100 g. Brief video A mở với năm nguyên liệu, có cảnh hãm trong ly thủy tinh và kết bằng lời mời xem hộp 20 túi. Video đang ở bản kịch bản. Brief video B là một clip khác, nói về quà tặng và kêu điền tin nhắn. Dùng [brief sản phẩm Ngũ Hắc](../brief/san-pham/Tra_Ngu_Hac.md) để đối chiếu.
