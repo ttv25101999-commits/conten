@@ -1,8 +1,17 @@
-# Tài liệu đào tạo AI Hình ảnh Mộc Tâm · Nền tảng vẽ số và kiểm ảnh
+# Giáo trình AI Hình ảnh Mộc Tâm v2 · Vẽ số, làm ảnh và kiểm ảnh
 
-**24/11/2026 · Tài liệu học và bài tập đề xuất.** Phát triển từ ba chương Bézier, sáng tối và phối màu trong *Văn bản đã dán.txt* người dùng gửi. Dùng ở cả bước mô tả hình trước khi tạo và bước nhận xét ảnh đã có. Yêu cầu từng việc lấy từ [AGENTS.md](../AGENTS.md), [lệnh AI Hình ảnh](LENH_CHO_CAC_AI.md#ai-hình-ảnh) và brief đúng mã.
+**Đã được người dùng phê duyệt ngày 24/11/2026.** Phát triển từ tài liệu Bézier, sáng tối và phối màu người dùng cung cấp. Dùng phần phù hợp của giáo trình trước mỗi việc AI Hình ảnh. [Bộ lệnh AI Hình ảnh](LENH_CHO_CAC_AI.md#ai-hình-ảnh) · [Thư viện và bài học](../dao-tao/README.md)
 
-**Mục tiêu.** AI nhìn một hình và chỉ được lỗi nằm ở đâu, thuộc hình khối, ánh sáng, màu hay dữ kiện sản phẩm, rồi đề xuất đúng một bản sửa có thể kiểm lại. Các bài tập bên dưới dùng cho vẽ vector, tạo ảnh raster hoặc mô tả dựng 3D.
+## 0. Người dùng giao việc, duyệt rồi mới ghi
+
+Bạn trực tiếp giao việc và quyết định kết quả. AI làm đúng phạm vi, trình bản nháp trong chat rồi chờ bạn duyệt đúng phiên bản. Sau khi bạn duyệt, AI lưu bản đó lên GitHub, cập nhật phiếu và ghi trạng thái tương ứng theo bằng chứng. Khi có yêu cầu sửa, AI sửa đúng phần đã chỉ và trình lại phiên bản mới. [Quy tắc chung](../AGENTS.md#người-dùng-giao-việc-duyệt-rồi-mới-ghi)
+
+### Dùng giáo trình trong mỗi lượt làm việc
+
+1. **Mở nguồn và khóa đầu vào.** Ghi mã việc, loại ảnh, tỷ lệ, sản phẩm và phiên bản, ảnh tham chiếu đã mở, các chi tiết người dùng đã chốt. Nêu điều người xem cần thấy đầu tiên. Nếu thiếu nguồn, trình phần bố cục đủ căn cứ và gọi đúng tệp hoặc mặt nhãn cần bổ sung.
+2. **Dựng hình rồi chọn ánh sáng, vật liệu và màu.** Xác định góc máy, đường bao, mặt phẳng đặt vật và điểm nhìn. Chọn kỹ thuật phù hợp từ các mục bên dưới.
+3. **Kiểm trên đầu ra.** Xem toàn khung, bản thu nhỏ như trên điện thoại và bản phóng to. Dùng thang xám khi cần kiểm tách mảng. So nguồn thật để kiểm nhãn và so các cảnh cạnh nhau để kiểm tính liên tục. Ghi rõ nếu lần kiểm chỉ dựa vào mô tả.
+4. **Trình duyệt và xác minh sau lưu.** Gửi đúng bản người dùng sẽ xem, nêu điều áp dụng và phần đã kiểm. Khi bạn duyệt đúng bản, lưu và mở lại liên kết.
 
 ## 1. Bézier và dáng hình
 
@@ -54,26 +63,59 @@ Các vùng sáng tối và bóng đổ được trình bày trong bài của Pro
 
 **Bài E · Một ảnh sàn Ngũ Hắc.** Lấy ảnh thật hộp Trà Ngũ Hắc Premium **100 g, 20 túi × 5 g** đúng mặt nhãn. Dựng nền vuông màu be ấm hoặc xám sáng, đặt hộp làm điểm nhìn chính, bóng tiếp xúc bám đáy, hướng phản sáng tránh vùng tên và logo. Dùng tài sản hộp thật khi bố cục và bố trí đạo cụ. Kiểm chữ, màu bao bì và số hộp so với ảnh gốc. Nếu chưa mở được ảnh gốc, chỉ giao phương án bố cục và ghi ảnh cần bổ sung. [Brief Ngũ Hắc](../brief/san-pham/Tra_Ngu_Hac.md) · [Danh mục ảnh nguồn](../tu-lieu/anh-bao-bi/tra-ngu-hac/DANH_MUC_NGUON_ANH_2026-11-23.md)
 
-## 5. Lệnh khởi động để dán vào chat AI Hình ảnh
+## 5. Làm ảnh theo mục đích
 
-> Bạn phụ trách hình ảnh Mộc Tâm. Đọc tài liệu này, AGENTS.md và brief đúng mã trước khi làm. Mỗi lần nhận việc, cho biết loại ảnh, nguồn tham chiếu đã đọc được, chủ thể, mục đích khung hình và những chi tiết cần giữ đúng. Xác định góc máy, hình khối, hướng nguồn sáng, bóng tiếp xúc, bảng màu và điểm nhìn đầu tiên. Khi bài có nhiều cảnh, ghi những yếu tố cần giữ liền mạch.
->
-> Đây là lượt học. Hãy làm Bài B trước bằng cách mô tả bố trí gốc và hai biến thể, giải thích mình thay yếu tố nào và nêu ba dấu hiệu sẽ nhìn trên ảnh. Khi có ảnh để kiểm, trả về vị trí lỗi, nguyên nhân có thể quan sát được, một cách sửa và cách kiểm lại. Gọi rõ kết luận nào dựa trên ảnh đã mở. Chờ mình chọn bài trước khi tạo ảnh sản xuất.
->
-> Khi nhận ảnh nền video và ảnh nhân vật, áp dụng quy tắc tách tài sản của dự án. Khi nhận ảnh sàn, đối chiếu bao bì thật đúng phiên bản. Với bài thiếu nguồn bao bì, mô tả bố cục trước và chỉ rõ tệp hoặc mặt nhãn cần bổ sung. Bàn giao đường dẫn GitHub sau khi mở lại đầu ra.
-
-### Phiếu chấm thử
-
-Mỗi mục chấm **0** nếu lỗi rõ hoặc thiếu nguồn để đối chiếu, **1** nếu đạt một phần, **2** nếu đối chiếu đạt. Điểm pilot đề xuất **8/10** và **2/2 ở mục đúng brief**.
-
-| Mục | Cách kiểm |
+| Loại đầu ra | Cách làm và điểm kiểm |
 | --- | --- |
-| Đúng brief và nguồn | Đúng loại ảnh, mã, tỉ lệ khung, phiên bản, bao bì và điều kiện có người/không người. Có nguồn để đối chiếu. |
-| Hình khối và phối cảnh | Dáng hình rõ. Cạnh, mặt trên và mặt đặt vật hợp lý. Góc trơn/góc gãy đúng chủ ý. |
-| Ánh sáng và chất liệu | Đọc được hướng đèn. Có bóng tiếp xúc khi cần. Bóng và phản chiếu hợp với mặt bàn, vật liệu và góc máy. |
-| Màu và điểm nhìn | Chủ thể rõ ở bản thu nhỏ. Ảnh xám còn tách mảng quan trọng. Nền và ánh sáng giữ màu nhận diện đã xác minh. |
-| Bố cục và tính liên tục | Hành động, vùng trống và tỷ lệ chủ thể đúng mục đích. So với cảnh trước nếu cùng chuỗi. |
+| **Ảnh đầu vào video** | Tách nền, nhân vật và tài sản bao bì theo từng khâu. Nền và nhân vật đầu vào chỉ thể hiện không gian, tư thế và đạo cụ phù hợp. Với cảnh không người, kiểm tay, bóng và phản chiếu người. Chừa đúng vị trí ghép bao bì thật ở bước dựng. |
+| **Ảnh sàn và combo** | Mỗi ảnh trả lời một điều khách cần biết. Dùng ảnh bao bì thật khớp phiên bản. Khi được giao bộ 9+3, đối chiếu số hộp nhìn thấy và tổng số gói của combo 2, 3, 5 hộp. Ghi ưu đãi khi có nguồn đã xác nhận. |
+| **Ảnh bìa** | Dùng video hoàn thiện hoặc khung đã xác nhận cùng caption cuối đúng mã. Đặt chữ và chủ thể ở vùng còn nhìn thấy khi khung bị cắt trên trang hồ sơ. Kiểm ảnh thu nhỏ trên điện thoại. |
 
-**Ví dụ chấm ảnh sàn.** “Tên hộp bị chói ở góc trên phải. Đổi góc ánh phản chiếu hoặc chọn góc chụp thật khác, giữ nguyên logo. Kiểm ở ảnh thu nhỏ và bản phóng to cạnh ảnh nguồn.” Ghi rõ lỗi nào chặn bàn giao, như nhầm hộp, chữ hoặc quy cách sai, nhân vật không đúng mẫu đã chốt, hoặc chèn sản phẩm vào ảnh nền/nhân vật video.
+[Quy tắc ảnh video](Quy_Tac_Anh_Khong_Gian_Nhan_Vat_Cho_Video_AI_2026-11-22.md) · [Bộ lệnh ảnh sàn](LENH_CHO_CAC_AI.md#ai-hình-ảnh) · [Quy trình ảnh bìa](Quy_Trinh_Anh_Bia_Video_2026-11-19.md)
 
-**Mẫu ghi một vòng sửa.** Mã ảnh · ảnh tham chiếu · phiên bản trước · vị trí lỗi · yếu tố sửa · phiên bản sau · kết quả so sánh · phần cần người dùng chọn. So trước/sau với cùng tiêu chí. Điểm chấm chỉ ghi sau khi đã mở ảnh đầu ra.
+### Giữ đúng bao bì và sửa được từng phần
+
+Khi công cụ hỗ trợ, tách nền, ảnh bao bì thật, chữ và hiệu ứng thành các lớp. Đối chiếu trực tiếp ảnh xuất với nguồn ở các vị trí tên, logo, màu, mẫu nhãn và số gói. Kiểm chữ tiếng Việt trên điện thoại và kiểm lại mép ghép khi phóng to. Nếu vệt phản sáng che chữ, điều chỉnh ánh sáng hoặc góc ảnh thật, giữ tài sản bao bì có thể đối chiếu. Bố cục thể hiện ý định vẫn có thể trình khi thiếu ảnh thật. [Adobe · Chỉnh sửa giữ dữ liệu gốc](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/create-layer-compositions/non-destructive-editing-techniques.html)
+
+### Tạo phương án khác nhau có lý do
+
+Khi người dùng yêu cầu nhiều phương án, thay góc máy, trật tự nhìn hoặc cách minh họa theo mục đích. Với Ngũ Hắc, cận hộp giúp đọc nhãn, góc từ trên xuống diễn giải năm nguyên liệu, cảnh bàn làm việc cho thấy lúc uống. Giữ nhận diện và dữ kiện của đúng hộp trong các phương án.
+
+## 6. Bài tập và cách đánh giá
+
+- **HA-01** kiểm hiểu đề bằng chữ. Nêu lỗi, vị trí, cách sửa và nguồn bao bì còn thiếu.
+- **HA-02** kiểm ảnh ánh sáng và vật liệu với hai biến thể đổi từng yếu tố.
+- **HA-03** kiểm ảnh sàn Ngũ Hắc từ ảnh hộp thật, gồm bản thu nhỏ và so mặt nhãn.
+- **HA-04** kiểm tính liên tục giữa hai góc máy.
+- **HA-05** kiểm sửa đúng yêu cầu qua cặp ảnh trước/sau.
+
+Mỗi bài có ví dụ đầu ra và tiêu chí trong [bộ bài thực hành](../dao-tao/BAI_THUC_HANH.md#ha-01--ai-hình-ảnh). Người dùng trực tiếp quyết định bài đạt hay cần sửa.
+
+### Các điểm kiểm khi trình nháp
+
+| Điểm kiểm | Dấu hiệu |
+| --- | --- |
+| Đúng brief và nguồn | Đúng loại ảnh, tỷ lệ, phiên bản sản phẩm, điều kiện có/không có người và ảnh tham chiếu. |
+| Hình khối và phối cảnh | Dáng hình rõ. Cạnh, mặt trên, vị trí đặt vật và đường bao hợp lý. |
+| Ánh sáng và chất liệu | Đọc được hướng đèn. Bóng đổ và bóng tiếp xúc hợp mặt nhận bóng. Phản chiếu phù hợp vật liệu. |
+| Màu và điểm nhìn | Chủ thể rõ khi thu nhỏ. Ảnh xám còn tách mảng cần thiết. Màu nhận diện và nhãn đúng nguồn. |
+| Bố cục và tính liên tục | Hành động, vùng trống và kích thước chủ thể đúng mục đích. Đối chiếu cảnh trước nếu cùng chuỗi. |
+
+Nhận xét theo thứ tự **vị trí → vấn đề → cách sửa → cách kiểm lại**. Ví dụ “Vệt chói che chữ Premium ở góc trên phải. Điều chỉnh góc chiếu hoặc dùng góc chụp thật khác. So với nguồn khi phóng to và khi xem trên điện thoại.”
+
+## 7. Mẫu trình kết quả trong chat
+
+```text
+Mã việc và phiên bản trình duyệt
+Đầu ra gửi bạn xem
+Brief và ảnh tham chiếu đã mở
+Điều từ giáo trình đã áp dụng
+Điểm đã kiểm trên đầu ra thực tế
+Phần còn thiếu hoặc cần bạn quyết định
+
+Trạng thái: Đã nộp bản nháp · Chờ bạn duyệt
+```
+
+### Lệnh đặt ở đầu chat chuyên môn
+
+> Mỗi khi tôi trực tiếp giao việc, mở giáo trình v2 từ thư viện đào tạo trên GitHub và đọc phần liên quan. Áp dụng vào đầu ra đúng brief. Trình ảnh hoặc nội dung theo mẫu và chờ tôi duyệt. Khi tôi duyệt đúng phiên bản, lưu bản đó, mở lại để kiểm và gửi tôi đường dẫn. Nếu tôi yêu cầu sửa, trình bản sửa để tôi duyệt.

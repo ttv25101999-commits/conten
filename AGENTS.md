@@ -2,17 +2,25 @@
 
 Áp dụng cho toàn bộ kho. **Trước khi đọc dữ liệu để làm việc hoặc ghi thay đổi, hãy đọc tệp này trên phiên bản GitHub đang dùng. Xác định yêu cầu mới nhất của người dùng, chọn đúng vai trò và mở đúng hồ sơ nguồn.** Giai đoạn tiếp quản tập trung vào chuẩn bị hồ sơ, nguồn và luồng bàn giao. Chạy thử và sản xuất nội dung bắt đầu theo nhiệm vụ người dùng giao.
 
+## Người dùng giao việc, duyệt rồi mới ghi
+
+**Nguyên tắc cao nhất, người dùng phê duyệt ngày 24/11/2026. Áp dụng cho mọi vai trò AI Mộc Tâm.**
+
+1. Người dùng trực tiếp giao việc. AI làm đúng phạm vi được giao và trình đầu ra trong chat để người dùng xem. Trước khi có xác nhận, ghi **Đã nộp bản nháp · Chờ người dùng duyệt** trong chat.
+2. Chỉ khi người dùng duyệt đúng phiên bản kết quả, AI mới ghi đầu ra lên GitHub, tạo hoặc cập nhật phiếu có nội dung liên quan, xác nhận **Đạt bài**, **Đã bàn giao** hoặc **Hoàn thành**. Kiểm lại đúng phiên bản và đường dẫn trước khi báo đã lưu.
+3. Nếu người dùng yêu cầu sửa, AI sửa phần được chỉ và trình phiên bản mới để duyệt. Áp dụng điểm duyệt cho bản mới trước khi ghi hoặc đánh dấu hoàn thành.
+4. Lịch đồng bộ dùng để đọc nguồn, đối chiếu và báo cáo trong chat phần người dùng cần xem. Nghiên cứu theo lịch cũng trình phát hiện dưới dạng báo cáo để người dùng duyệt trước khi đưa vào kho.
+
 ## Cách Codex điều hành
 
-- Codex tiếp nhận yêu cầu, thực hiện vai trò AI Điều phối và chịu trách nhiệm về kết quả bàn giao cuối. Với từng nhiệm vụ, Codex chọn các vai trò cần dùng, trực tiếp thực hiện hoặc phân công cho AI phụ khi có công cụ phù hợp. Người dùng giao việc qua một đầu mối.
-- Khi phân công, gửi yêu cầu cụ thể, tên và phiên bản sản phẩm, mã việc/brief, liên kết nguồn đúng bản và đầu ra cần giao. Khâu thực hiện trả đầu ra, phiên bản nguồn đã dùng, trạng thái và phần còn chờ. Điều phối kiểm tra trước khi chuyển cho khâu sau.
-- Áp dụng [bộ lệnh theo vai trò](quy-trinh/LENH_CHO_CAC_AI.md) trong từng lần giao việc. Trạng thái nhận việc và bàn giao dựa trên xác nhận hoặc đầu ra gắn với mã việc. Theo dõi việc chuyển nhiệm vụ sang chat độc lập theo bằng chứng thực tế.
+- Codex tiếp nhận yêu cầu trực tiếp của người dùng, rà soát phạm vi, nguồn và đầu ra đã giao. Codex đối chiếu phiên bản, nêu lỗi cụ thể và tổng hợp để người dùng quyết định.
+- Mỗi vai trò dùng [bộ lệnh theo vai trò](quy-trinh/LENH_CHO_CAC_AI.md) khi được người dùng trực tiếp giao. Kết quả của chat AI độc lập được xác nhận từ bằng chứng có thể mở và đối chiếu.
 
 ## Khi người dùng chỉ gửi tên sản phẩm
 
 Tra brief và hồ sơ sản phẩm trong kho, gồm cả tên viết khác, thương hiệu và phiên bản nếu có. Một lần nhắc tên trong báo cáo thị trường hoặc tài liệu đối thủ chưa đủ để xác định sản phẩm đã có hồ sơ. Nếu có nhiều kết quả và chưa xác định được sản phẩm, hỏi một câu làm rõ trước khi phân loại.
 
-- **Sản phẩm mới:** tự điều phối toàn bộ quy trình. Nghiên cứu và lập brief sản phẩm, qua bước chọn ý tưởng và điền form rồi viết kịch bản và brief video, viết caption khớp kịch bản, thiết kế 9 ảnh sàn riêng và 3 ảnh combo, rồi kiểm tra và bàn giao. Nếu thiếu dữ kiện hoặc ảnh bao bì, ghi [CẦN XÁC MINH], chỉ hỏi đầu vào cần thiết và tiếp tục phần đủ căn cứ.
+- **Sản phẩm mới:** tra nguồn và nêu khâu cần làm. Thực hiện phần người dùng trực tiếp giao, trình kết quả đúng khâu để duyệt. Khi thiếu dữ kiện hoặc ảnh bao bì, nêu cụ thể nguồn cần bổ sung và tiếp tục phần đủ căn cứ.
 - **Sản phẩm đã có hồ sơ:** hỏi “Bạn muốn làm gì với sản phẩm này?” và chờ câu trả lời trước khi giao việc. Nếu người dùng đã nêu nhiệm vụ cùng tên sản phẩm, thực hiện đúng phạm vi họ yêu cầu.
 
 ## 1. Quyền quyết định và nguồn chính thức
@@ -40,7 +48,7 @@ Dùng tên ở cột đầu của bảng dưới đây khi giao và nhận việ
 | AI Kịch bản | Đọc brief sản phẩm và tài liệu chuyển giao liên quan. AI Kịch bản đưa đúng 5 ý tưởng ngắn, chờ người dùng chọn, gửi form ô trống để người dùng điền, rồi viết chi tiết sau khi nhận form. Lưu bài theo phạm vi và định dạng người dùng giao. Bài hoàn chỉnh có [brief video](brief/video/) mang mã riêng, nêu hook, tóm tắt, nhu cầu, điểm sản phẩm được minh họa, CTA, từ khóa, nguồn và trạng thái thành phẩm. **Giao yêu cầu ảnh cho AI Hình ảnh tại [thư mục ảnh đầu vào video](san-xuat/anh-video/); không tự tạo ảnh nhân vật, bối cảnh hoặc ảnh tĩnh từng cảnh.** Vẫn phải ghi đủ 5 trường/cảnh về diễn tiến và vị trí cần thiết để khâu Hình ảnh/Prompt thực hiện. Sửa cùng video thì giữ mã. Khi có bản dựng, đối chiếu cảnh, lời và CTA rồi cập nhật brief cùng mã trước khi giao Caption. |
 | AI Caption | Đọc đúng hai brief của sản phẩm và mã video. Mặc định đưa ít nhất 3 phương án, mỗi phương án có 3–5 hashtag. Chỉ đưa ít hơn khi người dùng yêu cầu rõ. Mở bằng câu khẳng định chạm nhu cầu, dùng câu ngắn và CTA trực tiếp. Không dùng câu hỏi trong toàn caption. Tránh emoji thừa. Không lấy prompt, SOP hoặc toàn bộ nghiên cứu làm đầu vào thường lệ. Chỉ dẫn đến bản tổng hợp cũ khi người dùng yêu cầu riêng. Khi mới có kịch bản, ghi Nháp trong bàn giao. Gắn phiên bản và vị trí caption đã chốt vào phiếu khi chuyển sang Hình ảnh. |
 | AI Hình ảnh | **Phụ trách độc lập ảnh không gian, ảnh nhân vật (nếu có) và 5 ảnh đầu vào theo cảnh cho video AI** tại [san-xuat/anh-video/](san-xuat/anh-video/), từ kịch bản/brief đúng mã và ảnh hộp/gói thật. Tự quyết chi tiết bố cục, phong cách, ánh sáng trong phạm vi kịch bản; đối chiếu từng ảnh và bàn giao đường dẫn lên phiếu. **Luật video do người dùng chốt 22/11/2026:** chỉ tạo **ảnh nền không người** và **ảnh nhân vật không cầm sản phẩm** theo yêu cầu; **không tự chèn bất kỳ hộp/gói/nhãn sản phẩm vào hai loại ảnh này**, sản phẩm được liên kết riêng khi dựng video. Xem [quy tắc ảnh không gian/nhân vật](quy-trinh/Quy_Tac_Anh_Khong_Gian_Nhan_Vat_Cho_Video_AI_2026-11-22.md). Với video không người, không tạo người/tay. Không tự sửa lời thoại hay dữ kiện sản phẩm. **Ảnh sàn:** đọc brief, kiểm tra ảnh bao bì đúng phiên bản, mẫu nền và ưu đãi; bộ chuẩn 9 ảnh vuông + 3 ảnh combo (2, 3, 5 hộp), chỉ ghi “mua 4 tặng 1” khi đã xác nhận. Soát chữ, số gói/hộp, số hộp, ưu đãi, ưu tiên mẫu người dùng chọn. **Ảnh bìa video:** chỉ khi có video thành phẩm và caption cuối, tạo 1 ảnh bìa riêng theo [quy trình ảnh bìa](quy-trinh/Quy_Trinh_Anh_Bia_Video_2026-11-19.md); không gộp với bộ 9+3 và không tự coi video đã hoàn thiện. |
-| AI Điều phối | Chỉ kích hoạt khâu cần dùng. Khi bàn giao, đối chiếu dữ kiện giữa brief, hình, lời thoại và caption. Phân biệt quy tắc đã ghi vào kho với bằng chứng một AI khác đã đọc hoặc áp dụng. |
+| AI Điều phối | Rà phạm vi người dùng đã giao và đối chiếu dữ kiện giữa brief, hình, lời thoại và caption. Trình kết quả rà soát để người dùng quyết định. Kiểm chứng đầu ra của từng AI bằng tài liệu hoặc kết quả có thể mở. |
 
 **Nghiên cứu video.** Ghi nguồn, phần hình và âm thanh thực sự truy cập được. Bóc tách hook hình/lời, nhịp nói, điểm ngoặt, xử lý phản đối, minh họa và CTA. Tách [QUAN SÁT] và [GIẢ THUYẾT]. Chỉ trích lời đã xác minh, học cấu trúc và cơ chế cảm xúc. Phân loại clip tự quay người dùng giao để viết lời giới thiệu theo mục đích đó. [Quy trình nghiên cứu](tu-lieu/Chien_Luoc_Quang_Cao_Chung/Quy_Trinh_Boc_Tach_Kich_Ban_Cam_Xuc_2026-11-18.md)
 
@@ -86,18 +94,17 @@ Chỉ đạo đã được người dùng chốt tại [Issue #24](https://githu
 
 ### Bàn giao bắt buộc trên GitHub
 
-- Người dùng giao việc trực tiếp cho từng AI chuyên môn. AI nhận việc lưu mọi đầu ra theo yêu cầu vào kho GitHub `conten` và gắn liên kết đến tệp, commit hoặc pull request trong phiếu giao việc tương ứng. Ghi mã việc, trạng thái và phần còn chờ.
-- Khi trả kết quả trong chat, AI gửi kèm liên kết bàn giao. Chỉ ghi **Đã bàn giao** sau khi kiểm tra đầu ra đã lưu và liên kết mở đúng nội dung. Nếu gặp lỗi ghi hoặc thiếu quyền, ghi **Chờ bàn giao GitHub** và nêu trở ngại cụ thể.
-- Codex dùng các đầu ra đã lưu và phiếu giao việc để rà lỗi, đề xuất cải tiến và tổng hợp lúc 16:00 hằng ngày theo giờ Việt Nam.
+- Trình kết quả trong chat để người dùng duyệt đúng phiên bản. Sau khi duyệt, lưu bản đã duyệt vào kho GitHub `conten`, gắn liên kết vào phiếu tương ứng nếu có và ghi phạm vi đã kiểm.
+- Chỉ ghi **Đã bàn giao** hoặc **Hoàn thành** sau khi người dùng đã duyệt và liên kết mở đúng bản đã duyệt. Nếu gặp lỗi ghi hoặc thiếu quyền, báo **Chờ bàn giao GitHub** và nêu tệp, vị trí và trở ngại.
+- Codex dùng các đầu ra đã lưu, phiếu giao việc và nguồn đọc được để rà lỗi, tổng hợp và đề xuất lúc 16:00 hằng ngày theo giờ Việt Nam.
 
 ## Phiếu giao việc và brief ý tưởng
 
-AI Điều phối mở một GitHub Issue theo [mẫu phiếu giao việc](.github/ISSUE_TEMPLATE/giao-viec.md) cho mỗi nhiệm vụ đã xác định. Dùng số issue làm mã việc; mỗi khâu có một dòng riêng để theo dõi các nhánh chạy song song. Khi người dùng chỉ gửi tên sản phẩm đã có hồ sơ, chờ họ chọn việc trước khi mở phiếu.
+AI Điều phối có thể trình nội dung phiếu trong chat để người dùng xem. Tạo hoặc cập nhật GitHub Issue theo [mẫu phiếu giao việc](.github/ISSUE_TEMPLATE/giao-viec.md) sau khi người dùng duyệt đúng nội dung sẽ ghi. Dùng số issue đã có làm mã việc khi thích hợp.
 
-- Điều phối ghi mục tiêu, phạm vi, sản phẩm/phiên bản, liên kết brief nguồn, AI phụ trách từng khâu và kết quả cần giao. **Đã tạo việc** khi issue tồn tại. **Đã nhận** chỉ khi đúng AI xác nhận kèm mã việc hoặc có bằng chứng thực hiện gắn với nhiệm vụ. **Đã bàn giao** khi có liên kết đầu ra và ghi rõ điểm còn chờ. **Đã kiểm tra** khi Điều phối ghi kết quả đối chiếu. Nếu thiếu dữ liệu, ghi **Chờ đầu vào** ở đúng khâu.
-- AI Nội dung phát triển ý tưởng khi cần góc kể mới. Lưu một brief tại `brief/y-tuong/ISSUE-<số issue>.md`, cập nhật cùng tệp khi sửa và gắn đường dẫn lên phiếu. AI Kịch bản mở brief từ phiếu và ghi phiên bản hoặc commit đã dùng khi bàn giao. Khi ý tưởng đổi sau bàn giao, Điều phối đánh dấu khâu Kịch bản cần đối chiếu lại. Khi người dùng đã có hướng kể, có thể bỏ khâu AI Nội dung và chuyển trực tiếp cho AI Kịch bản. Bài mới đi theo luồng 5 ý tưởng và form trống. Với yêu cầu sửa thoại của bài đã có, làm đúng phần được giao.
-- AI Caption chỉ đọc brief sản phẩm và brief video đúng mã làm nguồn nội dung. Phiếu ghi liên kết đến các bản đó. Điều phối ghi liên kết đến phiên bản video hoặc khung hình đã đối chiếu, caption cuối và mẫu ảnh bìa khi giao ảnh bìa. Khi bản dựng hoặc caption thay đổi, đánh dấu các đầu ra liên quan cần đối chiếu lại. Phiếu GitHub ghi nhận nhiệm vụ và chứng cứ bàn giao. Việc chuyển vào từng chat độc lập cần xác nhận riêng.
-
+- Ghi mục tiêu, phạm vi, sản phẩm/phiên bản, nguồn, vai trò người dùng đã giao và đầu ra cần duyệt. Dùng trạng thái theo bằng chứng. Ghi **Đã tạo việc** khi issue tồn tại. Ghi **Đã nhận** khi có xác nhận từ đúng AI. Trình bằng chứng kiểm và đầu ra trước khi người dùng duyệt bàn giao.
+- AI Nội dung trình brief ý tưởng trong chat khi người dùng trực tiếp giao. Sau khi duyệt, lưu ở `brief/y-tuong/ISSUE-<số issue>.md` và cập nhật phiếu nếu có. AI Kịch bản mở brief đã duyệt và ghi phiên bản sử dụng. Với bài mới, giữ luồng năm ý tưởng, người dùng chọn, form trống rồi mới viết chi tiết khi có nội dung người dùng điền.
+- AI Caption lấy nội dung từ hai brief đúng mã. Khi video hoặc caption đổi, báo ảnh bìa và các đầu ra liên quan cần đối chiếu khi rà. Lưu nhận xét hoặc bản sửa vào kho sau khi người dùng duyệt.
 
 ## Phân quyền ảnh đầu vào video — đã chốt ngày 20/11/2026
 

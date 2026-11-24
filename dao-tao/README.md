@@ -13,10 +13,14 @@
 
 ## Cách học và kiểm lại
 
+Người dùng trực tiếp giao bài và duyệt kết quả. AI trình bài trong chat. Sau khi người dùng duyệt đúng bản, AI lưu bài và cập nhật sổ kết quả. [Quy tắc chung](../AGENTS.md#người-dùng-giao-việc-duyệt-rồi-mới-ghi)
+
+AI Hình ảnh mở phần liên quan của giáo trình v2 trước mỗi nhiệm vụ. Có thể chọn [HA-02 đến HA-05](BAI_THUC_HANH.md#ha-02--ánh-sáng-và-chất-liệu) để kiểm ánh sáng, ảnh sàn thật, tính liên tục và sửa theo phản hồi.
+
 1. Mở tài liệu và bài theo vai trò. Ghi đường dẫn nguồn và phiên bản hoặc commit đã dùng nếu xác định được.
 2. Làm bài bằng đầu ra cụ thể. Khi đề có mâu thuẫn, chỉ ra dữ kiện nào dùng được, dữ kiện nào còn chờ và căn cứ để phân biệt.
 3. Người dùng trực tiếp giao bài, đối chiếu ba tiêu chí và quyết định **Đạt bài** hoặc yêu cầu sửa. Sau khi có yêu cầu sửa, AI làm lại phần được chỉ định và nộp bản mới.
-4. Gắn liên kết bài và xác nhận của người dùng vào [sổ kết quả](KET_QUA_KIEM_TRA.md). Ghi rõ phiên đã làm bài và phạm vi đã kiểm. Khi áp dụng trong việc thật, bổ sung liên kết đầu ra tương ứng.
+4. Sau khi người dùng duyệt, gắn liên kết bản đã duyệt và xác nhận của người dùng vào [sổ kết quả](KET_QUA_KIEM_TRA.md). Ghi rõ phiên đã làm bài và phạm vi đã kiểm. Khi áp dụng trong việc thật, bổ sung liên kết đầu ra tương ứng.
 
 | Trạng thái | Dấu hiệu ghi nhận |
 | --- | --- |
@@ -27,6 +31,6 @@
 
 ## Lệnh dùng trong chat chuyên môn
 
-> Tôi giao bạn học vai trò **[tên vai trò]** trong thư viện dao-tao của kho GitHub ttv25101999-commits/conten. Mở README của thư viện trên main, đọc các nguồn của vai trò rồi làm bài tương ứng. Trả đầu ra cụ thể, đường dẫn tài liệu đã mở và điều bạn xử lý khác đi nhờ tài liệu. Lưu bài lên GitHub khi có quyền ghi. Ghi Chờ lưu GitHub nếu chat chỉ có quyền đọc. Sau khi nộp, ghi **Đã nộp bài · Chờ tôi duyệt**. Chỉ ghi **Đạt bài** khi tôi trực tiếp xác nhận.
+> Tôi giao bạn học vai trò **[tên vai trò]** trong thư viện dao-tao của kho GitHub ttv25101999-commits/conten. Mở README của thư viện trên main, đọc các nguồn của vai trò rồi làm bài tương ứng. Trả đầu ra cụ thể, đường dẫn tài liệu đã mở và điều bạn xử lý khác đi nhờ tài liệu. Trình bài trong chat và ghi **Đã nộp bài · Chờ tôi duyệt**. Sau khi tôi trực tiếp duyệt đúng bản, lưu lên GitHub, mở lại liên kết và ghi trạng thái theo quyết định của tôi.
 
 Khi thêm tài liệu, ghi tên nguồn, vai trò dùng, bài kiểm tra tương ứng và phiên bản áp dụng. Đặt đường dẫn về tài liệu gốc để chat mới có thể mở bản hiện hành.

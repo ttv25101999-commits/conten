@@ -1,6 +1,6 @@
 # Sổ kết quả học AI Mộc Tâm
 
-Ghi một mục cho mỗi bài đã nộp. Người dùng trực tiếp quyết định **Đạt bài**. Kết quả chỉ áp dụng cho đúng phiên và phạm vi đã kiểm. Đọc được tài liệu, làm được bài tập và áp dụng vào việc thật được ghi bằng bằng chứng tương ứng. [Mẫu chấm](BAI_THUC_HANH.md#mẫu-ghi-bài-và-chấm)
+Trình bài và trạng thái chờ duyệt trong chat. Ghi hoặc cập nhật mục trong sổ sau khi người dùng trực tiếp duyệt phiên bản tương ứng và xác nhận trạng thái. Người dùng quyết định **Đạt bài**. Kết quả chỉ áp dụng cho đúng phiên và phạm vi đã kiểm. Đọc được tài liệu, làm được bài tập và áp dụng vào việc thật được ghi bằng bằng chứng tương ứng. [Mẫu chấm](BAI_THUC_HANH.md#mẫu-ghi-bài-và-chấm)
 
 ## Kiểm tra trong Codex ngày 24/11/2026
 

@@ -4,7 +4,7 @@
 ## 1. Phạm vi và điều kiện kích hoạt
 
 - Đây là **nhiệm vụ riêng ngoài bộ 9 ảnh sàn + 3 ảnh combo**, không tự thay thế hay tính gộp vào bộ ảnh sản phẩm.
-- Khi người dùng/AI Điều phối giao **video cụ thể đã hoàn thiện** cùng **caption cuối của AI Caption**, AI Hình ảnh làm **1 ảnh bìa riêng cho video đó**. Không tự đoán rằng video đã hoàn thành, chưa được giao, đăng hoặc duyệt.
+- Khi người dùng trực tiếp giao **video cụ thể đã hoàn thiện** cùng **caption cuối của AI Caption**, AI Hình ảnh làm **1 ảnh bìa riêng cho video đó**. Không tự đoán rằng video đã hoàn thành, chưa được giao, đăng hoặc duyệt.
 - Đầu vào: mã video/phiếu giao việc nếu có; brief sản phẩm chính thức và phiên bản bao bì; nội dung caption đúng video; video thực tế hoặc khung hình đã xác nhận; mẫu ảnh bìa người dùng đã gửi; kênh đăng nếu được chỉ định.
 - Nếu chỉ có caption/brief nhưng chưa có video hoặc khung hình xác thực, được soạn nháp đặc tả/bố cục; ghi rõ **Chờ đối chiếu với video**. Thiếu tệp/nguồn nào phải chỉ rõ bằng **[CẦN XÁC MINH]**, không ghi đã kiểm duyệt thành phẩm.
 - Không tự động lấy dữ liệu từ một cuộc trò chuyện AI khác nếu không có đường dẫn hoặc nguồn đọc được. AI Điều phối liên kết đúng caption/video, AI Hình ảnh không hỏi lại các dữ kiện đã thể hiện rõ trong brief.
@@ -29,6 +29,8 @@
 - Checklist ảnh xuất cuối: (1) đúng caption/đúng mã video; (2) hook khớp video thật; (3) đúng tên và bao bì; (4) nội dung hình không đánh lừa; (5) chữ tiếng Việt, dấu, khả năng đọc trên điện thoại; (6) tỷ lệ dọc và vùng an toàn hiển thị; (7) không có công dụng/giá/ưu đãi thiếu chứng cứ.
 
 ## 4. Đầu ra và bàn giao
+
+Trình ảnh bìa và bản kiểm trong chat để người dùng duyệt. Sau khi người dùng duyệt đúng phiên bản, lưu ảnh, mở lại liên kết và cập nhật phiếu nếu có. [Quy tắc duyệt trước khi ghi](../AGENTS.md#người-dùng-giao-việc-duyệt-rồi-mới-ghi)
 
 - Xuất **01 ảnh bìa tách riêng** cho mỗi video được giao, có thể kèm phiên bản Canva chỉnh sửa được khi công cụ và quyền truy cập thực sự cho phép; không coi bản nháp là ảnh hoàn thiện.
 - Ghi chú bàn giao nội bộ ngoài ảnh: nơi lưu/link thực tế, mã video, phiên bản sản phẩm, caption nguồn, trạng thái, checklist đã kiểm đến đâu, mục **[CẦN XÁC MINH]**, người nhận là AI Điều phối/người dùng.

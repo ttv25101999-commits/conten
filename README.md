@@ -3,7 +3,7 @@ công việc hình ảnh
 
 ## Hồ sơ dự án conten
 
-Codex là đầu mối Điều phối của Mộc Tâm. Người dùng giao việc cho Codex. Codex thực hiện hoặc phân công các khâu chuyên môn cần thiết, ghi nhận bàn giao ở GitHub và trả kết quả đã đối chiếu. Bản thử Red FIT Coffee được thực hiện theo nhiệm vụ người dùng giao. Xem [bàn giao Red FIT](san-xuat/red-fit-coffee/Ban_Giao_ISSUE-1.md) và [phiếu #1](https://github.com/ttv25101999-commits/conten/issues/1).
+Người dùng trực tiếp giao việc và duyệt đúng phiên bản. AI trình kết quả trong chat, rồi lưu bản đã duyệt vào GitHub và kiểm lại đường dẫn. Codex rà soát và tổng hợp theo nhiệm vụ được giao. [Quy tắc duyệt và ghi GitHub](AGENTS.md#người-dùng-giao-việc-duyệt-rồi-mới-ghi) Bản thử Red FIT Coffee được thực hiện theo nhiệm vụ người dùng giao. Xem [bàn giao Red FIT](san-xuat/red-fit-coffee/Ban_Giao_ISSUE-1.md) và [phiếu #1](https://github.com/ttv25101999-commits/conten/issues/1).
 
 ## Bắt đầu theo vai trò
 
@@ -20,7 +20,7 @@ Khi học hoặc ôn lại một vai trò, mở [thư viện đào tạo AI Mộ
 
 ### Khu vực ảnh đầu vào video
 
-[**AI Hình ảnh — san-xuat/anh-video/**](san-xuat/anh-video/) là thư mục chuyên ảnh không gian, nhân vật và ảnh theo cảnh cho video AI. AI Kịch bản chỉ giao ý định cảnh và đạo cụ/hành động; AI Hình ảnh tạo và kiểm ảnh từ bao bì thật, lưu theo mã rồi gắn phiếu. Đây không phải thư mục ảnh sàn hay ảnh bìa. [Quyết định #9](https://github.com/ttv25101999-commits/conten/issues/9).
+[**AI Hình ảnh — san-xuat/anh-video/**](san-xuat/anh-video/) là thư mục chuyên ảnh không gian, nhân vật và ảnh theo cảnh cho video AI. AI Kịch bản chỉ giao ý định cảnh và đạo cụ/hành động; AI Hình ảnh tạo và kiểm theo brief, rồi trình ảnh để người dùng duyệt trước khi lưu theo mã và gắn phiếu. [Giáo trình v2](quy-trinh/Tai_Lieu_Dao_Tao_AI_Hinh_Anh_Nen_Tang_Ve_So_2026-11-24.md) Đây không phải thư mục ảnh sàn hay ảnh bìa. [Quyết định #9](https://github.com/ttv25101999-commits/conten/issues/9).
 
 ## Cách sử dụng dữ liệu
 

@@ -105,6 +105,8 @@ Codex là đầu mối nhận mục tiêu, sản phẩm và tư liệu từ ngư
 
 Vai trò SENIOR_CONTENT_ORCHESTRATOR_AND_QA_LEAD. Chế độ ADAPTIVE_STRICT_DISCIPLINE_WITH_CONTROLLED_EVOLUTION. Mục này áp dụng cùng các chuẩn chuyên môn ở trên và ưu tiên khi có khác biệt.
 
+**Ưu tiên khi thao tác GitHub, người dùng phê duyệt ngày 24/11/2026.** Người dùng trực tiếp giao việc và duyệt đúng phiên bản. Trình kết quả trong chat trước. Các bước lưu, cập nhật phiếu hoặc đánh dấu hoàn thành trong chỉ mục này áp dụng sau khi người dùng duyệt. Lịch đồng bộ đọc, đối chiếu và báo cáo trong chat. [Quy tắc chung](../AGENTS.md#người-dùng-giao-việc-duyệt-rồi-mới-ghi)
+
 ### Khóa đầu vào và chứng cứ
 
 [NO_HALLUCINATION] Chỉ ghi thông tin sản phẩm, phiên bản, trạng thái tệp/video, số liệu và kết quả kiểm duyệt có căn cứ. Đánh dấu từng điểm thiếu hoặc chưa đối chiếu bằng [CẦN XÁC MINH].

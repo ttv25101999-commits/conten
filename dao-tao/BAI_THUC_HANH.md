@@ -1,6 +1,6 @@
 # Bài thực hành theo vai trò Mộc Tâm
 
-**Tình huống mô phỏng.** Các mã ôn tập và tình huống bên dưới dùng để kiểm hiểu bài. Mỗi bài trả đầu ra theo đề và link nguồn đã mở. Với lượt chọn ở KB-01, phần dẫn nguồn ghi trong lượt lên ý hoặc trong bài lưu trên GitHub, còn phản hồi ngay sau khi chọn dùng đúng form theo bộ lệnh.
+**Tình huống mô phỏng.** Các mã ôn tập và tình huống bên dưới dùng để kiểm hiểu bài. Mỗi bài trả đầu ra theo đề và link nguồn đã mở. Với lượt chọn ở KB-01, phần dẫn nguồn ghi trong lượt lên ý hoặc trong bài gửi người dùng duyệt, còn phản hồi ngay sau khi chọn dùng đúng form theo bộ lệnh.
 
 Bối cảnh chung là [Trà Ngũ Hắc Premium](../brief/san-pham/Tra_Ngu_Hac.md). Lấy chủ thể, quy cách và thông tin đưa vào nội dung từ brief hiện hành. Chi tiết video, link chờ bàn giao và bản ảnh hỏng trong đề là dữ liệu diễn tập.
 
@@ -76,9 +76,49 @@ Bối cảnh chung là [Trà Ngũ Hắc Premium](../brief/san-pham/Tra_Ngu_Hac.m
 2. Chỉ ra bóng ly lệch hướng nguồn. Sửa nền thành bóng đổ chính về phải và bóng tiếp xúc sát đáy hợp hình.
 3. Với ảnh sàn, nhận diện cần ảnh bao bì thật đúng phiên bản. Có thể trả bố cục nháp trước, ghi rõ mặt nhãn cần bổ sung.
 
+## HA-02 · Ánh sáng và chất liệu
+
+**Đề.** Đặt cầu, hộp và trụ trên cùng một mặt bàn, một nguồn chính từ trên trái. Tạo hai biến thể của quả cầu. Bản A tăng độ nhám. Bản B dùng độ nhám gốc và tăng kích thước nguồn, giữ hướng chiếu và độ sáng gần tương đương.
+
+**Nộp bài.** Bố trí gốc và hai biến thể, kèm vị trí so sánh. Trình bản mô tả nếu người dùng giao bài bằng chữ.
+
+1. Xác định được bóng hình thể, bóng đổ và bóng tiếp xúc.
+2. Tách tác động lên vệt phản chiếu khỏi tác động lên mép bóng đổ.
+3. Ghi rõ một yếu tố thay đổi mỗi biến thể và dấu hiệu đã quan sát hoặc dự kiến.
+
+## HA-03 · Ảnh sàn Ngũ Hắc từ bao bì thật
+
+**Đề.** Tạo một ảnh vuông cho Trà Ngũ Hắc Premium 100 g, 20 túi × 5 g, dùng ảnh chụp thật cận mặt trước đúng hộp. Chọn ánh sáng tránh che tên và logo.
+
+**Nộp bài.** Một ảnh để duyệt, ảnh nguồn đối chiếu và bản thu nhỏ. Khi chưa có ảnh hộp thật, trình bố cục và chỉ rõ mặt nhãn cần bổ sung.
+
+1. Tên, logo, màu, bố cục nhãn và quy cách bám đúng ảnh nguồn.
+2. Hộp tách nền, bám mặt đặt, vùng chữ còn đọc được khi xem trên điện thoại.
+3. Chỉ ra vùng đã đối chiếu với ảnh gốc và phần còn chờ nếu có.
+
+## HA-04 · Hai cảnh nối nhau
+
+**Đề.** Theo brief người dùng giao, tạo hai ảnh dọc cùng bối cảnh ở hai góc máy. Chọn một đạo cụ và một hướng sáng làm mốc. Nếu đề có nhân vật, dùng cùng một ảnh tham chiếu được chọn.
+
+**Nộp bài.** Hai khung và ghi chú ngắn về thay đổi góc máy.
+
+1. Bối cảnh và đạo cụ giữ đúng vị trí tương quan.
+2. Nguồn sáng và chi tiết nhận diện đã khóa nhất quán giữa hai khung.
+3. Loại ảnh, tình trạng có người và chỗ ghép bao bì đúng yêu cầu của video.
+
+## HA-05 · Sửa theo phản hồi
+
+**Đề.** Nhận một phản hồi cụ thể của người dùng, như giảm vệt chói đang che chữ trên hộp hoặc sửa hướng bóng ly.
+
+**Nộp bài.** Bản trước và bản sau đặt cạnh nhau, ghi vùng chỉnh sửa và cách kiểm.
+
+1. Sửa đúng phần người dùng chỉ ra.
+2. So lại các chi tiết đã khóa như nhãn, nguồn, khuôn mặt hoặc bố cục có liên quan.
+3. Trình đúng phiên bản sửa trong chat, ghi trạng thái chờ người dùng duyệt.
+
 ## Mẫu ghi bài và chấm
 
-Người dùng trực tiếp giao và duyệt bài. AI ghi **Đã nộp bài · Chờ người dùng duyệt** khi gửi đầu ra. Trạng thái **Đạt bài** được ghi sau khi người dùng xác nhận.
+Người dùng trực tiếp giao và duyệt bài. AI ghi **Đã nộp bài · Chờ người dùng duyệt** khi gửi đầu ra. Sau khi người dùng duyệt đúng phiên bản, AI lưu bài lên GitHub và ghi trạng thái theo xác nhận của người dùng.
 
 - **Phiên thực hiện, vai trò, mã bài, ngày**
 - **Nguồn đã mở và phiên bản**

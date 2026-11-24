@@ -14,11 +14,10 @@
 
 ## Quy trình mỗi video
 
-1. AI Kịch bản hoàn thiện `kich-ban/VIDEO-...md` + `brief/video/VIDEO-...md`, gắn Issue/mã video và giao **yêu cầu ảnh**, không tạo ảnh. Nói rõ video có người/không người, số cảnh, cảm xúc, hành động, đạo cụ cần xuất hiện.
-2. AI Điều phối/AI Hình ảnh tra [brief sản phẩm](../../brief/san-pham/), **ảnh bao bì đúng phiên bản**, hình tham chiếu người dùng (nếu có), kịch bản, phiếu Issue. Điểm còn thiếu ghi **[CẦN XÁC MINH]** tại chỗ.
-3. AI Hình ảnh tạo thư mục `san-xuat/anh-video/VIDEO-<MA>/` dựa trên [mẫu bàn giao](MAU_YEU_CAU_VA_BAN_GIAO.md). Tạo ảnh nền/bối cảnh, tham chiếu nhân vật khi cần, và ảnh mở đầu từng cảnh: `canh-01.png` ... `canh-05.png` (hoặc JPG nếu phù hợp). Nếu ảnh/gói/nhân vật chưa có nguồn, **chỉ lưu brief bố cục, không dựng bao bì giả**.
-4. AI Hình ảnh **kiểm trực quan từng file ảnh cuối**, ghi đường dẫn và trạng thái từng ảnh trong hồ sơ của mã video, báo rõ nguồn ảnh gốc/phiên bản sản phẩm. Chỉ khi đã tạo và kiểm file thật mới ghi `Đã tạo ảnh` / `Đã kiểm ảnh`.
-5. Gắn liên kết ảnh, file, commit/phiếu việc vào GitHub Issue. AI Điều phối đối chiếu và báo AI Kịch bản/AI tạo prompt tiếp nhận. Nếu thay cảnh hay bao bì, **giữ mã video**, yêu cầu AI Hình ảnh cập nhật ảnh chịu tác động.
+1. Khi người dùng giao, đọc kịch bản, brief video, brief sản phẩm, ảnh tham chiếu và [giáo trình AI Hình ảnh v2](../../quy-trinh/Tai_Lieu_Dao_Tao_AI_Hinh_Anh_Nen_Tang_Ve_So_2026-11-24.md). Xác định mã, phiên bản và cảnh có/không có người.
+2. Tạo ảnh nền, nhân vật nếu được yêu cầu và ảnh theo cảnh đúng phân quyền. Với phần thiếu nguồn, trình mô tả bố cục và nêu chính xác tệp cần đối chiếu.
+3. Kiểm trên từng ảnh và trình kết quả trong chat theo [mẫu trình duyệt](../../quy-trinh/Tai_Lieu_Dao_Tao_AI_Hinh_Anh_Nen_Tang_Ve_So_2026-11-24.md#7-mẫu-trình-kết-quả-trong-chat). Ghi phiên bản, nguồn ảnh và phần còn thiếu.
+4. Sau khi người dùng duyệt đúng bản, lưu vào `san-xuat/anh-video/VIDEO-<MA>/` theo [mẫu bàn giao](MAU_YEU_CAU_VA_BAN_GIAO.md), dùng tên ảnh theo cảnh như `canh-01.png`. Gắn liên kết vào phiếu nếu có và mở lại để kiểm. Khi có yêu cầu sửa, giữ mã video và trình bản sửa cho người dùng duyệt.
 
 ## Chuẩn kỹ thuật
 
