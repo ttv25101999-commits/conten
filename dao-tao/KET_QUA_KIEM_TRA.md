@@ -2,6 +2,21 @@
 
 Ghi một mục cho mỗi bài đã nộp. Kết quả chỉ áp dụng cho đúng phiên và phạm vi đã kiểm. Đọc được tài liệu, làm được bài tập và áp dụng vào việc thật được ghi bằng bằng chứng tương ứng. [Mẫu chấm](BAI_THUC_HANH.md#mẫu-ghi-bài-và-chấm)
 
+## Kiểm tra trong Codex ngày 24/11/2026
+
+Ba phiên kiểm tra đọc thư viện từ GitHub và thực hiện sáu tình huống biến thể. Các bài dùng dữ kiện mô phỏng dạng chữ. [Phiên bản thư viện đã dùng](https://github.com/ttv25101999-commits/conten/commit/52876c8eac2270dcbb9ae9b09ef8a5464fa79f9f)
+
+| Vai trò | Tình huống biến thể | Kết quả quan sát | Chấm |
+| --- | --- | --- | --- |
+| AI Điều phối | Storyboard đúng mã A, ảnh bìa tên B, caption nháp và tin báo đăng thiếu URL. | Giữ đúng trạng thái từng mục. Yêu cầu ảnh bìa và caption đúng mã, cũng như URL hoặc ID bài đăng kiểm được trước khi ghi đã đăng. | **3/3 · Đạt** |
+| AI Nghiên cứu | Người bán nêu 220 ml và “tóc đen”, PDF ghi lượng nước và tỷ lệ phối trộn khác. | Dùng 250–300 ml, 95–100°C và 7–10 phút theo nhãn hộp 100 g. Ghi riêng PDF và lời người bán. Đề xuất lật hộp đọc nhãn rồi minh họa hãm trà theo nguồn đã chốt. | **3/3 · Đạt** |
+| AI Nội dung | Viết cho người quen uống nước gạo lứt, giới hạn cả ba ý vào một góc bếp. | Dùng ba cách kể gồm mở dần thông tin trên hộp, lần ngược cách pha và tạm gập máy để nghỉ. Chọn thử cách kể ngược và đo tỷ lệ còn xem tới khung tiết lộ túi lọc. | **3/3 · Đạt** |
+| AI Kịch bản | Lên ý trong bếp nhỏ. Ở lượt tiếp theo, người thử chỉ gửi “4”. | Lượt đầu trả năm ý, có năm tình huống khác nhau. Lượt sau chỉ trả đúng năm dòng **Vóc dáng**, **Trang phục**, **Phong cách hình ảnh**, **Giọng điệu và mức độ táo bạo**, **Chi tiết khác**, để trống cả năm ô. | **3/3 · Đạt** |
+| AI Caption | Hai brief mô phỏng có CTA khác nhau. Clip cần viết đang ở bản kịch bản. | Chọn đúng mã, ghi Nháp, viết ba phương án, mỗi phương án có bốn hashtag và CTA “Xem thành phần trên hộp.” Các góc lần lượt là thành phần, quy cách và khung mở. | **3/3 · Đạt** |
+| AI Hình ảnh | Đổi nguồn sáng sang phải, người chỉ lộ trong kính, bao bì giả ở vùng dành để ghép sau. Ảnh sàn có ảnh dựng tham khảo. | Chỉ dẫn bỏ người phản chiếu và bao bì giả, giữ vùng ghép, đổi hướng bóng đổ chính sang trái, thêm bóng tiếp xúc sát đáy. Đề xuất bố cục ảnh sàn nháp và xác định cần ảnh thật cận mặt trước đúng hộp. | **3/3 · Đạt** |
+
+**Phạm vi.** Sáu vai trò đạt bài thử đọc và áp dụng. Mục Hình ảnh kiểm qua mô tả sửa lỗi, khả năng tạo và soát ảnh thành phẩm cần được đánh giá trên ảnh đầu ra.
+
 ## Chat chuyên môn do người dùng vận hành
 
 **24/11/2026.** Đã có thư viện và bài thực hành cho sáu vai trò. Chờ đầu ra từ các chat chuyên môn để ghi kết quả từng chat.
