@@ -15,18 +15,18 @@
 
 1. Mở tài liệu và bài theo vai trò. Ghi đường dẫn nguồn và phiên bản hoặc commit đã dùng nếu xác định được.
 2. Làm bài bằng đầu ra cụ thể. Khi đề có mâu thuẫn, chỉ ra dữ kiện nào dùng được, dữ kiện nào còn chờ và căn cứ để phân biệt.
-3. Người chấm đối chiếu ba tiêu chí ghi dưới từng bài. Ghi **Đạt bài** khi đủ cả ba. Nếu có lỗi, chỉ ra đoạn sai và một cách sửa, sau đó đổi một yếu tố của đề để kiểm lại.
-4. Gắn liên kết bài và bản chấm vào [sổ kết quả](KET_QUA_KIEM_TRA.md). Ghi rõ phiên đã làm bài và phạm vi đã kiểm. Khi áp dụng trong việc thật, bổ sung liên kết đầu ra tương ứng.
+3. Người dùng trực tiếp giao bài, đối chiếu ba tiêu chí và quyết định **Đạt bài** hoặc yêu cầu sửa. Sau khi có yêu cầu sửa, AI làm lại phần được chỉ định và nộp bản mới.
+4. Gắn liên kết bài và xác nhận của người dùng vào [sổ kết quả](KET_QUA_KIEM_TRA.md). Ghi rõ phiên đã làm bài và phạm vi đã kiểm. Khi áp dụng trong việc thật, bổ sung liên kết đầu ra tương ứng.
 
 | Trạng thái | Dấu hiệu ghi nhận |
 | --- | --- |
 | **Sẵn tài liệu** | Nguồn và đề mở được trên GitHub. |
-| **Đã nộp bài** | Có đầu ra ghi đúng vai trò, mã bài và nguồn sử dụng. |
-| **Đạt bài** | Có nhận xét đối chiếu đủ ba tiêu chí. |
+| **Đã nộp bài · Chờ người dùng duyệt** | Có đầu ra ghi đúng vai trò, mã bài và nguồn sử dụng. |
+| **Đạt bài** | Người dùng trực tiếp xác nhận bài đạt. |
 | **Đã áp dụng vào việc thật** | Có liên kết đầu ra theo đúng mã việc và có thể kiểm phần đã học xuất hiện trong kết quả. |
 
 ## Lệnh dùng trong chat chuyên môn
 
-> Tôi giao bạn học vai trò **[tên vai trò]** trong thư viện dao-tao của kho GitHub ttv25101999-commits/conten. Mở README của thư viện trên main, đọc các nguồn của vai trò rồi làm bài tương ứng. Trả đầu ra cụ thể, đường dẫn tài liệu đã mở và điều bạn xử lý khác đi nhờ tài liệu. Lưu bài lên GitHub khi có quyền ghi. Ghi Chờ lưu GitHub nếu chat chỉ có quyền đọc. Chờ đánh giá bài trước khi ghi Đạt.
+> Tôi giao bạn học vai trò **[tên vai trò]** trong thư viện dao-tao của kho GitHub ttv25101999-commits/conten. Mở README của thư viện trên main, đọc các nguồn của vai trò rồi làm bài tương ứng. Trả đầu ra cụ thể, đường dẫn tài liệu đã mở và điều bạn xử lý khác đi nhờ tài liệu. Lưu bài lên GitHub khi có quyền ghi. Ghi Chờ lưu GitHub nếu chat chỉ có quyền đọc. Sau khi nộp, ghi **Đã nộp bài · Chờ tôi duyệt**. Chỉ ghi **Đạt bài** khi tôi trực tiếp xác nhận.
 
 Khi thêm tài liệu, ghi tên nguồn, vai trò dùng, bài kiểm tra tương ứng và phiên bản áp dụng. Đặt đường dẫn về tài liệu gốc để chat mới có thể mở bản hiện hành.

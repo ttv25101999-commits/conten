@@ -78,10 +78,12 @@ Bối cảnh chung là [Trà Ngũ Hắc Premium](../brief/san-pham/Tra_Ngu_Hac.m
 
 ## Mẫu ghi bài và chấm
 
+Người dùng trực tiếp giao và duyệt bài. AI ghi **Đã nộp bài · Chờ người dùng duyệt** khi gửi đầu ra. Trạng thái **Đạt bài** được ghi sau khi người dùng xác nhận.
+
 - **Phiên thực hiện, vai trò, mã bài, ngày**
 - **Nguồn đã mở và phiên bản**
 - **Đầu ra hoặc liên kết kết quả**
-- **Kết quả theo ba tiêu chí**, ghi phần còn thiếu hoặc dẫn chứng đạt
+- **Nhận xét theo ba tiêu chí** và **xác nhận của người dùng** khi có
 - **Bản sửa hoặc bài biến thể**, ghi thay đổi quan sát được
 
 Để kiểm lại sau phản hồi, đổi một dữ kiện có ý nghĩa. Ví dụ đổi trục cửa sổ trong HA-01, đổi mã video đích trong CP-01 hoặc cho người dùng chọn một ý khác trong KB-01. So lại trên cùng tiêu chí.
