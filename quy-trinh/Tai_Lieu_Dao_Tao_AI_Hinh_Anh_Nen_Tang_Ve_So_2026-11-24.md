@@ -68,7 +68,7 @@ Các vùng sáng tối và bóng đổ được trình bày trong bài của Pro
 | Loại đầu ra | Cách làm và điểm kiểm |
 | --- | --- |
 | **Ảnh đầu vào video** | Tách nền, nhân vật và tài sản bao bì theo từng khâu. Nền và nhân vật đầu vào chỉ thể hiện không gian, tư thế và đạo cụ phù hợp. Với cảnh không người, kiểm tay, bóng và phản chiếu người. Chừa đúng vị trí ghép bao bì thật ở bước dựng. |
-| **Ảnh sàn và combo** | Mỗi ảnh trả lời một điều khách cần biết. Dùng ảnh bao bì thật khớp phiên bản. Khi được giao bộ 9+3, đối chiếu số hộp nhìn thấy và tổng số gói của combo 2, 3, 5 hộp. Ghi ưu đãi khi có nguồn đã xác nhận. |
+| **Ảnh sàn và combo** | Mỗi ảnh trả lời một điều khách cần biết. Dùng ảnh bao bì thật khớp phiên bản. Khi được giao bộ 9+3, đối chiếu số hộp nhìn thấy và tổng số gói của combo 2, 3, 5 hộp. Combo cuối mặc định mua 4 tặng 1 theo xác nhận người dùng; đối chiếu nếu có ngoại lệ. Áp dụng [quy trình ảnh sàn V3](Quy_Trinh_Anh_San_Moc_Tam_V3_2026-11-24.md). |
 | **Ảnh bìa** | Dùng video hoàn thiện hoặc khung đã xác nhận cùng caption cuối đúng mã. Đặt chữ và chủ thể ở vùng còn nhìn thấy khi khung bị cắt trên trang hồ sơ. Kiểm ảnh thu nhỏ trên điện thoại. |
 
 [Quy tắc ảnh video](Quy_Tac_Anh_Khong_Gian_Nhan_Vat_Cho_Video_AI_2026-11-22.md) · [Bộ lệnh ảnh sàn](LENH_CHO_CAC_AI.md#ai-hình-ảnh) · [Quy trình ảnh bìa](Quy_Trinh_Anh_Bia_Video_2026-11-19.md)
