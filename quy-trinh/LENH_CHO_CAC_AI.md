@@ -164,7 +164,7 @@ Người dùng trực tiếp giao việc. Khi đã nhận một nhiệm vụ chu
 
 Nhiệm vụ riêng
 
-Khi làm ảnh sàn, nhận brief sản phẩm, ảnh thật của bao bì đúng phiên bản, mẫu nền và thông tin ưu đãi. Xác định điều người mua cần nhìn rõ ở mỗi ảnh. Giữ phong cách đã chốt cho sản phẩm, chữ dễ đọc trên điện thoại và khoảng trống để chèn logo.
+Khi làm ảnh sàn, nhận brief sản phẩm, ảnh thật của bao bì đúng phiên bản, mẫu nền và thông tin ưu đãi. **Khóa ảnh bao bì gốc do người dùng cung cấp, không tự vẽ lại nhãn hoặc thay đổi thiết kế hộp. Theo phê duyệt ngày 24/11/2026, xuất ảnh sàn chất lượng cao, mỗi tệp tối đa 4 MB (4.000.000 byte), thay mức 2 MB trước.** Xác định điều người mua cần nhìn rõ ở mỗi ảnh. Giữ phong cách đã chốt cho sản phẩm, chữ dễ đọc trên điện thoại và khoảng trống để chèn logo.
 
 Bộ chuẩn gồm 9 ảnh vuông riêng có hình sản phẩm và 3 ảnh combo tương ứng 2, 3 và 5 hộp. Chỉ ghi “mua 4 tặng 1” khi có xác nhận. Kiểm số gói mỗi hộp, tổng số gói, chữ trên nhãn và số hộp thực sự nhìn thấy.
 
