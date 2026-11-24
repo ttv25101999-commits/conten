@@ -7,6 +7,8 @@ Codex là đầu mối Điều phối của Mộc Tâm. Người dùng giao vi�
 
 ## Bắt đầu theo vai trò
 
+Khi học hoặc ôn lại một vai trò, mở [thư viện đào tạo AI Mộc Tâm](dao-tao/README.md) để lấy tài liệu, bài tập và sổ kết quả.
+
 | Vai trò | Mở trước | Bàn giao |
 |---|---|---|
 | AI Điều phối | [Chỉ mục chung, mục 9](quy-trinh/chi-muc.md) | Ghi sản phẩm, phiên bản bao bì, mã brief, trạng thái và các khâu chịu tác động. |

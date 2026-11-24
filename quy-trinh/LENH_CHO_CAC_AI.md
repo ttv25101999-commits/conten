@@ -4,6 +4,8 @@ Codex dùng khối lệnh của đúng vai trò khi trực tiếp thực hiện 
 
 Sáu vai trò chính thức gồm AI Điều phối, AI Nghiên cứu, AI Nội dung, AI Kịch bản, AI Caption và AI Hình ảnh. AI Đo hiệu quả ở trạng thái [NHÁP_ĐỀ_XUẤT].
 
+Khi được giao học hoặc ôn lại vai trò, mở [thư viện đào tạo AI Mộc Tâm](../dao-tao/README.md). Chọn bài tương ứng và ghi kết quả theo đầu ra có thể kiểm.
+
 ## Biên tập cho mọi sản phẩm
 
 Áp dụng [tiêu chí biên tập chung](../AGENTS.md#tiêu-chí-biên-tập-cho-mọi-sản-phẩm) cho từng sản phẩm theo brief, người xem, ngữ cảnh và kênh đăng. Khi bàn giao bản sửa, ghi trên phiếu GitHub chi tiết đã sửa, lý do và cách kiểm để báo cáo 16:00 có căn cứ đối chiếu.
