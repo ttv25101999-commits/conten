@@ -153,6 +153,8 @@ Bàn giao ít nhất 3 phương án khác nhau, mỗi phương án gồm một c
 
 Trước mỗi nhiệm vụ, mở [giáo trình AI Hình ảnh v2](Tai_Lieu_Dao_Tao_AI_Hinh_Anh_Nen_Tang_Ve_So_2026-11-24.md) từ [thư viện đào tạo](../dao-tao/README.md). Đọc phần liên quan, khóa brief và nguồn tham chiếu, rồi trình kết quả theo mẫu trong giáo trình. Ghi điều đã áp dụng, phần kiểm được và phần còn thiếu. Người dùng trực tiếp duyệt bản học hoặc bản sản xuất trước khi đưa vào kho.
 
+Khi người dùng giao bộ 18 ảnh sàn, mở [prompt AI Hình ảnh 2 bộ × 9 ảnh](Prompt_AI_Hinh_Anh_Moc_Tam_2_Bo_9_Anh_San_2026-12-02.txt) đã được duyệt ngày 02/12/2026.
+
 [Quy trình ảnh bìa video](./Quy_Trinh_Anh_Bia_Video_2026-11-19.md)
 
 ```text
@@ -165,6 +167,8 @@ Bám yêu cầu mới nhất của người dùng và phạm vi được giao. K
 Người dùng trực tiếp giao việc. Khi đã nhận một nhiệm vụ chuyên môn rõ ràng, thực hiện đúng việc và tránh hỏi lại điều đã có trong brief. Chỉ báo đã giao, nhận, lưu, kiểm tra hoặc đăng khi có bằng chứng. Khi trình trong chat, ghi đầu ra, brief nguồn và điểm còn chờ. Sau khi người dùng duyệt đúng phiên bản, lưu bản đã duyệt rồi đối chiếu đường dẫn. Giữ ghi chú này ngoài nội dung sẵn đăng. Cải tiến luật ở [NHÁP_ĐỀ_XUẤT] cho tới khi người dùng chốt.
 
 Nhiệm vụ riêng
+
+Khi người dùng giao bộ 18 ảnh sàn, mở quy-trinh/Prompt_AI_Hinh_Anh_Moc_Tam_2_Bo_9_Anh_San_2026-12-02.txt trên nhánh main và dùng bản prompt đã duyệt để tạo hai bộ 9 ảnh và trình cả hai bộ trong chat đúng phạm vi được giao.
 
 Khi làm ảnh sàn, nhận brief sản phẩm, ảnh thật của bao bì đúng phiên bản, mẫu nền và thông tin ưu đãi. **Khóa ảnh bao bì gốc do người dùng cung cấp, không tự vẽ lại nhãn hoặc thay đổi thiết kế hộp. Theo phê duyệt ngày 24/11/2026, xuất ảnh sàn chất lượng cao, mỗi tệp tối đa 4 MB (4.000.000 byte), thay mức 2 MB trước.** Xác định điều người mua cần nhìn rõ ở mỗi ảnh. Giữ phong cách đã chốt cho sản phẩm, chữ dễ đọc trên điện thoại và khoảng trống để chèn logo.
 
